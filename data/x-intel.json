@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-11-29T05:21:26.037330+00:00",
- "btc_price": 59406.0,
+ "generated_at": "2026-11-29T11:14:14.419978+00:00",
+ "btc_price": 58621.2,
  "outlook": {
   "BTC": {
    "horizons": {
     "24h": {
-     "label": "zu wenige Aussagen",
+     "label": "neutral / gemischt",
      "counts": {
-      "pos": 0,
-      "neu": 1,
-      "neg": 0
+      "pos": 1,
+      "neu": 0,
+      "neg": 1
      },
-     "accounts": 1
+     "accounts": 2
     },
     "3d": {
      "label": "bullisch",
@@ -23,29 +23,36 @@
      "accounts": 3
     },
     "7d": {
-     "label": "leicht bullisch",
+     "label": "bullisch",
      "counts": {
       "pos": 5,
-      "neu": 0,
-      "neg": 2
+      "neu": 1,
+      "neg": 1
      },
      "accounts": 7
     }
    },
-   "scenario": "Mehrheit (7 T): leicht bullisch. Wahrscheinlichste Zone laut Quellen: $57k–58k bis $60k–65k; Ausbruch über $60k–65k wäre das nächste Signal.",
+   "scenario": "Mehrheit (7 T): bullisch. Wahrscheinlichste Zone laut Quellen: $57k–58k bis $59k–65k; Ausbruch über $59k–65k wäre das nächste Signal.",
    "risk": "Bruch unter $57k–58k (genannt von @killaxbt, @tedpillows, @xapa03)",
    "consensus": {
     "pos": 5,
-    "neu": 0,
-    "neg": 2
+    "neu": 1,
+    "neg": 1
    },
    "confidence": "Hoch",
    "levels": {
     "support": "$57k–58k",
-    "resistance": "$60k–65k"
+    "resistance": "$59k–65k"
    },
-   "n_posts": 54,
+   "n_posts": 53,
    "sources": [
+    {
+     "account": "nolimitgains",
+     "tweet_id": "2126908919024963708",
+     "url": "https://x.com/nolimitgains/status/2126908919024963708",
+     "summary": "I put $1,000 (on paper) into 9 Trump investments the public could buy, going back to 1995. $9,000 in. $487 left today. Here's every single one, and where the money went: Ok so the…",
+     "timestamp": "2026-11-29T05:19:37+00:00"
+    },
     {
      "account": "killaxbt",
      "tweet_id": "2126298762532225477",
@@ -94,13 +101,6 @@
      "url": "https://x.com/killaxbt/status/2125331284688068834",
      "summary": "Textbook correction from 63-64K. ✅ If $BTC starts forming a range here, the 64-65K region is likely to act as resistance for now. A range somewhere between 48–66K seems plausible,…",
      "timestamp": "2026-11-24T20:50:39+00:00"
-    },
-    {
-     "account": "tedpillows",
-     "tweet_id": "2125299043278418375",
-     "url": "https://x.com/tedpillows/status/2125299043278418375",
-     "summary": "$BTC is struggling to hold above the $60,000 level. Precious metals are selling off, and AI stocks are down too. Yesterday's pump was more like a short squeeze, and now slow bleed…",
-     "timestamp": "2026-11-24T18:42:32+00:00"
     }
    ],
    "kind": "system"
@@ -117,13 +117,13 @@
      "accounts": 0
     },
     "3d": {
-     "label": "Risk-On",
+     "label": "zu wenige Aussagen",
      "counts": {
-      "pos": 2,
+      "pos": 1,
       "neu": 0,
       "neg": 0
      },
-     "accounts": 2
+     "accounts": 1
     },
     "7d": {
      "label": "neutral / gemischt",
@@ -219,13 +219,13 @@
      "accounts": 0
     },
     "3d": {
-     "label": "expandierend",
+     "label": "zu wenige Aussagen",
      "counts": {
-      "pos": 2,
+      "pos": 0,
       "neu": 0,
       "neg": 0
      },
-     "accounts": 2
+     "accounts": 0
     },
     "7d": {
      "label": "leicht expandierend",
@@ -294,7 +294,7 @@
    "themes": [
     {
      "name": "Nahost",
-     "posts": 29,
+     "posts": 25,
      "impact": [
       "Öl ↑",
       "Gold ↑",
@@ -303,24 +303,17 @@
      ]
     },
     {
-     "name": "Russland / Ukraine",
-     "posts": 13,
+     "name": "China / Taiwan",
+     "posts": 9,
      "impact": [
-      "Energie ↑",
-      "Europa-Risiko ↑",
-      "Gold ↑"
+      "Risiko-Assets ↓",
+      "Chips ↓",
+      "USD ↑"
      ]
     }
    ],
-   "n_posts": 58,
+   "n_posts": 47,
    "sources": [
-    {
-     "account": "osint613",
-     "tweet_id": "2125902195438526505",
-     "url": "https://x.com/osint613/status/2125902195438526505",
-     "summary": "IRGC Navy claims 2 tankers hit sea mines north of Khasab in the Strait of Hormuz today. One is a supertanker carrying over 2 million barrels of crude. It was abandoned and is…",
-     "timestamp": "2026-11-26T10:39:15+00:00"
-    },
     {
      "account": "nolimitgains",
      "tweet_id": "2126374946091987417",
@@ -369,76 +362,48 @@
      "url": "https://x.com/osint613/status/2125999875254882402",
      "summary": "Tehran denies responsibility for the drone attack on an air defense system in Kuwait. Iran's military spokesperson, Brig. Gen. Abolfazl Shekarchi, on Thursday: Iranian forces have…",
      "timestamp": "2026-11-26T17:07:24+00:00"
+    },
+    {
+     "account": "osint613",
+     "tweet_id": "2125995044846948576",
+     "url": "https://x.com/osint613/status/2125995044846948576",
+     "summary": "Iran's Marandi: It is widely believed in Iran that the attack on Kuwait was a false flag operation, likely carried out by the Ukrainian regime, because its operatives are now…",
+     "timestamp": "2026-11-26T16:48:12+00:00"
     }
    ],
    "impact_kind": "Typisches Marktmuster (Systemeinschätzung, keine Prognose)"
   }
  },
  "changed": {
-  "since": "2026-11-28T17:15:21.750589+00:00",
+  "since": "2026-11-29T05:21:34.694585+00:00",
   "new": [
    {
-    "account": "killaxbt",
-    "text": "BTC RANGE $58.700",
-    "url": "https://x.com/killaxbt/status/2126691508283658296"
-   },
-   {
-    "account": "killaxbt",
-    "text": "BTC UP $95.000",
-    "url": "https://x.com/killaxbt/status/2126398653682307304"
-   },
-   {
-    "account": "killaxbt",
-    "text": "BTC RANGE $55.000–64.500",
-    "url": "https://x.com/killaxbt/status/2126298762532225477"
-   },
-   {
-    "account": "killaxbt",
-    "text": "What I expect for $BTC on the LTFs. Every range we’ve formed after a major leg down has followed a similar pattern, we’ve front run the lows several times, and some of them were…",
-    "url": "https://x.com/killaxbt/status/2126298762532225477"
-   },
-   {
-    "account": "killaxbt",
-    "text": "If you look at every $BTC cycle, we’ve bottomed in Q4 2/3 times. The only cycle that didn’t bottom in Q4 was 2014, when BTC bottomed in January. But back then, BTC had a market…",
-    "url": "https://x.com/killaxbt/status/2126398653682307304"
-   },
-   {
-    "account": "killaxbt",
-    "text": "As I stated a few days ago, $BTC has now put in its weekly high & weekly low. This is the current range we are developing & likely to trade within for a few weeks. Lots of ping…",
-    "url": "https://x.com/killaxbt/status/2126691508283658296"
+    "account": "nolimitgains",
+    "text": "I put $1,000 (on paper) into 9 Trump investments the public could buy, going back to 1995. $9,000 in. $487 left today. Here's every single one, and where the money went: Ok so the…",
+    "url": "https://x.com/nolimitgains/status/2126908919024963708"
    }
   ],
-  "changed": [
-   {
-    "account": "killaxbt",
-    "text": "vorher BTC RANGE $55.000–64.500, jetzt BTC UP $95.000",
-    "url": "https://x.com/killaxbt/status/2126398653682307304"
-   },
-   {
-    "account": "killaxbt",
-    "text": "vorher BTC UP $95.000, jetzt BTC RANGE $58.700",
-    "url": "https://x.com/killaxbt/status/2126691508283658296"
-   },
-   {
-    "account": "zerohedge",
-    "text": "BTC-These: bullish → bearish",
-    "url": "https://x.com/zerohedge/status/2126863134837354552"
-   },
-   {
-    "account": "zerohedge",
-    "text": "nimmt zurück: FED_FUNDS HIKE",
-    "url": "https://x.com/zerohedge/status/2122405163948544085"
-   }
-  ],
+  "changed": [],
   "new_consensus": [
-   "Makro: leicht Risk-On → neutral / gemischt"
+   "Bitcoin: leicht bullisch → bullisch"
   ],
   "no_change": [
-   "Bitcoin bleibt leicht bullisch",
+   "Makro bleibt neutral / gemischt",
    "Liquidität bleibt leicht expandierend"
   ]
  },
  "important_posts": [
+  {
+   "account": "nolimitgains",
+   "tweet_id": "2126908919024963708",
+   "url": "https://x.com/nolimitgains/status/2126908919024963708",
+   "summary": "I put $1,000 (on paper) into 9 Trump investments the public could buy, going back to 1995. $9,000 in. $487 left today. Here's every single one, and where the money went: Ok so the…",
+   "timestamp": "2026-11-29T05:19:37+00:00",
+   "category": "BITCOIN",
+   "relevance": 100,
+   "text": "I put $1,000 (on paper) into 9 Trump investments the public could buy, going back to 1995.\n\n\n\n$9,000 in. $487 left today.\n\n\n\nHere's every single one, and where the money went:\n\n\n\nOk so the rules. $1,000 at the public offer price or the first day's close, never the top. Valued at this weekend's prices.\n\n\n\n1. Trump Hotels & Casino Resorts (1995): $40\n\n\n\nHe took a casino public at $14 under the ticker DJT. The public co",
+   "why": "Neue Makro- oder Marktdaten"
+  },
   {
    "account": "killaxbt",
    "tweet_id": "2126691508283658296",
@@ -473,28 +438,6 @@
    "why": "Ändert eine frühere Prognose dieses Accounts"
   },
   {
-   "account": "xapa03",
-   "tweet_id": "2125896964332232981",
-   "url": "https://x.com/xapa03/status/2125896964332232981",
-   "summary": "1. picture is 1W View: A few days ago I already showed you this pattern here, and it still seems to be valid. Bitcoin hit the maximum target I mentioned in advance exactly:…",
-   "timestamp": "2026-11-26T10:18:28+00:00",
-   "category": "BITCOIN",
-   "relevance": 100,
-   "text": "1. picture is 1W View:\n\n\n\nA few days ago I already showed you this pattern here, and it still seems to be valid.\n\nBitcoin hit the maximum target I mentioned in advance exactly: $57,300.\n\n\n\n2. picture is the 1D View:\n\n\n\nWhen the higher low was reached, the RSI was at around 25, similar to yesterday when Bitcoin hit $57,300 and made a higher low.\n\n\n\n3. picture is 12h view:\n\n\n\nIn 2020 Bitcoin made a higher low, built a ",
-   "why": "Ändert eine frühere Prognose dieses Accounts"
-  },
-  {
-   "account": "tedpillows",
-   "tweet_id": "2125886684281881066",
-   "url": "https://x.com/tedpillows/status/2125886684281881066",
-   "summary": "$BTC is struggling around the $61,500-$62,000 resistance zone. A reclaim of this could push Bitcoin to $65,000. A rejection here means BTC will likely drop below $58,000.",
-   "timestamp": "2026-11-26T09:37:37+00:00",
-   "category": "BITCOIN",
-   "relevance": 100,
-   "text": "$BTC is struggling around the $61,500-$62,000 resistance zone.\n\n\n\nA reclaim of this could push Bitcoin to $65,000.\n\n\n\nA rejection here means BTC will likely drop below $58,000.",
-   "why": "Ändert eine frühere Prognose dieses Accounts"
-  },
-  {
    "account": "jameslavish",
    "tweet_id": "2126691503804498341",
    "url": "https://x.com/jameslavish/status/2126691503804498341",
@@ -517,15 +460,26 @@
    "why": "Kontext: Liquidity, Fed, Equities"
   },
   {
-   "account": "tedpillows",
-   "tweet_id": "2125900638114468171",
-   "url": "https://x.com/tedpillows/status/2125900638114468171",
-   "summary": "$BTC has massive spot bids sitting between $50K and $58K. This is something we saw during July bottom, when buy orders dominated around the $55K-$60K zone. Looks like we are in…",
-   "timestamp": "2026-11-26T10:33:04+00:00",
+   "account": "xapa03",
+   "tweet_id": "2126353064596525528",
+   "url": "https://x.com/xapa03/status/2126353064596525528",
+   "summary": "The Paranoia Indicator once again nailed the top and the price level of 58,000$ has been hitted. When Bitcoin touched 62,000$ the Paranoia Indicator went in to the overheated…",
+   "timestamp": "2026-11-27T16:30:50+00:00",
    "category": "BITCOIN",
    "relevance": 92,
-   "text": "$BTC has massive spot bids sitting between $50K and $58K.\n\n\n\nThis is something we saw during July bottom, when buy orders dominated around the $55K-$60K zone.\n\n\n\nLooks like we are in the bottoming zone.\nMedia",
-   "why": "BTC bullisch"
+   "text": "The Paranoia Indicator once again nailed the top and the price level of 58,000$ has been hitted.\n\nWhen Bitcoin touched 62,000$ the Paranoia Indicator went in to the overheated zone, easy game. \n\nI called it yesterday in our Discord, gave the perfect breakout timing for 7 am utc+4, visible in the previous Thread.\n\nWe can only celebrate, if Bitcoin reclaims 60,400$.\n\nOnce that happens, i expect 64/65k by next week! ⌛️\n",
+   "why": "Gegenposition zum aktuellen X-Konsens"
+  },
+  {
+   "account": "jameslavish",
+   "tweet_id": "2126388576510484935",
+   "url": "https://x.com/jameslavish/status/2126388576510484935",
+   "summary": "Considering the recent price action in bitcoin vs AI stocks, this should be a great conversation. FYI! The Nasdaq had its worst week since 2020 on AI fears. A blue tsunami is…",
+   "timestamp": "2026-11-27T18:51:57+00:00",
+   "category": "BITCOIN",
+   "relevance": 86,
+   "text": "Considering the recent price action in bitcoin vs AI stocks, this should be a great conversation. FYI!\nThe Nasdaq had its worst week since 2020 on AI fears. A blue tsunami is shaking up Washington. What's next for bitcoin: Doom, or domination? @1MarkMoss hosts and weighs in w/ @jameslavish, @DoombergT, and @FormerDrJeff. Free live event, Tues, Dec 1 ⤵️ https://www.unchained.com/e…",
+   "why": "Kontext: Bitcoin, Equities"
   }
  ],
  "top_predictions": [
@@ -536,7 +490,7 @@
    "deadline": null,
    "time_horizon": null,
    "prediction_date": "2026-11-26T09:37:37+00:00",
-   "distance_pct": 9.7,
+   "distance_pct": 11.1,
    "conditions": null,
    "evidence": "A reclaim of this could push Bitcoin to $65,000."
   },
@@ -547,7 +501,7 @@
    "deadline": null,
    "time_horizon": null,
    "prediction_date": "2026-11-26T09:37:37+00:00",
-   "distance_pct": -2.1,
+   "distance_pct": -0.8,
    "conditions": null,
    "evidence": "A rejection here means BTC will likely drop below $58,000."
   },
@@ -558,7 +512,7 @@
    "deadline": null,
    "time_horizon": null,
    "prediction_date": "2026-11-27T07:47:14+00:00",
-   "distance_pct": 2.3,
+   "distance_pct": 3.6,
    "conditions": null,
    "evidence": "It is possible for Bitcoin to revisit 60,600$ and then go up another time or rangebound here, jump out of the overheated zone and re enter it, happens sometimes."
   },
@@ -569,7 +523,7 @@
    "deadline": null,
    "time_horizon": null,
    "prediction_date": "2026-11-27T07:47:14+00:00",
-   "distance_pct": 4.6,
+   "distance_pct": 6.0,
    "conditions": null,
    "evidence": "Bitcoin has managed to reclaim this area, which suggests that the $62,000 level will serve as the first major resistance zone."
   },
@@ -580,7 +534,7 @@
    "deadline": null,
    "time_horizon": null,
    "prediction_date": "2026-11-27T07:47:14+00:00",
-   "distance_pct": 8.8,
+   "distance_pct": 10.3,
    "conditions": "Once the area around 62k is secured as support",
    "evidence": "Once the area around 62k is secured as support, even if only temporarily, $64,000 to $65,000 would be the next target, before Bitcoin could potentially fall back toward $58,000."
   }
@@ -710,12 +664,12 @@
   "high": 1000000.0
  },
  "daily": {
-  "report_date": "2026-11-28",
-  "generated_at": "2026-11-29T05:01:33.247710+00:00",
+  "report_date": "2026-11-29",
+  "generated_at": "2026-11-29T11:01:32.211327+00:00",
   "written_by": "rules",
   "window": {
-   "from": "2026-11-28T05:01:33.229561+00:00",
-   "to": "2026-11-29T05:01:33.247710+00:00"
+   "from": "2026-11-28T11:01:32.192447+00:00",
+   "to": "2026-11-29T11:01:32.211327+00:00"
   },
   "key_points": [
    {
@@ -743,21 +697,21 @@
     ]
    },
    {
-    "text": "@jameslavish: Their own St. Louis Fed @stlouisfed says 88% of above-trend inflation is supply shocks. NEWS FLASH: You can't hike your way out of a supply problem. A rate hike doesn't lower the…",
+    "text": "@nolimitgains: I put $1,000 (on paper) into 9 Trump investments the public could buy, going back to 1995. $9,000 in. $487 left today. Here's every single one, and where the money went: Ok so the…",
     "ids": [
-     "2126757337683673471"
+     "2126908919024963708"
     ]
    }
   ],
   "sections": {
-   "TOP_DEVELOPMENTS": "@jameslavish: Their own St. Louis Fed @stlouisfed says 88% of above-trend inflation is supply shocks. NEWS FLASH: You can't hike your way out of a supply problem. A rate hike doesn't lower the… · @killaxbt: As I stated a few days ago, $BTC has now put in its weekly high & weekly low. This is the current range we are developing & likely to trade within for a few weeks. Lots of ping… · @nolimitgains: BREAKING: The Federal Reserve says 7 tech giants have over $3 TRILLION in AI commitments that don't show up on their balance sheets. Amazon, Alphabet, Broadcom, Meta, Microsoft,…",
-   "BTC_OUTLOOK": "Stimmung 56 % bärisch (9/12 Accounts mit Meinung). Median offener Kursziele $64.500. @killaxbt: As I stated a few days ago, $BTC has now put in its weekly high & weekly low. This is the current range we are developing & likely to trade within for a few weeks. Lots of ping… · @jameslavish: Absolute nonsense. Either this is fabricated or this person's friend has zero idea what they are talking about. Bitcoin's security is built on cryptographic hash math. AI models… · @zerohedge: It's truly the height of hypocrisy to suggest that export controls are not motivated by corporate interests, given it's a policy that was LITERALLY born in Dario Amodei’s…",
-   "MACRO_OUTLOOK": "@jameslavish: Their own St. Louis Fed @stlouisfed says 88% of above-trend inflation is supply shocks. NEWS FLASH: You can't hike your way out of a supply problem. A rate hike doesn't lower the… · @nolimitgains: BREAKING: The Federal Reserve says 7 tech giants have over $3 TRILLION in AI commitments that don't show up on their balance sheets. Amazon, Alphabet, Broadcom, Meta, Microsoft,… · @zerohedge: It's truly the height of hypocrisy to suggest that export controls are not motivated by corporate interests, given it's a policy that was LITERALLY born in Dario Amodei’s…",
+   "TOP_DEVELOPMENTS": "@nolimitgains: I put $1,000 (on paper) into 9 Trump investments the public could buy, going back to 1995. $9,000 in. $487 left today. Here's every single one, and where the money went: Ok so the… · @jameslavish: Their own St. Louis Fed @stlouisfed says 88% of above-trend inflation is supply shocks. NEWS FLASH: You can't hike your way out of a supply problem. A rate hike doesn't lower the… · @killaxbt: As I stated a few days ago, $BTC has now put in its weekly high & weekly low. This is the current range we are developing & likely to trade within for a few weeks. Lots of ping…",
+   "BTC_OUTLOOK": "Stimmung 56 % bärisch (9/12 Accounts mit Meinung). Median offener Kursziele $64.500. @nolimitgains: I put $1,000 (on paper) into 9 Trump investments the public could buy, going back to 1995. $9,000 in. $487 left today. Here's every single one, and where the money went: Ok so the… · @killaxbt: As I stated a few days ago, $BTC has now put in its weekly high & weekly low. This is the current range we are developing & likely to trade within for a few weeks. Lots of ping… · @jameslavish: Absolute nonsense. Either this is fabricated or this person's friend has zero idea what they are talking about. Bitcoin's security is built on cryptographic hash math. AI models…",
+   "MACRO_OUTLOOK": "@nolimitgains: I put $1,000 (on paper) into 9 Trump investments the public could buy, going back to 1995. $9,000 in. $487 left today. Here's every single one, and where the money went: Ok so the… · @jameslavish: Their own St. Louis Fed @stlouisfed says 88% of above-trend inflation is supply shocks. NEWS FLASH: You can't hike your way out of a supply problem. A rate hike doesn't lower the… · @zerohedge: It's truly the height of hypocrisy to suggest that export controls are not motivated by corporate interests, given it's a policy that was LITERALLY born in Dario Amodei’s…",
    "GLOBAL_LIQUIDITY": "@nolimitgains: BREAKING: The Federal Reserve says 7 tech giants have over $3 TRILLION in AI commitments that don't show up on their balance sheets. Amazon, Alphabet, Broadcom, Meta, Microsoft,…",
    "FED_RATES": "@jameslavish: Their own St. Louis Fed @stlouisfed says 88% of above-trend inflation is supply shocks. NEWS FLASH: You can't hike your way out of a supply problem. A rate hike doesn't lower the… · @nolimitgains: BREAKING: The Federal Reserve says 7 tech giants have over $3 TRILLION in AI commitments that don't show up on their balance sheets. Amazon, Alphabet, Broadcom, Meta, Microsoft,… · @zerohedge: S&P De-Rated 25%, Earnings Up 30%, And Still No Bottom: Goldman Says Traders Are Now Hunting For The Warsh Put",
    "DXY_TREASURIES": "Keine relevanten Aussagen.",
    "GOLD": "@danheld: For those confused as to why Bitcoin is better than gold educate yourself here👇",
-   "GEOPOLITICS": "@jameslavish: Their own St. Louis Fed @stlouisfed says 88% of above-trend inflation is supply shocks. NEWS FLASH: You can't hike your way out of a supply problem. A rate hike doesn't lower the… · @zerohedge: It's truly the height of hypocrisy to suggest that export controls are not motivated by corporate interests, given it's a policy that was LITERALLY born in Dario Amodei’s…",
+   "GEOPOLITICS": "@nolimitgains: I put $1,000 (on paper) into 9 Trump investments the public could buy, going back to 1995. $9,000 in. $487 left today. Here's every single one, and where the money went: Ok so the… · @jameslavish: Their own St. Louis Fed @stlouisfed says 88% of above-trend inflation is supply shocks. NEWS FLASH: You can't hike your way out of a supply problem. A rate hike doesn't lower the… · @zerohedge: It's truly the height of hypocrisy to suggest that export controls are not motivated by corporate interests, given it's a policy that was LITERALLY born in Dario Amodei’s…",
    "CONSENSUS": "BTC: 56 % bärisch (5/9) · Liquidität: 75 % expandierend (6/8) · Fed: 62 % lockernd (5/8) · Geopolitik-Risiko: 100 % erhöht (8/8)",
    "CONTRARIAN": "@killaxbt (BTC bullisch): Sentiment is so fucked up because we’ve been in a bear market for 417 days.\n\n\n\nSo when you say we’re following the exact · @xapa03 (BTC bullisch): #ShortTermSaturday Episode 10 (11/28/26)\n\n\n\n\"Force and physics - Hammers and Magnets\"🧲\n\n\n\n✒️My dear followers,\n\n\n\nheadin · @timevalueofbtc (Liquidität schrumpfend): Here is the paradox about bitcoin.\n\n\n\nIt looks like the worst asset in the world when liquidity falls. But when stocks r · @tedpillows (Fed straffend): Silver, gold, stocks, crypto, everything’s crashing like there’s no tomorrow.\n\n\n\nAnd if the Fed hikes rates in December,"
   },
@@ -835,287 +789,47 @@
    }
   ],
   "since_morning": {
-   "since": "2026-11-28T06:00:00+00:00",
-   "relevant_posts": 20,
-   "consensus_shifts": [
-    {
-     "topic": "BTC",
-     "from": {
-      "majority": "bullish",
-      "score": 50,
-      "n": 8
-     },
-     "to": {
-      "majority": "bearish",
-      "score": 56,
-      "n": 9
-     }
-    }
-   ],
-   "new_predictions": 1,
+   "since": "2026-11-29T06:00:00+00:00",
+   "relevant_posts": 2,
+   "consensus_shifts": [],
+   "new_predictions": 0,
    "posts": [
     {
      "account": "nolimitgains",
-     "tweet_id": "2126896279816991092",
-     "timestamp": "2026-11-29T04:29:23+00:00",
-     "relevance": 92,
-     "summary": "BREAKING: The Federal Reserve says 7 tech giants have over $3 TRILLION in AI commitments that don't show up on their balance sheets. Amazon, Alphabet, Broadcom, Meta, Microsoft,…",
+     "tweet_id": "2126982306686464117",
+     "timestamp": "2026-11-29T10:11:13+00:00",
+     "relevance": 78,
+     "summary": "42.5% of recent US college grads are working jobs that don't even require a degree. That's the New York Fed's own data, out this month. Sticker price for four years: about $120K…",
      "categories": [
-      "LIQUIDITY",
       "FED",
-      "EQUITIES"
+      "CREDIT"
      ],
-     "url": "https://x.com/nolimitgains/status/2126896279816991092"
+     "url": "https://x.com/nolimitgains/status/2126982306686464117"
     },
     {
-     "account": "zerohedge",
-     "tweet_id": "2126863134837354552",
-     "timestamp": "2026-11-29T02:17:41+00:00",
-     "relevance": 77,
-     "summary": "It's truly the height of hypocrisy to suggest that export controls are not motivated by corporate interests, given it's a policy that was LITERALLY born in Dario Amodei’s…",
+     "account": "nolimitgains",
+     "tweet_id": "2126908919024963708",
+     "timestamp": "2026-11-29T05:19:37+00:00",
+     "relevance": 100,
+     "summary": "I put $1,000 (on paper) into 9 Trump investments the public could buy, going back to 1995. $9,000 in. $487 left today. Here's every single one, and where the money went: Ok so the…",
      "categories": [
       "BITCOIN",
-      "BANKING",
+      "BTC_PRICE",
       "EQUITIES",
-      "GEOPOLITICS",
-      "WAR",
-      "REGULATION"
+      "GEOPOLITICS"
      ],
-     "url": "https://x.com/rnaudbertrand/status/2126863134837354552"
-    },
-    {
-     "account": "jameslavish",
-     "tweet_id": "2126847639010557984",
-     "timestamp": "2026-11-29T01:16:06+00:00",
-     "relevance": 79,
-     "summary": "Absolute nonsense. Either this is fabricated or this person's friend has zero idea what they are talking about. Bitcoin's security is built on cryptographic hash math. AI models…",
-     "categories": [
-      "BITCOIN"
-     ],
-     "url": "https://x.com/jameslavish/status/2126847639010557984"
-    },
-    {
-     "account": "zerohedge",
-     "tweet_id": "2126823563202035760",
-     "timestamp": "2026-11-28T23:40:26+00:00",
-     "relevance": 67,
-     "summary": "S&P De-Rated 25%, Earnings Up 30%, And Still No Bottom: Goldman Says Traders Are Now Hunting For The Warsh Put",
-     "categories": [
-      "FED",
-      "EQUITIES"
-     ],
-     "url": "https://x.com/zerohedge/status/2126823563202035760"
-    },
-    {
-     "account": "jameslavish",
-     "tweet_id": "2126757337683673471",
-     "timestamp": "2026-11-28T19:17:17+00:00",
-     "relevance": 100,
-     "summary": "Their own St. Louis Fed @stlouisfed says 88% of above-trend inflation is supply shocks. NEWS FLASH: You can't hike your way out of a supply problem. A rate hike doesn't lower the…",
-     "categories": [
-      "FED",
-      "INTEREST_RATES",
-      "INFLATION",
-      "ENERGY"
-     ],
-     "url": "https://x.com/johnedeaton1/status/2126757337683673471"
-    },
-    {
-     "account": "killaxbt",
-     "tweet_id": "2126749185856987566",
-     "timestamp": "2026-11-28T18:44:53+00:00",
-     "relevance": 92,
-     "summary": "Sentiment is so fucked up because we’ve been in a bear market for 417 days. So when you say we’re following the exact same pattern as past cycles, respectfully, stfu. 🤣 We are…",
-     "categories": [
-      "BITCOIN",
-      "BTC_PRICE"
-     ],
-     "url": "https://x.com/killaxbt/status/2126749185856987566"
-    },
-    {
-     "account": "killaxbt",
-     "tweet_id": "2126724435470061759",
-     "timestamp": "2026-11-28T17:06:32+00:00",
-     "relevance": 82,
-     "summary": "Looking back, sticking to my hedge plan on $BTC heading into Q4 would have been the smarter move. Shoulda, coulda, woulda. Survival till next year then its go time. This would be…",
-     "categories": [
-      "BITCOIN",
-      "BTC_PRICE"
-     ],
-     "url": "https://x.com/killaxbt/status/2126724435470061759"
-    },
-    {
-     "account": "killaxbt",
-     "tweet_id": "2126691508283658296",
-     "timestamp": "2026-11-28T14:55:42+00:00",
-     "relevance": 100,
-     "summary": "As I stated a few days ago, $BTC has now put in its weekly high & weekly low. This is the current range we are developing & likely to trade within for a few weeks. Lots of ping…",
-     "categories": [
-      "BITCOIN",
-      "BTC_PRICE",
-      "BTC_TECHNICAL"
-     ],
-     "url": "https://x.com/killaxbt/status/2126691508283658296"
-    },
-    {
-     "account": "jameslavish",
-     "tweet_id": "2126691503804498341",
-     "timestamp": "2026-11-28T14:55:41+00:00",
-     "relevance": 96,
-     "summary": "You know it. I know it. Even the Fed knows it. Raising rates here will be a policy error. Was October inflation driven primarily by consumers' demand for goods and services or by…",
-     "categories": [
-      "FED",
-      "INFLATION"
-     ],
-     "url": "https://x.com/jameslavish/status/2126691503804498341"
-    },
-    {
-     "account": "killaxbt",
-     "tweet_id": "2126655848416002337",
-     "timestamp": "2026-11-28T12:34:00+00:00",
-     "relevance": 66,
-     "summary": "Interestingly, $BTC is starting to look a lot like it did in 2015. Price fell back to the lows, much like we’ve seen this time, before making a recovery. The main difference is…",
-     "categories": [
-      "BITCOIN"
-     ],
-     "url": "https://x.com/killaxbt/status/2126655848416002337"
-    },
-    {
-     "account": "danheld",
-     "tweet_id": "2126655778719428638",
-     "timestamp": "2026-11-28T12:33:43+00:00",
-     "relevance": 60,
-     "summary": "For those confused as to why Bitcoin is better than gold educate yourself here👇",
-     "categories": [
-      "BITCOIN",
-      "GOLD"
-     ],
-     "url": "https://x.com/danheld/status/2126655778719428638"
-    },
-    {
-     "account": "killaxbt",
-     "tweet_id": "2126618602879295534",
-     "timestamp": "2026-11-28T10:06:00+00:00",
-     "relevance": 84,
-     "summary": "You buy the green box $BTC. It's that simple. We are a 116% pump from 126K. Just cracked the $BTC bottom. Whether you like it or not, we are going sub 60K an there is absolutely…",
-     "categories": [
-      "BITCOIN"
-     ],
-     "url": "https://x.com/killaxbt/status/2126618602879295534"
-    },
-    {
-     "account": "xapa03",
-     "tweet_id": "2126481190953603215",
-     "timestamp": "2026-11-28T00:59:58+00:00",
-     "relevance": 100,
-     "summary": "#ShortTermSaturday Episode 10 (11/28/26) \"Force and physics - Hammers and Magnets\"🧲 ✒️My dear followers, heading into my already 10th session of STS feels truly amazing and…",
-     "categories": [
-      "BITCOIN",
-      "BTC_PRICE",
-      "BTC_TECHNICAL",
-      "DXY",
-      "M2",
-      "GOLD",
-      "WAR"
-     ],
-     "url": "https://x.com/thebtcfrontierx/status/2126481190953603215"
-    },
-    {
-     "account": "killaxbt",
-     "tweet_id": "2126398653682307304",
-     "timestamp": "2026-11-27T19:32:00+00:00",
-     "relevance": 100,
-     "summary": "If you look at every $BTC cycle, we’ve bottomed in Q4 2/3 times. The only cycle that didn’t bottom in Q4 was 2014, when BTC bottomed in January. But back then, BTC had a market…",
-     "categories": [
-      "BITCOIN"
-     ],
-     "url": "https://x.com/killaxbt/status/2126398653682307304"
-    },
-    {
-     "account": "jameslavish",
-     "tweet_id": "2126388576510484935",
-     "timestamp": "2026-11-27T18:51:57+00:00",
-     "relevance": 86,
-     "summary": "Considering the recent price action in bitcoin vs AI stocks, this should be a great conversation. FYI! The Nasdaq had its worst week since 2020 on AI fears. A blue tsunami is…",
-     "categories": [
-      "BITCOIN",
-      "EQUITIES"
-     ],
-     "url": "https://x.com/jameslavish/status/2126388576510484935"
-    },
-    {
-     "account": "killaxbt",
-     "tweet_id": "2126358190925271055",
-     "timestamp": "2026-11-27T16:51:13+00:00",
-     "relevance": 84,
-     "summary": "A decent cluster of low leverage $BTC shorts are building just above the highs. If we see a sweep above the PWH at 64.6K in the coming weeks, it may be worth watching for LTF…",
-     "categories": [
-      "BITCOIN",
-      "BTC_TECHNICAL"
-     ],
-     "url": "https://x.com/killaxbt/status/2126358190925271055"
-    },
-    {
-     "account": "xapa03",
-     "tweet_id": "2126353064596525528",
-     "timestamp": "2026-11-27T16:30:50+00:00",
-     "relevance": 92,
-     "summary": "The Paranoia Indicator once again nailed the top and the price level of 58,000$ has been hitted. When Bitcoin touched 62,000$ the Paranoia Indicator went in to the overheated…",
-     "categories": [
-      "BITCOIN",
-      "BTC_TECHNICAL"
-     ],
-     "url": "https://x.com/xapa03/status/2126353064596525528"
-    },
-    {
-     "account": "killaxbt",
-     "tweet_id": "2126329097681027564",
-     "timestamp": "2026-11-27T14:55:36+00:00",
-     "relevance": 60,
-     "summary": "As said, scalpers paradise. We will range here for a while on $BTC.",
-     "categories": [
-      "BITCOIN",
-      "BTC_TECHNICAL"
-     ],
-     "url": "https://x.com/killaxbt/status/2126329097681027564"
-    },
-    {
-     "account": "killaxbt",
-     "tweet_id": "2126298762532225477",
-     "timestamp": "2026-11-27T12:55:04+00:00",
-     "relevance": 100,
-     "summary": "What I expect for $BTC on the LTFs. Every range we’ve formed after a major leg down has followed a similar pattern, we’ve front run the lows several times, and some of them were…",
-     "categories": [
-      "BITCOIN",
-      "BTC_PRICE",
-      "BTC_TECHNICAL"
-     ],
-     "url": "https://x.com/killaxbt/status/2126298762532225477"
-    },
-    {
-     "account": "killaxbt",
-     "tweet_id": "2126259728162656766",
-     "timestamp": "2026-11-27T10:19:57+00:00",
-     "relevance": 94,
-     "summary": "The plan is working out very nicely. Next area to observe is a sweep of 64.6-66K for scalp shorts. Again, I expect a range to materialise for the time being. Invalidation of that…",
-     "categories": [
-      "BITCOIN",
-      "BTC_PRICE",
-      "BTC_TECHNICAL",
-      "LIQUIDITY"
-     ],
-     "url": "https://x.com/killaxbt/status/2126259728162656766"
+     "url": "https://x.com/nolimitgains/status/2126908919024963708"
     }
    ]
   },
   "stats": {
-   "posts_new": 39,
-   "posts_relevant": 15,
-   "predictions_new": 3,
-   "predictions_updated": 2,
-   "invalidated": 2,
-   "posts_analysed": 39,
-   "evaluated": 1
+   "posts_new": 14,
+   "posts_relevant": 2,
+   "predictions_new": 0,
+   "predictions_updated": 0,
+   "invalidated": 0,
+   "posts_analysed": 14,
+   "evaluated": 0
   }
  }
 }
