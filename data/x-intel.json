@@ -1,26 +1,26 @@
 {
- "generated_at": "2026-11-29T11:14:14.419978+00:00",
- "btc_price": 58621.2,
+ "generated_at": "2026-11-29T17:18:37.015858+00:00",
+ "btc_price": 59944.7,
  "outlook": {
   "BTC": {
    "horizons": {
     "24h": {
-     "label": "neutral / gemischt",
+     "label": "leicht bullisch",
      "counts": {
-      "pos": 1,
+      "pos": 3,
       "neu": 0,
-      "neg": 1
+      "neg": 2
      },
-     "accounts": 2
+     "accounts": 5
     },
     "3d": {
      "label": "bullisch",
      "counts": {
-      "pos": 3,
+      "pos": 4,
       "neu": 0,
-      "neg": 0
+      "neg": 1
      },
-     "accounts": 3
+     "accounts": 5
     },
     "7d": {
      "label": "bullisch",
@@ -32,8 +32,8 @@
      "accounts": 7
     }
    },
-   "scenario": "Mehrheit (7 T): bullisch. Wahrscheinlichste Zone laut Quellen: $57k–58k bis $59k–65k; Ausbruch über $59k–65k wäre das nächste Signal.",
-   "risk": "Bruch unter $57k–58k (genannt von @killaxbt, @tedpillows, @xapa03)",
+   "scenario": "Mehrheit (7 T): bullisch. Wahrscheinlichste Zone laut Quellen: $57k–59k bis $60k–65k; Ausbruch über $60k–65k wäre das nächste Signal.",
+   "risk": "Bruch unter $57k–59k (genannt von @killaxbt, @tedpillows, @xapa03)",
    "consensus": {
     "pos": 5,
     "neu": 1,
@@ -41,10 +41,10 @@
    },
    "confidence": "Hoch",
    "levels": {
-    "support": "$57k–58k",
-    "resistance": "$59k–65k"
+    "support": "$57k–59k",
+    "resistance": "$60k–65k"
    },
-   "n_posts": 53,
+   "n_posts": 52,
    "sources": [
     {
      "account": "nolimitgains",
@@ -52,6 +52,20 @@
      "url": "https://x.com/nolimitgains/status/2126908919024963708",
      "summary": "I put $1,000 (on paper) into 9 Trump investments the public could buy, going back to 1995. $9,000 in. $487 left today. Here's every single one, and where the money went: Ok so the…",
      "timestamp": "2026-11-29T05:19:37+00:00"
+    },
+    {
+     "account": "xapa03",
+     "tweet_id": "2126776679809093779",
+     "url": "https://x.com/xapa03/status/2126776679809093779",
+     "summary": "Corona Pattern: Good morning ☕️ In 2017, Bitcoin reached its peak and subsequently entered the bear market. Bitcoin found its bottom, pumped nearly 30% below the previous all-time…",
+     "timestamp": "2026-11-28T20:34:08+00:00"
+    },
+    {
+     "account": "xapa03",
+     "tweet_id": "2126775730231222308",
+     "url": "https://x.com/xapa03/status/2126775730231222308",
+     "summary": "There has never been an exception! Whenever Bitcoin reached 749 days after the halving, it did fall into an absolute downtrend. I already published this call on May 10th, but it…",
+     "timestamp": "2026-11-28T20:30:22+00:00"
     },
     {
      "account": "killaxbt",
@@ -87,20 +101,6 @@
      "url": "https://x.com/xapa03/status/2125673286734672145",
      "summary": "Paranoia Indicator is always right, it nails every local top. Bitcoin hit 57,3k, the max target, as i said! 🎯 You saw what happened, when the black bar goes to the red zone,…",
      "timestamp": "2026-11-25T19:29:39+00:00"
-    },
-    {
-     "account": "killaxbt",
-     "tweet_id": "2125501850661363999",
-     "url": "https://x.com/killaxbt/status/2125501850661363999",
-     "summary": "If $BTC is going to range above 55K as per plan, we need to bounce here and form a higher low after the move from 55K to 64.5K. Fail to do that, and the next range could form…",
-     "timestamp": "2026-11-25T08:08:25+00:00"
-    },
-    {
-     "account": "killaxbt",
-     "tweet_id": "2125331284688068834",
-     "url": "https://x.com/killaxbt/status/2125331284688068834",
-     "summary": "Textbook correction from 63-64K. ✅ If $BTC starts forming a range here, the 64-65K region is likely to act as resistance for now. A range somewhere between 48–66K seems plausible,…",
-     "timestamp": "2026-11-24T20:50:39+00:00"
     }
    ],
    "kind": "system"
@@ -112,42 +112,42 @@
      "counts": {
       "pos": 0,
       "neu": 0,
-      "neg": 0
-     },
-     "accounts": 0
-    },
-    "3d": {
-     "label": "zu wenige Aussagen",
-     "counts": {
-      "pos": 1,
-      "neu": 0,
-      "neg": 0
+      "neg": 1
      },
      "accounts": 1
+    },
+    "3d": {
+     "label": "leicht Risk-On",
+     "counts": {
+      "pos": 2,
+      "neu": 0,
+      "neg": 1
+     },
+     "accounts": 3
     },
     "7d": {
      "label": "neutral / gemischt",
      "counts": {
-      "pos": 3,
+      "pos": 4,
       "neu": 0,
-      "neg": 3
+      "neg": 4
      },
-     "accounts": 6
+     "accounts": 8
     }
    },
    "drivers": [
+    "wachsende Liquidität (6)",
     "Fed restriktiv (6)",
-    "wachsende Liquidität (5)",
-    "Risk-Off-Stimmung (4)"
+    "Risk-Off-Stimmung (5)"
    ],
    "risk": "Anstehende Termine in den Posts: PCE (13×), EARNINGS (5×), CPI (1×)",
    "consensus": {
-    "pos": 3,
+    "pos": 4,
     "neu": 0,
-    "neg": 3
+    "neg": 4
    },
    "confidence": "Niedrig",
-   "n_posts": 18,
+   "n_posts": 20,
    "sources": [
     {
      "account": "tedpillows",
@@ -221,29 +221,29 @@
     "3d": {
      "label": "zu wenige Aussagen",
      "counts": {
-      "pos": 0,
+      "pos": 1,
       "neu": 0,
       "neg": 0
      },
-     "accounts": 0
+     "accounts": 1
     },
     "7d": {
      "label": "leicht expandierend",
      "counts": {
-      "pos": 2,
+      "pos": 3,
       "neu": 0,
       "neg": 1
      },
-     "accounts": 3
+     "accounts": 4
     }
    },
    "consensus": {
-    "pos": 2,
+    "pos": 3,
     "neu": 0,
     "neg": 1
    },
    "confidence": "Mittel",
-   "n_posts": 6,
+   "n_posts": 7,
    "sources": [
     {
      "account": "jameslavish",
@@ -258,6 +258,13 @@
      "url": "https://x.com/tedpillows/status/2125251604395802842",
      "summary": "Billionaire Bill Ackman says the US economy could enter another recession. It's all in the hands of the Fed. Rate hikes are no bueno. We need to have the printer go brrrr.",
      "timestamp": "2026-11-24T15:34:02+00:00"
+    },
+    {
+     "account": "tylerdurden",
+     "tweet_id": "2126631315915297262",
+     "url": "https://x.com/tylerdurden/status/2126631315915297262",
+     "summary": "They will never send Bitcoin to zero because then 3 very important Blackrock assets go to zero too. Tether, ZEC and Ethereum. This is the free money printer they’ve used for…",
+     "timestamp": "2026-11-28T10:56:31+00:00"
     },
     {
      "account": "tedpillows",
@@ -294,7 +301,7 @@
    "themes": [
     {
      "name": "Nahost",
-     "posts": 25,
+     "posts": 17,
      "impact": [
       "Öl ↑",
       "Gold ↑",
@@ -304,7 +311,7 @@
     },
     {
      "name": "China / Taiwan",
-     "posts": 9,
+     "posts": 8,
      "impact": [
       "Risiko-Assets ↓",
       "Chips ↓",
@@ -312,7 +319,7 @@
      ]
     }
    ],
-   "n_posts": 47,
+   "n_posts": 34,
    "sources": [
     {
      "account": "nolimitgains",
@@ -364,32 +371,53 @@
      "timestamp": "2026-11-26T17:07:24+00:00"
     },
     {
-     "account": "osint613",
-     "tweet_id": "2125995044846948576",
-     "url": "https://x.com/osint613/status/2125995044846948576",
-     "summary": "Iran's Marandi: It is widely believed in Iran that the attack on Kuwait was a false flag operation, likely carried out by the Ukrainian regime, because its operatives are now…",
-     "timestamp": "2026-11-26T16:48:12+00:00"
+     "account": "e_boeminghaus",
+     "tweet_id": "2126781160118530344",
+     "url": "https://x.com/e_boeminghaus/status/2126781160118530344",
+     "summary": "Meine Lieben, viele Arbeitnehmer werden schlichtweg das KI-Tempo/KI-Speed nicht mitgehen können. Wenn ich, wie letzte Woche, mit 5 Agenten die Arbeit von mehreren Wochen erledige,…",
+     "timestamp": "2026-11-28T20:51:56+00:00"
     }
    ],
    "impact_kind": "Typisches Marktmuster (Systemeinschätzung, keine Prognose)"
   }
  },
  "changed": {
-  "since": "2026-11-29T05:21:34.694585+00:00",
+  "since": "2026-11-29T11:14:23.119424+00:00",
   "new": [
    {
-    "account": "nolimitgains",
-    "text": "I put $1,000 (on paper) into 9 Trump investments the public could buy, going back to 1995. $9,000 in. $487 left today. Here's every single one, and where the money went: Ok so the…",
-    "url": "https://x.com/nolimitgains/status/2126908919024963708"
+    "account": "xapa03",
+    "text": "BTC UP $82.000 (in May 2026)",
+    "url": "https://x.com/xapa03/status/2126775730231222308"
+   },
+   {
+    "account": "xapa03",
+    "text": "There has never been an exception! Whenever Bitcoin reached 749 days after the halving, it did fall into an absolute downtrend. I already published this call on May 10th, but it…",
+    "url": "https://x.com/xapa03/status/2126775730231222308"
+   },
+   {
+    "account": "xapa03",
+    "text": "Corona Pattern: Good morning ☕️ In 2017, Bitcoin reached its peak and subsequently entered the bear market. Bitcoin found its bottom, pumped nearly 30% below the previous all-time…",
+    "url": "https://x.com/xapa03/status/2126776679809093779"
+   },
+   {
+    "account": "xapa03",
+    "text": "1.7 lowest Price call bitcoin:native Most people still don’t understand what this market is actually doing. Many are only focused on short term fear, red candles, inflation data,…",
+    "url": "https://x.com/xapa03/status/2126776713715884542"
    }
   ],
-  "changed": [],
-  "new_consensus": [
-   "Bitcoin: leicht bullisch → bullisch"
+  "changed": [
+   {
+    "account": "xapa03",
+    "text": "vorher BTC RANGE $60.600, jetzt BTC UP $82.000 (in May 2026)",
+    "url": "https://x.com/xapa03/status/2126775730231222308"
+   }
   ],
+  "new_consensus": [],
   "no_change": [
+   "Bitcoin bleibt bullisch",
    "Makro bleibt neutral / gemischt",
-   "Liquidität bleibt leicht expandierend"
+   "Liquidität bleibt leicht expandierend",
+   "Geopolitisches Risiko bleibt Hoch"
   ]
  },
  "important_posts": [
@@ -403,6 +431,28 @@
    "relevance": 100,
    "text": "I put $1,000 (on paper) into 9 Trump investments the public could buy, going back to 1995.\n\n\n\n$9,000 in. $487 left today.\n\n\n\nHere's every single one, and where the money went:\n\n\n\nOk so the rules. $1,000 at the public offer price or the first day's close, never the top. Valued at this weekend's prices.\n\n\n\n1. Trump Hotels & Casino Resorts (1995): $40\n\n\n\nHe took a casino public at $14 under the ticker DJT. The public co",
    "why": "Neue Makro- oder Marktdaten"
+  },
+  {
+   "account": "xapa03",
+   "tweet_id": "2126776679809093779",
+   "url": "https://x.com/xapa03/status/2126776679809093779",
+   "summary": "Corona Pattern: Good morning ☕️ In 2017, Bitcoin reached its peak and subsequently entered the bear market. Bitcoin found its bottom, pumped nearly 30% below the previous all-time…",
+   "timestamp": "2026-11-28T20:34:08+00:00",
+   "category": "BITCOIN",
+   "relevance": 100,
+   "text": "Corona Pattern:\n\n\n\nhttps://x.com/xapa03/status/2125180517544808959?a=5fBPzNIyPBUsrhknt8w\nGood morning ☕️ In 2017, Bitcoin reached its peak and subsequently entered the bear market. Bitcoin found its bottom, pumped nearly 30% below the previous all-time high, and then in 2020 fell rapidly due to the COVID pandemic, an extreme flush-out. The Paranoia Indicator was at …",
+   "why": "Neue Makro- oder Marktdaten"
+  },
+  {
+   "account": "xapa03",
+   "tweet_id": "2126775730231222308",
+   "url": "https://x.com/xapa03/status/2126775730231222308",
+   "summary": "There has never been an exception! Whenever Bitcoin reached 749 days after the halving, it did fall into an absolute downtrend. I already published this call on May 10th, but it…",
+   "timestamp": "2026-11-28T20:30:22+00:00",
+   "category": "BITCOIN",
+   "relevance": 100,
+   "text": "There has never been an exception!\n\nWhenever Bitcoin reached 749 days after the halving, it did fall into an absolute downtrend.\n\nI already published this call on May 10th, but it has since been forgotten, so I’m showing you what’s interesting about it now.\n\nI also already shared my pattern comparing it to the Corona wick and made the explicit comparison to 2018.\n\nThe interesting part is that when Bitcoin hit those 7",
+   "why": "Ändert eine frühere Prognose dieses Accounts"
   },
   {
    "account": "killaxbt",
@@ -424,17 +474,6 @@
    "category": "BITCOIN",
    "relevance": 100,
    "text": "If you look at every $BTC cycle, we’ve bottomed in Q4 2/3 times. The only cycle that didn’t bottom in Q4 was 2014, when BTC bottomed in January.\n\n\n\nBut back then, BTC had a market cap of around 2B, which I don’t think is comparable to a 1.5T market now.\n\n\n\nIn fact, we can see from 2018 and 2022 that after each bear market bottom, the recovery has got progressively quicker. In 2018, BTC formed a low on December 15th a",
-   "why": "Ändert eine frühere Prognose dieses Accounts"
-  },
-  {
-   "account": "xapa03",
-   "tweet_id": "2126221294329020562",
-   "url": "https://x.com/xapa03/status/2126221294329020562",
-   "summary": "The paranoia indicator captured the high with pinpoint accuracy and signaled us to enter a long position when the black bar returned to the green zone at $57,300. I gave you the…",
-   "timestamp": "2026-11-27T07:47:14+00:00",
-   "category": "BITCOIN",
-   "relevance": 100,
-   "text": "The paranoia indicator captured the high with pinpoint accuracy and signaled us to enter a long position when the black bar returned to the green zone at $57,300.\n\nI gave you the perfect setup with 100% accuracy.\n\nI called the breakout in our Discord for 7am UTC+4, watch the 2. and 3. picture. 🎯\n\nIt is possible for Bitcoin to revisit 60,600$ and then go up another time or rangebound here, jump out of the overheated z",
    "why": "Ändert eine frühere Prognose dieses Accounts"
   },
   {
@@ -460,17 +499,6 @@
    "why": "Kontext: Liquidity, Fed, Equities"
   },
   {
-   "account": "xapa03",
-   "tweet_id": "2126353064596525528",
-   "url": "https://x.com/xapa03/status/2126353064596525528",
-   "summary": "The Paranoia Indicator once again nailed the top and the price level of 58,000$ has been hitted. When Bitcoin touched 62,000$ the Paranoia Indicator went in to the overheated…",
-   "timestamp": "2026-11-27T16:30:50+00:00",
-   "category": "BITCOIN",
-   "relevance": 92,
-   "text": "The Paranoia Indicator once again nailed the top and the price level of 58,000$ has been hitted.\n\nWhen Bitcoin touched 62,000$ the Paranoia Indicator went in to the overheated zone, easy game. \n\nI called it yesterday in our Discord, gave the perfect breakout timing for 7 am utc+4, visible in the previous Thread.\n\nWe can only celebrate, if Bitcoin reclaims 60,400$.\n\nOnce that happens, i expect 64/65k by next week! ⌛️\n",
-   "why": "Gegenposition zum aktuellen X-Konsens"
-  },
-  {
    "account": "jameslavish",
    "tweet_id": "2126388576510484935",
    "url": "https://x.com/jameslavish/status/2126388576510484935",
@@ -490,7 +518,7 @@
    "deadline": null,
    "time_horizon": null,
    "prediction_date": "2026-11-26T09:37:37+00:00",
-   "distance_pct": 11.1,
+   "distance_pct": 8.2,
    "conditions": null,
    "evidence": "A reclaim of this could push Bitcoin to $65,000."
   },
@@ -501,20 +529,20 @@
    "deadline": null,
    "time_horizon": null,
    "prediction_date": "2026-11-26T09:37:37+00:00",
-   "distance_pct": -0.8,
+   "distance_pct": -3.5,
    "conditions": null,
    "evidence": "A rejection here means BTC will likely drop below $58,000."
   },
   {
    "account": "xapa03",
-   "label": "BTC RANGE $60.600",
-   "url": "https://x.com/xapa03/status/2126221294329020562",
-   "deadline": null,
-   "time_horizon": null,
-   "prediction_date": "2026-11-27T07:47:14+00:00",
-   "distance_pct": 3.6,
+   "label": "BTC UP $82.000 (in May 2026)",
+   "url": "https://x.com/xapa03/status/2126775730231222308",
+   "deadline": "2026-05-31T23:59:59+00:00",
+   "time_horizon": "in May 2026",
+   "prediction_date": "2026-11-28T20:30:22+00:00",
+   "distance_pct": 36.5,
    "conditions": null,
-   "evidence": "It is possible for Bitcoin to revisit 60,600$ and then go up another time or rangebound here, jump out of the overheated zone and re enter it, happens sometimes."
+   "evidence": "The interesting part is that when Bitcoin hit those 749 days, it was trading at $8,200, while in May 2026 it was at $82,000, exactly 10x higher than in 2018."
   },
   {
    "account": "xapa03",
@@ -523,7 +551,7 @@
    "deadline": null,
    "time_horizon": null,
    "prediction_date": "2026-11-27T07:47:14+00:00",
-   "distance_pct": 6.0,
+   "distance_pct": 3.2,
    "conditions": null,
    "evidence": "Bitcoin has managed to reclaim this area, which suggests that the $62,000 level will serve as the first major resistance zone."
   },
@@ -534,7 +562,7 @@
    "deadline": null,
    "time_horizon": null,
    "prediction_date": "2026-11-27T07:47:14+00:00",
-   "distance_pct": 10.3,
+   "distance_pct": 7.4,
    "conditions": "Once the area around 62k is secured as support",
    "evidence": "Once the area around 62k is secured as support, even if only temporarily, $64,000 to $65,000 would be the next target, before Bitcoin could potentially fall back toward $58,000."
   }
@@ -555,13 +583,13 @@
    "main_share": 56,
    "account": "xapa03",
    "stance": "bullish",
-   "text": "#ShortTermSaturday Episode 10 (11/28/26)\n\n\n\n\"Force and physics - Hammers and Magnets\"🧲\n\n\n\n✒️My dear followers,\n\n\n\nheading into my already 10th session of STS feels truly amazing and overwhelming at th",
-   "url": "https://x.com/thebtcfrontierx/status/2126481190953603215"
+   "text": "Corona Pattern:\n\n\n\nhttps://x.com/xapa03/status/2125180517544808959?a=5fBPzNIyPBUsrhknt8w\nGood morning ☕️ In 2017, Bitcoin reached its peak and subsequently entered the bear market. Bitcoin found its b",
+   "url": "https://x.com/xapa03/status/2126776679809093779"
   },
   {
    "topic": "LIQUIDITY",
    "main": "expanding",
-   "main_share": 75,
+   "main_share": 78,
    "account": "timevalueofbtc",
    "stance": "contracting",
    "text": "Here is the paradox about bitcoin.\n\n\n\nIt looks like the worst asset in the world when liquidity falls. But when stocks really start to dump, those in power get SCARED, because everything can fall apar",
@@ -594,16 +622,17 @@
   },
   "LIQUIDITY": {
    "majority": "expanding",
-   "score": 75,
-   "n": 8,
+   "score": 78,
+   "n": 9,
    "counts": {
-    "expanding": 6,
+    "expanding": 7,
     "neutral": 1,
     "contracting": 1
    },
    "supporting": [
     "killaxbt",
     "osint613",
+    "tylerdurden",
     "tedpillows",
     "jameslavish",
     "danheld",
@@ -615,10 +644,10 @@
   },
   "FED": {
    "majority": "easing",
-   "score": 62,
-   "n": 8,
+   "score": 57,
+   "n": 7,
    "counts": {
-    "easing": 5,
+    "easing": 4,
     "neutral": 0,
     "tightening": 3
    },
@@ -626,7 +655,6 @@
     "killaxbt",
     "osint613",
     "zerohedge",
-    "danheld",
     "nolimitgains"
    ],
    "contrarians": [
@@ -658,30 +686,30 @@
   }
  },
  "btc_targets": {
-  "count": 6,
-  "median": 64500.0,
+  "count": 4,
+  "median": 82000.0,
   "low": 58000.0,
   "high": 1000000.0
  },
  "daily": {
   "report_date": "2026-11-29",
-  "generated_at": "2026-11-29T11:01:32.211327+00:00",
+  "generated_at": "2026-11-29T17:01:45.240461+00:00",
   "written_by": "rules",
   "window": {
-   "from": "2026-11-28T11:01:32.192447+00:00",
-   "to": "2026-11-29T11:01:32.211327+00:00"
+   "from": "2026-11-28T17:01:45.212425+00:00",
+   "to": "2026-11-29T17:01:45.240461+00:00"
   },
   "key_points": [
+   {
+    "text": "@xapa03 ändert Prognose: BTC RANGE $60.600 → BTC UP $82.000 (in May 2026)",
+    "ids": [
+     "2126775730231222308"
+    ]
+   },
    {
     "text": "@killaxbt ändert Prognose: BTC UP $95.000 → BTC RANGE $58.700",
     "ids": [
      "2126691508283658296"
-    ]
-   },
-   {
-    "text": "@killaxbt ändert Prognose: BTC RANGE $55.000–64.500 → BTC UP $95.000",
-    "ids": [
-     "2126398653682307304"
     ]
    },
    {
@@ -691,9 +719,9 @@
     ]
    },
    {
-    "text": "Neue BTC-Prognose von @killaxbt: BTC RANGE $58.700",
+    "text": "Neue BTC-Prognose von @xapa03: BTC UP $82.000 (in May 2026)",
     "ids": [
-     "2126691508283658296"
+     "2126775730231222308"
     ]
    },
    {
@@ -704,41 +732,49 @@
    }
   ],
   "sections": {
-   "TOP_DEVELOPMENTS": "@nolimitgains: I put $1,000 (on paper) into 9 Trump investments the public could buy, going back to 1995. $9,000 in. $487 left today. Here's every single one, and where the money went: Ok so the… · @jameslavish: Their own St. Louis Fed @stlouisfed says 88% of above-trend inflation is supply shocks. NEWS FLASH: You can't hike your way out of a supply problem. A rate hike doesn't lower the… · @killaxbt: As I stated a few days ago, $BTC has now put in its weekly high & weekly low. This is the current range we are developing & likely to trade within for a few weeks. Lots of ping…",
-   "BTC_OUTLOOK": "Stimmung 56 % bärisch (9/12 Accounts mit Meinung). Median offener Kursziele $64.500. @nolimitgains: I put $1,000 (on paper) into 9 Trump investments the public could buy, going back to 1995. $9,000 in. $487 left today. Here's every single one, and where the money went: Ok so the… · @killaxbt: As I stated a few days ago, $BTC has now put in its weekly high & weekly low. This is the current range we are developing & likely to trade within for a few weeks. Lots of ping… · @jameslavish: Absolute nonsense. Either this is fabricated or this person's friend has zero idea what they are talking about. Bitcoin's security is built on cryptographic hash math. AI models…",
-   "MACRO_OUTLOOK": "@nolimitgains: I put $1,000 (on paper) into 9 Trump investments the public could buy, going back to 1995. $9,000 in. $487 left today. Here's every single one, and where the money went: Ok so the… · @jameslavish: Their own St. Louis Fed @stlouisfed says 88% of above-trend inflation is supply shocks. NEWS FLASH: You can't hike your way out of a supply problem. A rate hike doesn't lower the… · @zerohedge: It's truly the height of hypocrisy to suggest that export controls are not motivated by corporate interests, given it's a policy that was LITERALLY born in Dario Amodei’s…",
+   "TOP_DEVELOPMENTS": "@nolimitgains: I put $1,000 (on paper) into 9 Trump investments the public could buy, going back to 1995. $9,000 in. $487 left today. Here's every single one, and where the money went: Ok so the… · @xapa03: Corona Pattern: Good morning ☕️ In 2017, Bitcoin reached its peak and subsequently entered the bear market. Bitcoin found its bottom, pumped nearly 30% below the previous all-time… · @jameslavish: Their own St. Louis Fed @stlouisfed says 88% of above-trend inflation is supply shocks. NEWS FLASH: You can't hike your way out of a supply problem. A rate hike doesn't lower the…",
+   "BTC_OUTLOOK": "Stimmung 56 % bärisch (9/12 Accounts mit Meinung). Median offener Kursziele $82.000. @nolimitgains: I put $1,000 (on paper) into 9 Trump investments the public could buy, going back to 1995. $9,000 in. $487 left today. Here's every single one, and where the money went: Ok so the… · @xapa03: Corona Pattern: Good morning ☕️ In 2017, Bitcoin reached its peak and subsequently entered the bear market. Bitcoin found its bottom, pumped nearly 30% below the previous all-time… · @killaxbt: Sentiment is so fucked up because we’ve been in a bear market for 417 days. So when you say we’re following the exact same pattern as past cycles, respectfully, stfu. 🤣 We are…",
+   "MACRO_OUTLOOK": "@nolimitgains: I put $1,000 (on paper) into 9 Trump investments the public could buy, going back to 1995. $9,000 in. $487 left today. Here's every single one, and where the money went: Ok so the… · @jameslavish: Their own St. Louis Fed @stlouisfed says 88% of above-trend inflation is supply shocks. NEWS FLASH: You can't hike your way out of a supply problem. A rate hike doesn't lower the… · @xapa03: 1.7 lowest Price call bitcoin:native Most people still don’t understand what this market is actually doing. Many are only focused on short term fear, red candles, inflation data,…",
    "GLOBAL_LIQUIDITY": "@nolimitgains: BREAKING: The Federal Reserve says 7 tech giants have over $3 TRILLION in AI commitments that don't show up on their balance sheets. Amazon, Alphabet, Broadcom, Meta, Microsoft,…",
-   "FED_RATES": "@jameslavish: Their own St. Louis Fed @stlouisfed says 88% of above-trend inflation is supply shocks. NEWS FLASH: You can't hike your way out of a supply problem. A rate hike doesn't lower the… · @nolimitgains: BREAKING: The Federal Reserve says 7 tech giants have over $3 TRILLION in AI commitments that don't show up on their balance sheets. Amazon, Alphabet, Broadcom, Meta, Microsoft,… · @zerohedge: S&P De-Rated 25%, Earnings Up 30%, And Still No Bottom: Goldman Says Traders Are Now Hunting For The Warsh Put",
+   "FED_RATES": "@jameslavish: Their own St. Louis Fed @stlouisfed says 88% of above-trend inflation is supply shocks. NEWS FLASH: You can't hike your way out of a supply problem. A rate hike doesn't lower the… · @xapa03: 1.7 lowest Price call bitcoin:native Most people still don’t understand what this market is actually doing. Many are only focused on short term fear, red candles, inflation data,… · @nolimitgains: BREAKING: The Federal Reserve says 7 tech giants have over $3 TRILLION in AI commitments that don't show up on their balance sheets. Amazon, Alphabet, Broadcom, Meta, Microsoft,…",
    "DXY_TREASURIES": "Keine relevanten Aussagen.",
-   "GOLD": "@danheld: For those confused as to why Bitcoin is better than gold educate yourself here👇",
+   "GOLD": "Keine relevanten Aussagen.",
    "GEOPOLITICS": "@nolimitgains: I put $1,000 (on paper) into 9 Trump investments the public could buy, going back to 1995. $9,000 in. $487 left today. Here's every single one, and where the money went: Ok so the… · @jameslavish: Their own St. Louis Fed @stlouisfed says 88% of above-trend inflation is supply shocks. NEWS FLASH: You can't hike your way out of a supply problem. A rate hike doesn't lower the… · @zerohedge: It's truly the height of hypocrisy to suggest that export controls are not motivated by corporate interests, given it's a policy that was LITERALLY born in Dario Amodei’s…",
-   "CONSENSUS": "BTC: 56 % bärisch (5/9) · Liquidität: 75 % expandierend (6/8) · Fed: 62 % lockernd (5/8) · Geopolitik-Risiko: 100 % erhöht (8/8)",
-   "CONTRARIAN": "@killaxbt (BTC bullisch): Sentiment is so fucked up because we’ve been in a bear market for 417 days.\n\n\n\nSo when you say we’re following the exact · @xapa03 (BTC bullisch): #ShortTermSaturday Episode 10 (11/28/26)\n\n\n\n\"Force and physics - Hammers and Magnets\"🧲\n\n\n\n✒️My dear followers,\n\n\n\nheadin · @timevalueofbtc (Liquidität schrumpfend): Here is the paradox about bitcoin.\n\n\n\nIt looks like the worst asset in the world when liquidity falls. But when stocks r · @tedpillows (Fed straffend): Silver, gold, stocks, crypto, everything’s crashing like there’s no tomorrow.\n\n\n\nAnd if the Fed hikes rates in December,"
+   "CONSENSUS": "BTC: 56 % bärisch (5/9) · Liquidität: 78 % expandierend (7/9) · Fed: 57 % lockernd (4/7) · Geopolitik-Risiko: 100 % erhöht (8/8)",
+   "CONTRARIAN": "@killaxbt (BTC bullisch): Sentiment is so fucked up because we’ve been in a bear market for 417 days.\n\n\n\nSo when you say we’re following the exact · @xapa03 (BTC bullisch): Corona Pattern:\n\n\n\nhttps://x.com/xapa03/status/2125180517544808959?a=5fBPzNIyPBUsrhknt8w\nGood morning ☕️ In 2017, Bitcoi · @timevalueofbtc (Liquidität schrumpfend): Here is the paradox about bitcoin.\n\n\n\nIt looks like the worst asset in the world when liquidity falls. But when stocks r · @tedpillows (Fed straffend): Silver, gold, stocks, crypto, everything’s crashing like there’s no tomorrow.\n\n\n\nAnd if the Fed hikes rates in December,"
   },
   "new_predictions": [
    {
-    "id": 214,
-    "account": "killaxbt",
-    "tweet_id": "2126691508283658296",
-    "prediction_date": "2026-11-28T14:55:42+00:00",
+    "id": 215,
+    "account": "xapa03",
+    "tweet_id": "2126775730231222308",
+    "prediction_date": "2026-11-28T20:30:22+00:00",
     "asset_or_metric": "BTC",
     "prediction_type": "PRICE_TARGET",
-    "direction": "RANGE",
-    "target": 58700.0,
+    "direction": "UP",
+    "target": 82000.0,
     "target_low": null,
     "target_high": null,
-    "deadline": null,
-    "time_horizon": null,
+    "deadline": "2026-05-31T23:59:59+00:00",
+    "time_horizon": "in May 2026",
     "conditions": null,
-    "status": "CORRECT",
-    "status_note": "Ziel $58.700 erreicht",
+    "status": "OPEN",
+    "status_note": null,
     "btc_price_when_prediction_made": 59323.2,
-    "evidence": "Based on my earlier analysis, BTC respected my 58.7K POI the first time around, then pushed up 5%.",
-    "label": "BTC RANGE $58.700",
-    "url": "https://x.com/killaxbt/status/2126691508283658296"
+    "evidence": "The interesting part is that when Bitcoin hit those 749 days, it was trading at $8,200, while in May 2026 it was at $82,000, exactly 10x higher than in 2018.",
+    "label": "BTC UP $82.000 (in May 2026)",
+    "url": "https://x.com/xapa03/status/2126775730231222308"
    }
   ],
   "updated_predictions": [
+   {
+    "account": "xapa03",
+    "change": "TARGET_CHANGED,TIMEFRAME_CHANGED",
+    "note": "BTC RANGE $60.600 → BTC UP $82.000 (in May 2026)",
+    "tweet_id": "2126775730231222308",
+    "url": "https://x.com/xapa03/status/2126775730231222308",
+    "detected_at": "2026-11-29T17:01:45.106163+00:00"
+   },
    {
     "account": "killaxbt",
     "change": "TARGET_CHANGED",
@@ -790,10 +826,22 @@
   ],
   "since_morning": {
    "since": "2026-11-29T06:00:00+00:00",
-   "relevant_posts": 2,
+   "relevant_posts": 11,
    "consensus_shifts": [],
    "new_predictions": 0,
    "posts": [
+    {
+     "account": "xapa03",
+     "tweet_id": "2127058224285425682",
+     "timestamp": "2026-11-29T15:12:54+00:00",
+     "relevance": 82,
+     "summary": "Bitcoin took exactly 2 days from top to bottom, then entered the green zone of the Paranoia Indicator and immediately pumped back up. Bitcoin dropped over 5% within a single 4h…",
+     "categories": [
+      "BITCOIN",
+      "BTC_TECHNICAL"
+     ],
+     "url": "https://x.com/xapa03/status/2127058224285425682"
+    },
     {
      "account": "nolimitgains",
      "tweet_id": "2126982306686464117",
@@ -819,16 +867,113 @@
       "GEOPOLITICS"
      ],
      "url": "https://x.com/nolimitgains/status/2126908919024963708"
+    },
+    {
+     "account": "timevalueofbtc",
+     "tweet_id": "2126812307997266213",
+     "timestamp": "2026-11-28T22:55:43+00:00",
+     "relevance": 76,
+     "summary": "Are there any mainstream traditional investors that had turned bullish on bitcoin over the past 2 years out there defending the case for investing in bitcoin today? Or only…",
+     "categories": [
+      "BITCOIN"
+     ],
+     "url": "https://x.com/timevalueofbtc/status/2126812307997266213"
+    },
+    {
+     "account": "xapa03",
+     "tweet_id": "2126776745252827504",
+     "timestamp": "2026-11-28T20:34:24+00:00",
+     "relevance": 68,
+     "summary": "Called the May High: $BTC the last time we saw that in 2022, we dropped almost 70%",
+     "categories": [
+      "BITCOIN"
+     ],
+     "url": "https://x.com/xapa03/status/2126776745252827504"
+    },
+    {
+     "account": "xapa03",
+     "tweet_id": "2126776713715884542",
+     "timestamp": "2026-11-28T20:34:16+00:00",
+     "relevance": 94,
+     "summary": "1.7 lowest Price call bitcoin:native Most people still don’t understand what this market is actually doing. Many are only focused on short term fear, red candles, inflation data,…",
+     "categories": [
+      "BITCOIN",
+      "INTEREST_RATES",
+      "INFLATION"
+     ],
+     "url": "https://x.com/xapa03/status/2126776713715884542"
+    },
+    {
+     "account": "xapa03",
+     "tweet_id": "2126776679809093779",
+     "timestamp": "2026-11-28T20:34:08+00:00",
+     "relevance": 100,
+     "summary": "Corona Pattern: Good morning ☕️ In 2017, Bitcoin reached its peak and subsequently entered the bear market. Bitcoin found its bottom, pumped nearly 30% below the previous all-time…",
+     "categories": [
+      "BITCOIN",
+      "BTC_PRICE"
+     ],
+     "url": "https://x.com/xapa03/status/2126776679809093779"
+    },
+    {
+     "account": "xapa03",
+     "tweet_id": "2126775730231222308",
+     "timestamp": "2026-11-28T20:30:22+00:00",
+     "relevance": 100,
+     "summary": "There has never been an exception! Whenever Bitcoin reached 749 days after the halving, it did fall into an absolute downtrend. I already published this call on May 10th, but it…",
+     "categories": [
+      "BITCOIN",
+      "BTC_TECHNICAL"
+     ],
+     "url": "https://x.com/xapa03/status/2126775730231222308"
+    },
+    {
+     "account": "tylerdurden",
+     "tweet_id": "2126656079320998009",
+     "timestamp": "2026-11-28T12:34:55+00:00",
+     "relevance": 61,
+     "summary": "Leopold dominated your feed today. Pushed by all the other parrot accounts they own. He was at FTX, by the way. This is fine. I’m of the opinion that Leopold was just used to…",
+     "categories": [
+      "LIQUIDITY",
+      "EQUITIES"
+     ],
+     "url": "https://x.com/tylerdurden/status/2126656079320998009"
+    },
+    {
+     "account": "tylerdurden",
+     "tweet_id": "2126632237143908838",
+     "timestamp": "2026-11-28T11:00:10+00:00",
+     "relevance": 67,
+     "summary": "For context I’m disspelling the myth that they’ll hack Bitcoin using Claude. The Jewish own Claude and Blackrock who hold Bitcoin. Wake the fuck up.",
+     "categories": [
+      "BITCOIN",
+      "BTC_ETF"
+     ],
+     "url": "https://x.com/tylerdurden/status/2126632237143908838"
+    },
+    {
+     "account": "tylerdurden",
+     "tweet_id": "2126631315915297262",
+     "timestamp": "2026-11-28T10:56:31+00:00",
+     "relevance": 85,
+     "summary": "They will never send Bitcoin to zero because then 3 very important Blackrock assets go to zero too. Tether, ZEC and Ethereum. This is the free money printer they’ve used for…",
+     "categories": [
+      "BITCOIN",
+      "BTC_ETF",
+      "LIQUIDITY",
+      "STABLECOINS"
+     ],
+     "url": "https://x.com/tylerdurden/status/2126631315915297262"
     }
    ]
   },
   "stats": {
-   "posts_new": 14,
-   "posts_relevant": 2,
-   "predictions_new": 0,
-   "predictions_updated": 0,
+   "posts_new": 22,
+   "posts_relevant": 9,
+   "predictions_new": 1,
+   "predictions_updated": 1,
    "invalidated": 0,
-   "posts_analysed": 14,
+   "posts_analysed": 23,
    "evaluated": 0
   }
  }
