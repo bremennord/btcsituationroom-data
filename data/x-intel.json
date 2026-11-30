@@ -1,23 +1,23 @@
 {
- "generated_at": "2026-11-30T05:17:52.378211+00:00",
- "btc_price": 60313.4,
+ "generated_at": "2026-11-30T11:09:40.373419+00:00",
+ "btc_price": 59689.4,
  "outlook": {
   "BTC": {
    "horizons": {
     "24h": {
-     "label": "bullisch",
+     "label": "zu wenige Aussagen",
      "counts": {
-      "pos": 2,
+      "pos": 1,
       "neu": 0,
       "neg": 0
      },
-     "accounts": 2
+     "accounts": 1
     },
     "3d": {
-     "label": "bullisch",
+     "label": "leicht bullisch",
      "counts": {
-      "pos": 4,
-      "neu": 0,
+      "pos": 3,
+      "neu": 1,
       "neg": 1
      },
      "accounts": 5
@@ -32,8 +32,8 @@
      "accounts": 7
     }
    },
-   "scenario": "Mehrheit (7 T): leicht bullisch. Wahrscheinlichste Zone laut Quellen: $57k–59k bis $61k–65k; Ausbruch über $61k–65k wäre das nächste Signal.",
-   "risk": "Bruch unter $57k–59k (genannt von @killaxbt, @tedpillows, @xapa03)",
+   "scenario": "Mehrheit (7 T): leicht bullisch. Wahrscheinlichste Zone laut Quellen: $57k–58k bis $60k–65k; Ausbruch über $60k–65k wäre das nächste Signal.",
+   "risk": "Bruch unter $57k–58k (genannt von @killaxbt, @tedpillows, @xapa03)",
    "consensus": {
     "pos": 4,
     "neu": 2,
@@ -41,10 +41,10 @@
    },
    "confidence": "Mittel",
    "levels": {
-    "support": "$57k–59k",
-    "resistance": "$61k–65k"
+    "support": "$57k–58k",
+    "resistance": "$60k–65k"
    },
-   "n_posts": 49,
+   "n_posts": 48,
    "sources": [
     {
      "account": "nolimitgains",
@@ -329,6 +329,13 @@
      "timestamp": "2026-11-27T18:47:03+00:00"
     },
     {
+     "account": "e_boeminghaus",
+     "tweet_id": "2127019102380150859",
+     "url": "https://x.com/e_boeminghaus/status/2127019102380150859",
+     "summary": "Taiwan kehrt dem Atomausstieg den Rücken. 62 Prozent der Bevölkerung stimmen für die Rückkehr zur Kernenergie. Es wird zunehmend einsam um das selbst ernannte Klimavorbild…",
+     "timestamp": "2026-11-29T12:37:26+00:00"
+    },
+    {
      "account": "zerohedge",
      "tweet_id": "2126888994646511640",
      "url": "https://x.com/zerohedge/status/2126888994646511640",
@@ -351,39 +358,31 @@
     },
     {
      "account": "e_boeminghaus",
+     "tweet_id": "2127330918922653729",
+     "url": "https://x.com/e_boeminghaus/status/2127330918922653729",
+     "summary": "Der deutsche Einzelhandel verliert gegenüber dem Vorjahr real 2,1 Prozent seines Umsatzes. Besonders stark betroffen ist der Lebensmittelhandel. Die Menschen in Deutschland werden…",
+     "timestamp": "2026-11-30T09:16:29+00:00"
+    },
+    {
+     "account": "e_boeminghaus",
      "tweet_id": "2126781160118530344",
      "url": "https://x.com/e_boeminghaus/status/2126781160118530344",
      "summary": "Meine Lieben, viele Arbeitnehmer werden schlichtweg das KI-Tempo/KI-Speed nicht mitgehen können. Wenn ich, wie letzte Woche, mit 5 Agenten die Arbeit von mehreren Wochen erledige,…",
      "timestamp": "2026-11-28T20:51:56+00:00"
-    },
-    {
-     "account": "e_boeminghaus",
-     "tweet_id": "2126719833345540327",
-     "url": "https://x.com/e_boeminghaus/status/2126719833345540327",
-     "summary": "👇👇👇👇👇👇👇 Seit 18 Jahren bin ich im Bereich Talent Akquisition bzw Personalsuche tätig. Davon seit 5 Jahren selbstständig. Vor allem für den Mittelstand. Noch nie war die Situation…",
-     "timestamp": "2026-11-28T16:48:15+00:00"
-    },
-    {
-     "account": "osint613",
-     "tweet_id": "2126294415719145962",
-     "url": "https://x.com/osint613/status/2126294415719145962",
-     "summary": "IDF: IDF forces foiled an attempt to smuggle six pistols on the eastern border Last night (Friday), during searches by IDF forces from the Valley and Valleys Brigade, six pistols…",
-     "timestamp": "2026-11-27T12:37:48+00:00"
     }
    ],
    "impact_kind": "Typisches Marktmuster (Systemeinschätzung, keine Prognose)"
   }
  },
  "changed": {
-  "since": "2026-11-29T17:18:46.197206+00:00",
+  "since": "2026-11-30T05:18:02.906589+00:00",
   "new": [],
   "changed": [],
-  "new_consensus": [
-   "Bitcoin: bullisch → leicht bullisch",
-   "Liquidität: leicht expandierend → expandierend"
-  ],
+  "new_consensus": [],
   "no_change": [
+   "Bitcoin bleibt leicht bullisch",
    "Makro bleibt neutral / gemischt",
+   "Liquidität bleibt expandierend",
    "Geopolitisches Risiko bleibt Hoch"
   ]
  },
@@ -485,7 +484,7 @@
    "deadline": null,
    "time_horizon": null,
    "prediction_date": "2026-11-26T09:37:37+00:00",
-   "distance_pct": 7.8,
+   "distance_pct": 9.0,
    "conditions": null,
    "evidence": "A reclaim of this could push Bitcoin to $65,000."
   },
@@ -496,7 +495,7 @@
    "deadline": null,
    "time_horizon": null,
    "prediction_date": "2026-11-26T09:37:37+00:00",
-   "distance_pct": -3.8,
+   "distance_pct": -2.7,
    "conditions": null,
    "evidence": "A rejection here means BTC will likely drop below $58,000."
   },
@@ -507,7 +506,7 @@
    "deadline": "2026-05-31T23:59:59+00:00",
    "time_horizon": "in May 2026",
    "prediction_date": "2026-11-28T20:30:22+00:00",
-   "distance_pct": 36.0,
+   "distance_pct": 37.5,
    "conditions": null,
    "evidence": "The interesting part is that when Bitcoin hit those 749 days, it was trading at $8,200, while in May 2026 it was at $82,000, exactly 10x higher than in 2018."
   },
@@ -518,7 +517,7 @@
    "deadline": null,
    "time_horizon": null,
    "prediction_date": "2026-11-27T07:47:14+00:00",
-   "distance_pct": 2.8,
+   "distance_pct": 4.0,
    "conditions": null,
    "evidence": "Bitcoin has managed to reclaim this area, which suggests that the $62,000 level will serve as the first major resistance zone."
   },
@@ -529,7 +528,7 @@
    "deadline": null,
    "time_horizon": null,
    "prediction_date": "2026-11-27T07:47:14+00:00",
-   "distance_pct": 7.0,
+   "distance_pct": 8.2,
    "conditions": "Once the area around 62k is secured as support",
    "evidence": "Once the area around 62k is secured as support, even if only temporarily, $64,000 to $65,000 would be the next target, before Bitcoin could potentially fall back toward $58,000."
   }
@@ -659,12 +658,12 @@
   "high": 1000000.0
  },
  "daily": {
-  "report_date": "2026-11-29",
-  "generated_at": "2026-11-30T05:01:27.966444+00:00",
+  "report_date": "2026-11-30",
+  "generated_at": "2026-11-30T11:01:42.687483+00:00",
   "written_by": "rules",
   "window": {
-   "from": "2026-11-29T05:01:27.935422+00:00",
-   "to": "2026-11-30T05:01:27.966444+00:00"
+   "from": "2026-11-29T11:01:42.654221+00:00",
+   "to": "2026-11-30T11:01:42.687483+00:00"
   },
   "key_points": [
    {
@@ -674,21 +673,9 @@
     ]
    },
    {
-    "text": "@killaxbt ändert Prognose: BTC UP $95.000 → BTC RANGE $58.700",
-    "ids": [
-     "2126691508283658296"
-    ]
-   },
-   {
     "text": "@zerohedge wechselt BTC-These: bullisch → bärisch",
     "ids": [
      "2126863134837354552"
-    ]
-   },
-   {
-    "text": "@nolimitgains: I put $1,000 (on paper) into 9 Trump investments the public could buy, going back to 1995. $9,000 in. $487 left today. Here's every single one, and where the money went: Ok so the…",
-    "ids": [
-     "2126908919024963708"
     ]
    },
    {
@@ -699,14 +686,14 @@
    }
   ],
   "sections": {
-   "TOP_DEVELOPMENTS": "@nolimitgains: I put $1,000 (on paper) into 9 Trump investments the public could buy, going back to 1995. $9,000 in. $487 left today. Here's every single one, and where the money went: Ok so the… · @xapa03: Bitcoin took exactly 2 days from top to bottom, then entered the green zone of the Paranoia Indicator and immediately pumped back up. Bitcoin dropped over 5% within a single 4h…",
-   "BTC_OUTLOOK": "Stimmung 56 % bärisch (9/12 Accounts mit Meinung). Median offener Kursziele $82.000. @nolimitgains: I put $1,000 (on paper) into 9 Trump investments the public could buy, going back to 1995. $9,000 in. $487 left today. Here's every single one, and where the money went: Ok so the… · @xapa03: Bitcoin took exactly 2 days from top to bottom, then entered the green zone of the Paranoia Indicator and immediately pumped back up. Bitcoin dropped over 5% within a single 4h…",
-   "MACRO_OUTLOOK": "@nolimitgains: I put $1,000 (on paper) into 9 Trump investments the public could buy, going back to 1995. $9,000 in. $487 left today. Here's every single one, and where the money went: Ok so the…",
+   "TOP_DEVELOPMENTS": "@xapa03: Bitcoin took exactly 2 days from top to bottom, then entered the green zone of the Paranoia Indicator and immediately pumped back up. Bitcoin dropped over 5% within a single 4h…",
+   "BTC_OUTLOOK": "Stimmung 56 % bärisch (9/12 Accounts mit Meinung). Median offener Kursziele $82.000. @xapa03: Bitcoin took exactly 2 days from top to bottom, then entered the green zone of the Paranoia Indicator and immediately pumped back up. Bitcoin dropped over 5% within a single 4h…",
+   "MACRO_OUTLOOK": "Keine relevanten Aussagen.",
    "GLOBAL_LIQUIDITY": "Keine relevanten Aussagen.",
-   "FED_RATES": "@nolimitgains: 42.5% of recent US college grads are working jobs that don't even require a degree. That's the New York Fed's own data, out this month. Sticker price for four years: about $120K…",
+   "FED_RATES": "Keine relevanten Aussagen.",
    "DXY_TREASURIES": "Keine relevanten Aussagen.",
    "GOLD": "Keine relevanten Aussagen.",
-   "GEOPOLITICS": "@nolimitgains: I put $1,000 (on paper) into 9 Trump investments the public could buy, going back to 1995. $9,000 in. $487 left today. Here's every single one, and where the money went: Ok so the…",
+   "GEOPOLITICS": "Keine relevanten Aussagen.",
    "CONSENSUS": "BTC: 56 % bärisch (5/9) · Liquidität: 78 % expandierend (7/9) · Fed: 57 % lockernd (4/7) · Geopolitik-Risiko: 100 % erhöht (8/8)",
    "CONTRARIAN": "@killaxbt (BTC bullisch): Sentiment is so fucked up because we’ve been in a bear market for 417 days.\n\n\n\nSo when you say we’re following the exact · @xapa03 (BTC bullisch): Corona Pattern:\n\n\n\nhttps://x.com/xapa03/status/2125180517544808959?a=5fBPzNIyPBUsrhknt8w\nGood morning ☕️ In 2017, Bitcoi · @timevalueofbtc (Liquidität schrumpfend): Here is the paradox about bitcoin.\n\n\n\nIt looks like the worst asset in the world when liquidity falls. But when stocks r · @tedpillows (Fed straffend): Silver, gold, stocks, crypto, everything’s crashing like there’s no tomorrow.\n\n\n\nAnd if the Fed hikes rates in December,"
   },
@@ -719,22 +706,6 @@
     "tweet_id": "2126775730231222308",
     "url": "https://x.com/xapa03/status/2126775730231222308",
     "detected_at": "2026-11-29T17:01:45.106163+00:00"
-   },
-   {
-    "account": "killaxbt",
-    "change": "TARGET_CHANGED",
-    "note": "BTC UP $95.000 → BTC RANGE $58.700",
-    "tweet_id": "2126691508283658296",
-    "url": "https://x.com/killaxbt/status/2126691508283658296",
-    "detected_at": "2026-11-29T05:01:33.106859+00:00"
-   },
-   {
-    "account": "killaxbt",
-    "change": "TARGET_CHANGED,CONDITION_CHANGED",
-    "note": "BTC RANGE $55.000–64.500 → BTC UP $95.000",
-    "tweet_id": "2126398653682307304",
-    "url": "https://x.com/killaxbt/status/2126398653682307304",
-    "detected_at": "2026-11-29T05:01:33.106859+00:00"
    }
   ],
   "invalidated_predictions": [],
@@ -748,155 +719,19 @@
    }
   ],
   "since_morning": {
-   "since": "2026-11-29T06:00:00+00:00",
-   "relevant_posts": 11,
+   "since": "2026-11-30T06:00:00+00:00",
+   "relevant_posts": 0,
    "consensus_shifts": [],
    "new_predictions": 0,
-   "posts": [
-    {
-     "account": "xapa03",
-     "tweet_id": "2127058224285425682",
-     "timestamp": "2026-11-29T15:12:54+00:00",
-     "relevance": 82,
-     "summary": "Bitcoin took exactly 2 days from top to bottom, then entered the green zone of the Paranoia Indicator and immediately pumped back up. Bitcoin dropped over 5% within a single 4h…",
-     "categories": [
-      "BITCOIN",
-      "BTC_TECHNICAL"
-     ],
-     "url": "https://x.com/xapa03/status/2127058224285425682"
-    },
-    {
-     "account": "nolimitgains",
-     "tweet_id": "2126982306686464117",
-     "timestamp": "2026-11-29T10:11:13+00:00",
-     "relevance": 78,
-     "summary": "42.5% of recent US college grads are working jobs that don't even require a degree. That's the New York Fed's own data, out this month. Sticker price for four years: about $120K…",
-     "categories": [
-      "FED",
-      "CREDIT"
-     ],
-     "url": "https://x.com/nolimitgains/status/2126982306686464117"
-    },
-    {
-     "account": "nolimitgains",
-     "tweet_id": "2126908919024963708",
-     "timestamp": "2026-11-29T05:19:37+00:00",
-     "relevance": 100,
-     "summary": "I put $1,000 (on paper) into 9 Trump investments the public could buy, going back to 1995. $9,000 in. $487 left today. Here's every single one, and where the money went: Ok so the…",
-     "categories": [
-      "BITCOIN",
-      "BTC_PRICE",
-      "EQUITIES",
-      "GEOPOLITICS"
-     ],
-     "url": "https://x.com/nolimitgains/status/2126908919024963708"
-    },
-    {
-     "account": "timevalueofbtc",
-     "tweet_id": "2126812307997266213",
-     "timestamp": "2026-11-28T22:55:43+00:00",
-     "relevance": 76,
-     "summary": "Are there any mainstream traditional investors that had turned bullish on bitcoin over the past 2 years out there defending the case for investing in bitcoin today? Or only…",
-     "categories": [
-      "BITCOIN"
-     ],
-     "url": "https://x.com/timevalueofbtc/status/2126812307997266213"
-    },
-    {
-     "account": "xapa03",
-     "tweet_id": "2126776745252827504",
-     "timestamp": "2026-11-28T20:34:24+00:00",
-     "relevance": 68,
-     "summary": "Called the May High: $BTC the last time we saw that in 2022, we dropped almost 70%",
-     "categories": [
-      "BITCOIN"
-     ],
-     "url": "https://x.com/xapa03/status/2126776745252827504"
-    },
-    {
-     "account": "xapa03",
-     "tweet_id": "2126776713715884542",
-     "timestamp": "2026-11-28T20:34:16+00:00",
-     "relevance": 94,
-     "summary": "1.7 lowest Price call bitcoin:native Most people still don’t understand what this market is actually doing. Many are only focused on short term fear, red candles, inflation data,…",
-     "categories": [
-      "BITCOIN",
-      "INTEREST_RATES",
-      "INFLATION"
-     ],
-     "url": "https://x.com/xapa03/status/2126776713715884542"
-    },
-    {
-     "account": "xapa03",
-     "tweet_id": "2126776679809093779",
-     "timestamp": "2026-11-28T20:34:08+00:00",
-     "relevance": 100,
-     "summary": "Corona Pattern: Good morning ☕️ In 2017, Bitcoin reached its peak and subsequently entered the bear market. Bitcoin found its bottom, pumped nearly 30% below the previous all-time…",
-     "categories": [
-      "BITCOIN",
-      "BTC_PRICE"
-     ],
-     "url": "https://x.com/xapa03/status/2126776679809093779"
-    },
-    {
-     "account": "xapa03",
-     "tweet_id": "2126775730231222308",
-     "timestamp": "2026-11-28T20:30:22+00:00",
-     "relevance": 100,
-     "summary": "There has never been an exception! Whenever Bitcoin reached 749 days after the halving, it did fall into an absolute downtrend. I already published this call on May 10th, but it…",
-     "categories": [
-      "BITCOIN",
-      "BTC_TECHNICAL"
-     ],
-     "url": "https://x.com/xapa03/status/2126775730231222308"
-    },
-    {
-     "account": "tylerdurden",
-     "tweet_id": "2126656079320998009",
-     "timestamp": "2026-11-28T12:34:55+00:00",
-     "relevance": 61,
-     "summary": "Leopold dominated your feed today. Pushed by all the other parrot accounts they own. He was at FTX, by the way. This is fine. I’m of the opinion that Leopold was just used to…",
-     "categories": [
-      "LIQUIDITY",
-      "EQUITIES"
-     ],
-     "url": "https://x.com/tylerdurden/status/2126656079320998009"
-    },
-    {
-     "account": "tylerdurden",
-     "tweet_id": "2126632237143908838",
-     "timestamp": "2026-11-28T11:00:10+00:00",
-     "relevance": 67,
-     "summary": "For context I’m disspelling the myth that they’ll hack Bitcoin using Claude. The Jewish own Claude and Blackrock who hold Bitcoin. Wake the fuck up.",
-     "categories": [
-      "BITCOIN",
-      "BTC_ETF"
-     ],
-     "url": "https://x.com/tylerdurden/status/2126632237143908838"
-    },
-    {
-     "account": "tylerdurden",
-     "tweet_id": "2126631315915297262",
-     "timestamp": "2026-11-28T10:56:31+00:00",
-     "relevance": 85,
-     "summary": "They will never send Bitcoin to zero because then 3 very important Blackrock assets go to zero too. Tether, ZEC and Ethereum. This is the free money printer they’ve used for…",
-     "categories": [
-      "BITCOIN",
-      "BTC_ETF",
-      "LIQUIDITY",
-      "STABLECOINS"
-     ],
-     "url": "https://x.com/tylerdurden/status/2126631315915297262"
-    }
-   ]
+   "posts": []
   },
   "stats": {
-   "posts_new": 0,
+   "posts_new": 13,
    "posts_relevant": 0,
    "predictions_new": 0,
    "predictions_updated": 0,
    "invalidated": 0,
-   "posts_analysed": 0,
+   "posts_analysed": 13,
    "evaluated": 0
   }
  }
