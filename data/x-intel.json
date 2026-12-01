@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-30T17:14:21.878110+00:00",
- "btc_price": 59013.0,
+ "generated_at": "2026-12-01T05:15:51.907960+00:00",
+ "btc_price": 60521.7,
  "outlook": {
   "BTC": {
    "horizons": {
@@ -8,43 +8,43 @@
      "label": "bullisch",
      "counts": {
       "pos": 2,
-      "neu": 0,
+      "neu": 1,
       "neg": 0
      },
-     "accounts": 2
+     "accounts": 3
     },
     "3d": {
      "label": "leicht bullisch",
      "counts": {
       "pos": 3,
-      "neu": 1,
+      "neu": 2,
       "neg": 1
      },
-     "accounts": 5
+     "accounts": 6
     },
     "7d": {
-     "label": "leicht bullisch",
+     "label": "neutral / gemischt",
      "counts": {
       "pos": 4,
-      "neu": 1,
-      "neg": 2
+      "neu": 0,
+      "neg": 3
      },
      "accounts": 7
     }
    },
-   "scenario": "Mehrheit (7 T): leicht bullisch. Wahrscheinlichste Zone laut Quellen: $57k–58k bis $59k–65k; Ausbruch über $59k–65k wäre das nächste Signal.",
-   "risk": "Bruch unter $57k–58k (genannt von @killaxbt, @tedpillows, @xapa03)",
+   "scenario": "Mehrheit (7 T): neutral / gemischt. Wahrscheinlichste Zone laut Quellen: $57k–60k bis $61k–65k; Ausbruch über $61k–65k wäre das nächste Signal.",
+   "risk": "Bruch unter $57k–60k (genannt von @killaxbt, @tedpillows, @xapa03)",
    "consensus": {
     "pos": 4,
-    "neu": 1,
-    "neg": 2
+    "neu": 0,
+    "neg": 3
    },
    "confidence": "Mittel",
    "levels": {
-    "support": "$57k–58k",
-    "resistance": "$59k–65k"
+    "support": "$57k–60k",
+    "resistance": "$61k–65k"
    },
-   "n_posts": 49,
+   "n_posts": 47,
    "sources": [
     {
      "account": "nolimitgains",
@@ -108,11 +108,11 @@
   "MACRO": {
    "horizons": {
     "24h": {
-     "label": "leicht Risk-Off",
+     "label": "Risk-Off",
      "counts": {
-      "pos": 1,
+      "pos": 0,
       "neu": 0,
-      "neg": 2
+      "neg": 3
      },
      "accounts": 3
     },
@@ -121,9 +121,9 @@
      "counts": {
       "pos": 2,
       "neu": 0,
-      "neg": 3
+      "neg": 4
      },
-     "accounts": 5
+     "accounts": 6
     },
     "7d": {
      "label": "neutral / gemischt",
@@ -136,11 +136,11 @@
     }
    },
    "drivers": [
-    "Fed restriktiv (8)",
+    "Fed restriktiv (9)",
     "wachsende Liquidität (7)",
     "Risk-Off-Stimmung (5)"
    ],
-   "risk": "Anstehende Termine in den Posts: PCE (8×), EARNINGS (3×), CPI (1×)",
+   "risk": "Anstehende Termine in den Posts: PCE (8×), EARNINGS (3×), JOBS REPORT (1×)",
    "consensus": {
     "pos": 3,
     "neu": 2,
@@ -199,11 +199,11 @@
      "timestamp": "2026-11-24T16:25:58+00:00"
     },
     {
-     "account": "nolimitgains",
-     "tweet_id": "2125091859542192340",
-     "url": "https://x.com/nolimitgains/status/2125091859542192340",
-     "summary": "THE NVIDIA INVESTIGATION Everybody thinks Jensen Huang got cleared yesterday and it's over. I read what Nvidia actually put out. It doesn't say he's cleared. There are still 5…",
-     "timestamp": "2026-11-24T04:59:16+00:00"
+     "account": "xapa03",
+     "tweet_id": "2126776713715884542",
+     "url": "https://x.com/xapa03/status/2126776713715884542",
+     "summary": "1.7 lowest Price call bitcoin:native Most people still don’t understand what this market is actually doing. Many are only focused on short term fear, red candles, inflation data,…",
+     "timestamp": "2026-11-28T20:34:16+00:00"
     }
    ]
   },
@@ -300,26 +300,26 @@
    "risk_level": "Hoch",
    "themes": [
     {
-     "name": "China / Taiwan",
-     "posts": 9,
-     "impact": [
-      "Risiko-Assets ↓",
-      "Chips ↓",
-      "USD ↑"
-     ]
-    },
-    {
      "name": "Nahost",
-     "posts": 7,
+     "posts": 11,
      "impact": [
       "Öl ↑",
       "Gold ↑",
       "Inflationsrisiko ↑",
       "Risiko-Assets ↓"
      ]
+    },
+    {
+     "name": "China / Taiwan",
+     "posts": 6,
+     "impact": [
+      "Risiko-Assets ↓",
+      "Chips ↓",
+      "USD ↑"
+     ]
     }
    ],
-   "n_posts": 24,
+   "n_posts": 25,
    "sources": [
     {
      "account": "nolimitgains",
@@ -343,18 +343,25 @@
      "timestamp": "2026-11-29T15:56:16+00:00"
     },
     {
-     "account": "nolimitgains",
-     "tweet_id": "2126374946091987417",
-     "url": "https://x.com/nolimitgains/status/2126374946091987417",
-     "summary": "The way Bloomberg found Nvidia chips in China is actually insane. A Chinese company used an Nvidia Blackwell rack as COLLATERAL for a loan and listed it in filings to regulators.…",
-     "timestamp": "2026-11-27T17:57:47+00:00"
+     "account": "osint613",
+     "tweet_id": "2127520421998477661",
+     "url": "https://x.com/osint613/status/2127520421998477661",
+     "summary": "NEW: U.S. Treasury Secretary Scott Bessent says Bank Sepah, an Iranian state bank serving the Islamic regime’s armed forces, has collapsed in the UK following UN and UK sanctions.…",
+     "timestamp": "2026-11-30T21:49:30+00:00"
     },
     {
      "account": "osint613",
-     "tweet_id": "2126387343246393709",
-     "url": "https://x.com/osint613/status/2126387343246393709",
-     "summary": "CENTCOM disabled a commercial vessel in the Gulf of Oman, Nov. 26, after the crew attempted to run the U.S. naval blockade, despite multiple warnings, following departure from…",
-     "timestamp": "2026-11-27T18:47:03+00:00"
+     "tweet_id": "2127524932099985710",
+     "url": "https://x.com/osint613/status/2127524932099985710",
+     "summary": "OSINT613 Exclusive: A burning vessel in the Hormuz, filmed hours ago (late evening local). The vessel remains unidentified at the moment. Media",
+     "timestamp": "2026-11-30T22:07:25+00:00"
+    },
+    {
+     "account": "osint613",
+     "tweet_id": "2127518354282029148",
+     "url": "https://x.com/osint613/status/2127518354282029148",
+     "summary": "UKMTO report #226 has been identified as BAHRI VLCC DORRA. Over the weekend, an unknown projectile hit a tanker on its port side as it moved outbound through the Strait of Hormuz.…",
+     "timestamp": "2026-11-30T21:41:17+00:00"
     },
     {
      "account": "e_boeminghaus",
@@ -369,54 +376,32 @@
      "url": "https://x.com/nolimitgains/status/2127404583139864807",
      "summary": "Nvidia $NVDA is at $147. One analyst has a $300 target on it. The next 72 hours decide which way it goes. 3 things to watch, and the first one starts TOMORROW: 1: Washington.…",
      "timestamp": "2026-11-30T14:09:12+00:00"
-    },
-    {
-     "account": "zerohedge",
-     "tweet_id": "2126888994646511640",
-     "url": "https://x.com/zerohedge/status/2126888994646511640",
-     "summary": "Larry Johnson: Ships Are Blowing Up In Hormuz And Washington Has Gone Strangely Quiet",
-     "timestamp": "2026-11-29T04:00:26+00:00"
     }
    ],
    "impact_kind": "Typisches Marktmuster (Systemeinschätzung, keine Prognose)"
   }
  },
  "changed": {
-  "since": "2026-11-30T11:09:49.968834+00:00",
+  "since": "2026-11-30T17:14:30.999897+00:00",
   "new": [
    {
-    "account": "timevalueofbtc",
-    "text": "FED_FUNDS HIKE",
-    "url": "https://x.com/timevalueofbtc/status/2127411500394676361"
+    "account": "tedpillows",
+    "text": "I don't think most people are ready for what could happen in December. Funds have de-levered massively. Stocks got cheap fast. Bill Ackman just said it out loud: a bull run into…",
+    "url": "https://x.com/tedpillows/status/2127438902084395320"
    },
    {
-    "account": "killaxbt",
-    "text": "BTC DOWN $50.000",
-    "url": "https://x.com/killaxbt/status/2126959179579412631"
-   },
-   {
-    "account": "killaxbt",
-    "text": "Yes, $BTC has tested realized price every cycle, deviating below it before forming a macro bottom. Realized price is currently around 52K, with a deviation into the mid 40Ks.…",
-    "url": "https://x.com/killaxbt/status/2126959179579412631"
-   },
-   {
-    "account": "killaxbt",
-    "text": "The short squeeze next year will be glorious. If you look at every single midterm since 1978 & what what happens 6-12 months after, the average return is 10.8%-13%. Either the Fed…",
-    "url": "https://x.com/killaxbt/status/2127003680935211013"
-   },
-   {
-    "account": "nolimitgains",
-    "text": "📉 JUST IN: Iran's currency collapses past 3 million rials per US dollar, the lowest in its history. The US Treasury says Iran hasn't loaded a single oil tanker since August.…",
-    "url": "https://x.com/nolimitgains/status/2127069138627797462"
+    "account": "osint613",
+    "text": "NEW: U.S. Treasury Secretary Scott Bessent says Bank Sepah, an Iranian state bank serving the Islamic regime’s armed forces, has collapsed in the UK following UN and UK sanctions.…",
+    "url": "https://x.com/osint613/status/2127520421998477661"
    }
   ],
   "changed": [],
-  "new_consensus": [],
+  "new_consensus": [
+   "Bitcoin: leicht bullisch → neutral / gemischt"
+  ],
   "no_change": [
-   "Bitcoin bleibt leicht bullisch",
    "Makro bleibt neutral / gemischt",
-   "Liquidität bleibt expandierend",
-   "Geopolitisches Risiko bleibt Hoch"
+   "Liquidität bleibt expandierend"
   ]
  },
  "important_posts": [
@@ -517,20 +502,9 @@
    "deadline": null,
    "time_horizon": null,
    "prediction_date": "2026-11-26T09:37:37+00:00",
-   "distance_pct": 10.4,
+   "distance_pct": 7.6,
    "conditions": null,
    "evidence": "A reclaim of this could push Bitcoin to $65,000."
-  },
-  {
-   "account": "tedpillows",
-   "label": "BTC DOWN $58.000",
-   "url": "https://x.com/tedpillows/status/2125886684281881066",
-   "deadline": null,
-   "time_horizon": null,
-   "prediction_date": "2026-11-26T09:37:37+00:00",
-   "distance_pct": -1.5,
-   "conditions": null,
-   "evidence": "A rejection here means BTC will likely drop below $58,000."
   },
   {
    "account": "xapa03",
@@ -539,7 +513,7 @@
    "deadline": "2026-05-31T23:59:59+00:00",
    "time_horizon": "in May 2026",
    "prediction_date": "2026-11-28T20:30:22+00:00",
-   "distance_pct": 39.2,
+   "distance_pct": 35.7,
    "conditions": null,
    "evidence": "The interesting part is that when Bitcoin hit those 749 days, it was trading at $8,200, while in May 2026 it was at $82,000, exactly 10x higher than in 2018."
   },
@@ -550,7 +524,7 @@
    "deadline": null,
    "time_horizon": null,
    "prediction_date": "2026-11-27T07:47:14+00:00",
-   "distance_pct": 5.3,
+   "distance_pct": 2.6,
    "conditions": null,
    "evidence": "Bitcoin has managed to reclaim this area, which suggests that the $62,000 level will serve as the first major resistance zone."
   },
@@ -561,9 +535,20 @@
    "deadline": null,
    "time_horizon": null,
    "prediction_date": "2026-11-27T07:47:14+00:00",
-   "distance_pct": 9.5,
+   "distance_pct": 6.7,
    "conditions": "Once the area around 62k is secured as support",
    "evidence": "Once the area around 62k is secured as support, even if only temporarily, $64,000 to $65,000 would be the next target, before Bitcoin could potentially fall back toward $58,000."
+  },
+  {
+   "account": "danheld",
+   "label": "BTC UP $1.000.000",
+   "url": "https://x.com/danheld/status/2117298145818186002",
+   "deadline": null,
+   "time_horizon": null,
+   "prediction_date": "2026-11-02T16:49:50+00:00",
+   "distance_pct": 1554.7,
+   "conditions": "If everyone in the world understood Bitcoin",
+   "evidence": "If everyone in the world understood Bitcoin, and the current macro environment, then the price would be $1M-$10M per Bitcoin."
   }
  ],
  "contrarian": [
@@ -642,23 +627,24 @@
    ]
   },
   "FED": {
-   "majority": "easing",
-   "score": 43,
+   "majority": "tightening",
+   "score": 57,
    "n": 7,
    "counts": {
     "easing": 3,
-    "neutral": 1,
-    "tightening": 3
+    "neutral": 0,
+    "tightening": 4
    },
    "supporting": [
-    "killaxbt",
-    "osint613",
-    "nolimitgains"
-   ],
-   "contrarians": [
+    "zerohedge",
     "tedpillows",
     "jameslavish",
     "timevalueofbtc"
+   ],
+   "contrarians": [
+    "killaxbt",
+    "osint613",
+    "nolimitgains"
    ]
   },
   "GEO": {
@@ -684,26 +670,20 @@
   }
  },
  "btc_targets": {
-  "count": 4,
+  "count": 3,
   "median": 82000.0,
-  "low": 58000.0,
+  "low": 65000.0,
   "high": 1000000.0
  },
  "daily": {
   "report_date": "2026-11-30",
-  "generated_at": "2026-11-30T17:01:49.363891+00:00",
+  "generated_at": "2026-12-01T05:01:51.579303+00:00",
   "written_by": "rules",
   "window": {
-   "from": "2026-11-29T17:01:49.338145+00:00",
-   "to": "2026-11-30T17:01:49.363891+00:00"
+   "from": "2026-11-30T05:01:51.547799+00:00",
+   "to": "2026-12-01T05:01:51.579303+00:00"
   },
   "key_points": [
-   {
-    "text": "@zerohedge wechselt BTC-These: bullisch → bärisch",
-    "ids": [
-     "2126863134837354552"
-    ]
-   },
    {
     "text": "@timevalueofbtc: Not only is a Fed hike priced in (quiet period has begun thank God) for December 9th, the odds currently have them going back to back. Bring your weather gear.",
     "ids": [
@@ -717,9 +697,9 @@
     ]
    },
    {
-    "text": "@nolimitgains: JUST IN: Home sales are falling on four continents at the same time. North America: US pending home sales just hit the lowest level since records began in 2001. Canada's sales are…",
+    "text": "@tedpillows: I don't think most people are ready for what could happen in December. Funds have de-levered massively. Stocks got cheap fast. Bill Ackman just said it out loud: a bull run into…",
     "ids": [
-     "2127250832965919018"
+     "2127438902084395320"
     ]
    },
    {
@@ -727,19 +707,25 @@
     "ids": [
      "2127405423036629335"
     ]
+   },
+   {
+    "text": "@osint613: NEW: U.S. Treasury Secretary Scott Bessent says Bank Sepah, an Iranian state bank serving the Islamic regime’s armed forces, has collapsed in the UK following UN and UK sanctions.…",
+    "ids": [
+     "2127520421998477661"
+    ]
    }
   ],
   "sections": {
-   "TOP_DEVELOPMENTS": "@timevalueofbtc: Not only is a Fed hike priced in (quiet period has begun thank God) for December 9th, the odds currently have them going back to back. Bring your weather gear. · @nolimitgains: READ THIS BEFORE IT’S TOO LATE… The fastest hack on record took 27 SECONDS to spread through a company. And now hackers have AI. Cybersecurity is the next BIG trade imo. 4 reasons… · @killaxbt: Buying $BTC now is equivalent to buying 20K last cycle. Uncertainty is everywhere, and that, my friends, is one of the reasons I believe BTC will outperform every other asset…",
-   "BTC_OUTLOOK": "Stimmung 56 % bärisch (9/12 Accounts mit Meinung). Median offener Kursziele $82.000. @nolimitgains: READ THIS BEFORE IT’S TOO LATE… The fastest hack on record took 27 SECONDS to spread through a company. And now hackers have AI. Cybersecurity is the next BIG trade imo. 4 reasons… · @killaxbt: Buying $BTC now is equivalent to buying 20K last cycle. Uncertainty is everywhere, and that, my friends, is one of the reasons I believe BTC will outperform every other asset… · @jameslavish: In order to help defuse economic uncertainty, which I think is a responsible thing to do, I will further disclose that I do not believe that this result affects major…",
-   "MACRO_OUTLOOK": "@nolimitgains: READ THIS BEFORE IT’S TOO LATE… The fastest hack on record took 27 SECONDS to spread through a company. And now hackers have AI. Cybersecurity is the next BIG trade imo. 4 reasons…",
+   "TOP_DEVELOPMENTS": "@timevalueofbtc: Not only is a Fed hike priced in (quiet period has begun thank God) for December 9th, the odds currently have them going back to back. Bring your weather gear. · @nolimitgains: READ THIS BEFORE IT’S TOO LATE… The fastest hack on record took 27 SECONDS to spread through a company. And now hackers have AI. Cybersecurity is the next BIG trade imo. 4 reasons… · @tedpillows: I don't think most people are ready for what could happen in December. Funds have de-levered massively. Stocks got cheap fast. Bill Ackman just said it out loud: a bull run into…",
+   "BTC_OUTLOOK": "Stimmung 56 % bärisch (9/12 Accounts mit Meinung). Median offener Kursziele $82.000. @nolimitgains: READ THIS BEFORE IT’S TOO LATE… The fastest hack on record took 27 SECONDS to spread through a company. And now hackers have AI. Cybersecurity is the next BIG trade imo. 4 reasons… · @killaxbt: Buying $BTC now is equivalent to buying 20K last cycle. Uncertainty is everywhere, and that, my friends, is one of the reasons I believe BTC will outperform every other asset… · @tedpillows: $BTC decision time is very close. Break above $61K, and it'll pump to $65,000. Lose $58.5K, and a new low could happen. Currently, buyers are absorbing the sell pressure, so an…",
+   "MACRO_OUTLOOK": "@nolimitgains: READ THIS BEFORE IT’S TOO LATE… The fastest hack on record took 27 SECONDS to spread through a company. And now hackers have AI. Cybersecurity is the next BIG trade imo. 4 reasons… · @tedpillows: I don't think most people are ready for what could happen in December. Funds have de-levered massively. Stocks got cheap fast. Bill Ackman just said it out loud: a bull run into… · @osint613: NEW: U.S. Treasury Secretary Scott Bessent says Bank Sepah, an Iranian state bank serving the Islamic regime’s armed forces, has collapsed in the UK following UN and UK sanctions.…",
    "GLOBAL_LIQUIDITY": "Keine relevanten Aussagen.",
-   "FED_RATES": "@timevalueofbtc: Not only is a Fed hike priced in (quiet period has begun thank God) for December 9th, the odds currently have them going back to back. Bring your weather gear. · @nolimitgains: JUST IN: Home sales are falling on four continents at the same time. North America: US pending home sales just hit the lowest level since records began in 2001. Canada's sales are… · @zerohedge: Dec rate hike odds back over 100%",
-   "DXY_TREASURIES": "@nolimitgains: JUST IN: Home sales are falling on four continents at the same time. North America: US pending home sales just hit the lowest level since records began in 2001. Canada's sales are…",
+   "FED_RATES": "@timevalueofbtc: Not only is a Fed hike priced in (quiet period has begun thank God) for December 9th, the odds currently have them going back to back. Bring your weather gear. · @tedpillows: I don't think most people are ready for what could happen in December. Funds have de-levered massively. Stocks got cheap fast. Bill Ackman just said it out loud: a bull run into… · @zerohedge: Dec rate hike odds back over 100%",
+   "DXY_TREASURIES": "@osint613: NEW: U.S. Treasury Secretary Scott Bessent says Bank Sepah, an Iranian state bank serving the Islamic regime’s armed forces, has collapsed in the UK following UN and UK sanctions.…",
    "GOLD": "Keine relevanten Aussagen.",
-   "GEOPOLITICS": "@nolimitgains: READ THIS BEFORE IT’S TOO LATE… The fastest hack on record took 27 SECONDS to spread through a company. And now hackers have AI. Cybersecurity is the next BIG trade imo. 4 reasons…",
-   "CONSENSUS": "BTC: 56 % bärisch (5/9) · Liquidität: 78 % expandierend (7/9) · Fed: 43 % lockernd (3/7) · Geopolitik-Risiko: 100 % erhöht (8/8)",
-   "CONTRARIAN": "@killaxbt (BTC bullisch): Buying $BTC now is equivalent to buying 20K last cycle. \n\n\n\nUncertainty is everywhere, and that, my friends, is one of t · @xapa03 (BTC bullisch): Corona Pattern:\n\n\n\nhttps://x.com/xapa03/status/2125180517544808959?a=5fBPzNIyPBUsrhknt8w\nGood morning ☕️ In 2017, Bitcoi · @timevalueofbtc (Liquidität schrumpfend): Here is the paradox about bitcoin.\n\n\n\nIt looks like the worst asset in the world when liquidity falls. But when stocks r · @tedpillows (Fed straffend): Silver, gold, stocks, crypto, everything’s crashing like there’s no tomorrow.\n\n\n\nAnd if the Fed hikes rates in December,"
+   "GEOPOLITICS": "@nolimitgains: READ THIS BEFORE IT’S TOO LATE… The fastest hack on record took 27 SECONDS to spread through a company. And now hackers have AI. Cybersecurity is the next BIG trade imo. 4 reasons… · @osint613: NEW: U.S. Treasury Secretary Scott Bessent says Bank Sepah, an Iranian state bank serving the Islamic regime’s armed forces, has collapsed in the UK following UN and UK sanctions.…",
+   "CONSENSUS": "BTC: 56 % bärisch (5/9) · Liquidität: 78 % expandierend (7/9) · Fed: 57 % straffend (4/7) · Geopolitik-Risiko: 100 % erhöht (8/8)",
+   "CONTRARIAN": "@killaxbt (BTC bullisch): Buying $BTC now is equivalent to buying 20K last cycle. \n\n\n\nUncertainty is everywhere, and that, my friends, is one of t · @xapa03 (BTC bullisch): Corona Pattern:\n\n\n\nhttps://x.com/xapa03/status/2125180517544808959?a=5fBPzNIyPBUsrhknt8w\nGood morning ☕️ In 2017, Bitcoi · @timevalueofbtc (Liquidität schrumpfend): Here is the paradox about bitcoin.\n\n\n\nIt looks like the worst asset in the world when liquidity falls. But when stocks r · @killaxbt (Fed lockernd): $BTC | The monthly open pivot is approaching.\n\n\n\n8 of the last 9 monthly opens led to a decent move higher.\n\n\n\nMost of t"
   },
   "new_predictions": [
    {
@@ -766,21 +752,110 @@
   ],
   "updated_predictions": [],
   "invalidated_predictions": [],
-  "thesis_changes": [
-   {
-    "account": "zerohedge",
-    "topic": "BTC",
-    "from": "bullish",
-    "to": "bearish",
-    "tweet_id": "2126863134837354552"
-   }
-  ],
+  "thesis_changes": [],
   "since_morning": {
    "since": "2026-11-30T06:00:00+00:00",
-   "relevant_posts": 14,
-   "consensus_shifts": [],
+   "relevant_posts": 23,
+   "consensus_shifts": [
+    {
+     "topic": "FED",
+     "from": {
+      "majority": "easing",
+      "score": 57,
+      "n": 7
+     },
+     "to": {
+      "majority": "tightening",
+      "score": 57,
+      "n": 7
+     }
+    }
+   ],
    "new_predictions": 1,
    "posts": [
+    {
+     "account": "osint613",
+     "tweet_id": "2127520421998477661",
+     "timestamp": "2026-11-30T21:49:30+00:00",
+     "relevance": 85,
+     "summary": "NEW: U.S. Treasury Secretary Scott Bessent says Bank Sepah, an Iranian state bank serving the Islamic regime’s armed forces, has collapsed in the UK following UN and UK sanctions.…",
+     "categories": [
+      "US_TREASURIES",
+      "BANKING",
+      "GEOPOLITICS"
+     ],
+     "url": "https://x.com/osint613/status/2127520421998477661"
+    },
+    {
+     "account": "tedpillows",
+     "tweet_id": "2127496653154513185",
+     "timestamp": "2026-11-30T20:15:03+00:00",
+     "relevance": 66,
+     "summary": "Over $500,000,000,000 has been added to the US stock market today. And this is what Bitcoin is doing.",
+     "categories": [
+      "BITCOIN",
+      "EQUITIES"
+     ],
+     "url": "https://x.com/tedpillows/status/2127496653154513185"
+    },
+    {
+     "account": "tedpillows",
+     "tweet_id": "2127479319014301921",
+     "timestamp": "2026-11-30T19:06:10+00:00",
+     "relevance": 70,
+     "summary": "$BTC is set to close its worst month since June 2022. November turned out to be the most brutal month of this bear market. Media",
+     "categories": [
+      "BITCOIN"
+     ],
+     "url": "https://x.com/tedpillows/status/2127479319014301921"
+    },
+    {
+     "account": "tedpillows",
+     "tweet_id": "2127461580841406800",
+     "timestamp": "2026-11-30T17:55:41+00:00",
+     "relevance": 70,
+     "summary": "Whales are buying $BTC for the first time since September 2025.",
+     "categories": [
+      "BITCOIN"
+     ],
+     "url": "https://x.com/tedpillows/status/2127461580841406800"
+    },
+    {
+     "account": "tedpillows",
+     "tweet_id": "2127442831467770126",
+     "timestamp": "2026-11-30T16:41:11+00:00",
+     "relevance": 62,
+     "summary": "I feel like we’ve entered that boring, slow bottoming phase. I mean, we could still go lower, but if the Fed isn’t hawkish, I think we could see a nice relief rally. And once…",
+     "categories": [
+      "FED"
+     ],
+     "url": "https://x.com/tedpillows/status/2127442831467770126"
+    },
+    {
+     "account": "tedpillows",
+     "tweet_id": "2127438902084395320",
+     "timestamp": "2026-11-30T16:25:34+00:00",
+     "relevance": 92,
+     "summary": "I don't think most people are ready for what could happen in December. Funds have de-levered massively. Stocks got cheap fast. Bill Ackman just said it out loud: a bull run into…",
+     "categories": [
+      "FED",
+      "INTEREST_RATES",
+      "EQUITIES",
+      "REGULATION"
+     ],
+     "url": "https://x.com/tedpillows/status/2127438902084395320"
+    },
+    {
+     "account": "tedpillows",
+     "tweet_id": "2127424806052323818",
+     "timestamp": "2026-11-30T15:29:34+00:00",
+     "relevance": 62,
+     "summary": "Another day where $BTC selling started right after the US market open. Institutions aren't done yet.",
+     "categories": [
+      "BITCOIN"
+     ],
+     "url": "https://x.com/tedpillows/status/2127424806052323818"
+    },
     {
      "account": "zerohedge",
      "tweet_id": "2127419400659648756",
@@ -827,6 +902,28 @@
       "BTC_PRICE"
      ],
      "url": "https://x.com/killaxbt/status/2127405423036629335"
+    },
+    {
+     "account": "tedpillows",
+     "tweet_id": "2127394483419730060",
+     "timestamp": "2026-11-30T13:29:04+00:00",
+     "relevance": 76,
+     "summary": "$BTC decision time is very close. Break above $61K, and it'll pump to $65,000. Lose $58.5K, and a new low could happen. Currently, buyers are absorbing the sell pressure, so an…",
+     "categories": [
+      "BITCOIN"
+     ],
+     "url": "https://x.com/tedpillows/status/2127394483419730060"
+    },
+    {
+     "account": "tedpillows",
+     "tweet_id": "2127386338240700571",
+     "timestamp": "2026-11-30T12:56:42+00:00",
+     "relevance": 70,
+     "summary": "Saylor buys $71,500,000 in $BTC last week. Decent Buy.",
+     "categories": [
+      "BITCOIN"
+     ],
+     "url": "https://x.com/tedpillows/status/2127386338240700571"
     },
     {
      "account": "jameslavish",
@@ -960,13 +1057,13 @@
    ]
   },
   "stats": {
-   "posts_new": 50,
-   "posts_relevant": 14,
-   "predictions_new": 2,
+   "posts_new": 67,
+   "posts_relevant": 9,
+   "predictions_new": 0,
    "predictions_updated": 0,
-   "invalidated": 1,
-   "posts_analysed": 50,
-   "evaluated": 0
+   "invalidated": 0,
+   "posts_analysed": 67,
+   "evaluated": 1
   }
  }
 }
