@@ -1,50 +1,50 @@
 {
- "generated_at": "2026-12-01T11:13:01.088130+00:00",
- "btc_price": 61263.6,
+ "generated_at": "2026-12-01T17:13:38.177522+00:00",
+ "btc_price": 60790.7,
  "outlook": {
   "BTC": {
    "horizons": {
     "24h": {
-     "label": "neutral / gemischt",
+     "label": "leicht bullisch",
      "counts": {
-      "pos": 1,
-      "neu": 1,
+      "pos": 2,
+      "neu": 0,
       "neg": 1
      },
      "accounts": 3
     },
     "3d": {
-     "label": "neutral / gemischt",
+     "label": "leicht bullisch",
      "counts": {
-      "pos": 2,
-      "neu": 2,
+      "pos": 3,
+      "neu": 1,
       "neg": 2
      },
      "accounts": 6
     },
     "7d": {
-     "label": "neutral / gemischt",
+     "label": "leicht bullisch",
      "counts": {
       "pos": 3,
       "neu": 2,
-      "neg": 2
+      "neg": 1
      },
-     "accounts": 7
+     "accounts": 6
     }
    },
-   "scenario": "Mehrheit (7 T): neutral / gemischt. Wahrscheinlichste Zone laut Quellen: $57k–60k bis $62k–65k; Ausbruch über $62k–65k wäre das nächste Signal.",
+   "scenario": "Mehrheit (7 T): leicht bullisch. Wahrscheinlichste Zone laut Quellen: $57k–60k bis $61k–65k; Ausbruch über $61k–65k wäre das nächste Signal.",
    "risk": "Bruch unter $57k–60k (genannt von @killaxbt, @tedpillows, @xapa03)",
    "consensus": {
     "pos": 3,
     "neu": 2,
-    "neg": 2
+    "neg": 1
    },
    "confidence": "Niedrig",
    "levels": {
     "support": "$57k–60k",
-    "resistance": "$62k–65k"
+    "resistance": "$61k–65k"
    },
-   "n_posts": 47,
+   "n_posts": 44,
    "sources": [
     {
      "account": "xapa03",
@@ -108,10 +108,10 @@
   "MACRO": {
    "horizons": {
     "24h": {
-     "label": "leicht Risk-Off",
+     "label": "neutral / gemischt",
      "counts": {
-      "pos": 1,
-      "neu": 1,
+      "pos": 2,
+      "neu": 0,
       "neg": 2
      },
      "accounts": 4
@@ -129,8 +129,8 @@
      "label": "neutral / gemischt",
      "counts": {
       "pos": 4,
-      "neu": 1,
-      "neg": 4
+      "neu": 0,
+      "neg": 5
      },
      "accounts": 9
     }
@@ -138,17 +138,24 @@
    "drivers": [
     "Fed restriktiv (9)",
     "wachsende Liquidität (7)",
-    "Risk-Off-Stimmung (5)"
+    "Fed-Lockerung (5)"
    ],
    "risk": "Anstehende Termine in den Posts: PCE (8×), EARNINGS (3×), JOBS REPORT (1×)",
    "consensus": {
     "pos": 4,
-    "neu": 1,
-    "neg": 4
+    "neu": 0,
+    "neg": 5
    },
-   "confidence": "Niedrig",
-   "n_posts": 24,
+   "confidence": "Mittel",
+   "n_posts": 29,
    "sources": [
+    {
+     "account": "tedpillows",
+     "tweet_id": "2127784411877794235",
+     "url": "https://x.com/tedpillows/status/2127784411877794235",
+     "summary": "The Fed is now projected to hike rates by 25 bps this month.",
+     "timestamp": "2026-12-01T15:18:30+00:00"
+    },
     {
      "account": "timevalueofbtc",
      "tweet_id": "2127411500394676361",
@@ -192,33 +199,17 @@
      "timestamp": "2026-11-25T04:46:51+00:00"
     },
     {
-     "account": "tedpillows",
-     "tweet_id": "2125264674673377346",
-     "url": "https://x.com/tedpillows/status/2125264674673377346",
-     "summary": "There's now a 92% chance of a 25 bps Fed rate hike next month. And with inflation running way above the Fed's 2% target, there could be more hikes until something breaks into the…",
-     "timestamp": "2026-11-24T16:25:58+00:00"
-    },
-    {
-     "account": "timevalueofbtc",
-     "tweet_id": "2127573447115252163",
-     "url": "https://x.com/timevalueofbtc/status/2127573447115252163",
-     "summary": "Elevated SOFR spread to Fed's reserve rate, and Standing repo usage on month end suggests the Fed is around the corner with money markets support. I made a quick explainer on what…",
-     "timestamp": "2026-12-01T01:20:12+00:00"
+     "account": "zerohedge",
+     "tweet_id": "2127773574995779816",
+     "url": "https://x.com/zerohedge/status/2127773574995779816",
+     "summary": "\"About To Make A Big Mistake\": Apollo's Slok Says Warsh Is Repeating Trichet's 2011 Blunder, Lists 10 Reasons Not To Hike",
+     "timestamp": "2026-12-01T14:35:27+00:00"
     }
    ]
   },
   "LIQUIDITY": {
    "horizons": {
     "24h": {
-     "label": "zu wenige Aussagen",
-     "counts": {
-      "pos": 1,
-      "neu": 0,
-      "neg": 0
-     },
-     "accounts": 1
-    },
-    "3d": {
      "label": "expandierend",
      "counts": {
       "pos": 2,
@@ -227,18 +218,27 @@
      },
      "accounts": 2
     },
-    "7d": {
+    "3d": {
      "label": "expandierend",
      "counts": {
-      "pos": 5,
+      "pos": 3,
       "neu": 0,
       "neg": 0
      },
-     "accounts": 5
+     "accounts": 3
+    },
+    "7d": {
+     "label": "expandierend",
+     "counts": {
+      "pos": 6,
+      "neu": 0,
+      "neg": 0
+     },
+     "accounts": 6
     }
    },
    "consensus": {
-    "pos": 5,
+    "pos": 6,
     "neu": 0,
     "neg": 0
    },
@@ -253,18 +253,18 @@
      "timestamp": "2026-12-01T01:20:12+00:00"
     },
     {
+     "account": "zerohedge",
+     "tweet_id": "2127753543901745407",
+     "url": "https://x.com/zerohedge/status/2127753543901745407",
+     "summary": "Top Overnight News President Trump’s economic pressure on Iran may not have turned the regime’s views on negotiations, but it is turning the screws on the country’s currency. The…",
+     "timestamp": "2026-12-01T13:15:51+00:00"
+    },
+    {
      "account": "killaxbt",
      "tweet_id": "2127030179360858136",
      "url": "https://x.com/killaxbt/status/2127030179360858136",
      "summary": "At the end of the day, I would rather be a buyer at -50% than a seller. If that means I have to endure tempoarary pain, temporary draw down, that is completely fine. The money I…",
      "timestamp": "2026-11-29T13:21:27+00:00"
-    },
-    {
-     "account": "tedpillows",
-     "tweet_id": "2125251604395802842",
-     "url": "https://x.com/tedpillows/status/2125251604395802842",
-     "summary": "Billionaire Bill Ackman says the US economy could enter another recession. It's all in the hands of the Fed. Rate hikes are no bueno. We need to have the printer go brrrr.",
-     "timestamp": "2026-11-24T15:34:02+00:00"
     },
     {
      "account": "tylerdurden",
@@ -310,16 +310,16 @@
      ]
     },
     {
-     "name": "Russland / Ukraine",
-     "posts": 10,
+     "name": "China / Taiwan",
+     "posts": 13,
      "impact": [
-      "Energie ↑",
-      "Europa-Risiko ↑",
-      "Gold ↑"
+      "Risiko-Assets ↓",
+      "Chips ↓",
+      "USD ↑"
      ]
     }
    ],
-   "n_posts": 42,
+   "n_posts": 43,
    "sources": [
     {
      "account": "nolimitgains",
@@ -341,6 +341,13 @@
      "url": "https://x.com/nolimitgains/status/2127069138627797462",
      "summary": "📉 JUST IN: Iran's currency collapses past 3 million rials per US dollar, the lowest in its history. The US Treasury says Iran hasn't loaded a single oil tanker since August.…",
      "timestamp": "2026-11-29T15:56:16+00:00"
+    },
+    {
+     "account": "zerohedge",
+     "tweet_id": "2127753543901745407",
+     "url": "https://x.com/zerohedge/status/2127753543901745407",
+     "summary": "Top Overnight News President Trump’s economic pressure on Iran may not have turned the regime’s views on negotiations, but it is turning the screws on the country’s currency. The…",
+     "timestamp": "2026-12-01T13:15:51+00:00"
     },
     {
      "account": "osint613",
@@ -369,73 +376,67 @@
      "url": "https://x.com/zerohedge/status/2127611727697387548",
      "summary": "According to Nomura, Central Huijin alone - China's Plunge Protection fund - is already sitting on about Rmb1 trillion ($150BN) of ETFs",
      "timestamp": "2026-12-01T03:52:19+00:00"
-    },
-    {
-     "account": "e_boeminghaus",
-     "tweet_id": "2127019102380150859",
-     "url": "https://x.com/e_boeminghaus/status/2127019102380150859",
-     "summary": "Taiwan kehrt dem Atomausstieg den Rücken. 62 Prozent der Bevölkerung stimmen für die Rückkehr zur Kernenergie. Es wird zunehmend einsam um das selbst ernannte Klimavorbild…",
-     "timestamp": "2026-11-29T12:37:26+00:00"
     }
    ],
    "impact_kind": "Typisches Marktmuster (Systemeinschätzung, keine Prognose)"
   }
  },
  "changed": {
-  "since": "2026-12-01T05:16:01.857178+00:00",
+  "since": "2026-12-01T11:13:10.245634+00:00",
   "new": [
    {
-    "account": "xapa03",
-    "text": "BTC DOWN $58.000 (tomorrow)",
-    "url": "https://x.com/xapa03/status/2127630914457088293"
+    "account": "tedpillows",
+    "text": "FED_FUNDS HIKE (this month)",
+    "url": "https://x.com/tedpillows/status/2127784411877794235"
    },
    {
     "account": "zerohedge",
-    "text": "BTC DOWN $60.000 (vor dem nächsten Ziel)",
-    "url": "https://x.com/zerohedge/status/2127593419233227233"
+    "text": "FED_FUNDS HIKE",
+    "url": "https://x.com/zerohedge/status/2127773574995779816"
+   },
+   {
+    "account": "tedpillows",
+    "text": "The Fed is now projected to hike rates by 25 bps this month.",
+    "url": "https://x.com/tedpillows/status/2127784411877794235"
    },
    {
     "account": "zerohedge",
-    "text": "BTC DOWN $58.000 (vor dem nächsten Ziel)",
-    "url": "https://x.com/zerohedge/status/2127593419233227233"
+    "text": "\"About To Make A Big Mistake\": Apollo's Slok Says Warsh Is Repeating Trichet's 2011 Blunder, Lists 10 Reasons Not To Hike",
+    "url": "https://x.com/zerohedge/status/2127773574995779816"
    },
    {
-    "account": "zerohedge",
-    "text": "BTC DOWN $58.000",
-    "url": "https://x.com/zerohedge/status/2127593419233227233"
-   },
-   {
-    "account": "killaxbt",
-    "text": "BTC UP $66.000",
-    "url": "https://x.com/killaxbt/status/2127476521732653329"
-   },
-   {
-    "account": "killaxbt",
-    "text": "It’s depressing watching SP500 recover while BTC keeps making lows. If $BTC had followed SP500, we’d be near 66K by now. In an environment like this, you can either look for longs…",
-    "url": "https://x.com/killaxbt/status/2127476521732653329"
+    "account": "tedpillows",
+    "text": "Decent spot buying is happening on Asian exchanges. It seems like a lot of capital was waiting for Anthropic's report, and once it turned out to be a nothing burger, the bidding…",
+    "url": "https://x.com/tedpillows/status/2127678367277412753"
    }
   ],
   "changed": [
    {
-    "account": "xapa03",
-    "text": "vorher BTC RANGE $62.000, jetzt BTC DOWN $58.000 (tomorrow)",
-    "url": "https://x.com/xapa03/status/2127630914457088293"
-   },
-   {
-    "account": "killaxbt",
-    "text": "nimmt zurück: BTC UP $66.000",
-    "url": "https://x.com/killaxbt/status/2127476521732653329"
+    "account": "zerohedge",
+    "text": "FED-These: tightening → easing",
+    "url": "https://x.com/zerohedge/status/2127773574995779816"
    }
   ],
-  "new_consensus": [],
+  "new_consensus": [
+   "Bitcoin: neutral / gemischt → leicht bullisch"
+  ],
   "no_change": [
-   "Bitcoin bleibt neutral / gemischt",
    "Makro bleibt neutral / gemischt",
-   "Liquidität bleibt expandierend",
-   "Geopolitisches Risiko bleibt Hoch"
+   "Liquidität bleibt expandierend"
   ]
  },
  "important_posts": [
+  {
+   "account": "tedpillows",
+   "tweet_id": "2127784411877794235",
+   "url": "https://x.com/tedpillows/status/2127784411877794235",
+   "summary": "The Fed is now projected to hike rates by 25 bps this month.",
+   "timestamp": "2026-12-01T15:18:30+00:00",
+   "category": "FED",
+   "relevance": 100,
+   "text": "The Fed is now projected to hike rates by 25 bps this month.",
+   "why": "Konkrete Prognose: FED_FUNDS HIKE (this month)"
+  },
   {
    "account": "xapa03",
    "tweet_id": "2127632099146617109",
@@ -512,17 +513,6 @@
    "relevance": 100,
    "text": "The short squeeze next year will be glorious. \n\n\n\nIf you look at every single midterm since 1978 & what what happens 6-12 months after, the average return is 10.8%-13%. \n\n\n\nEither the Fed steps in and starts printing, or the market breaks. More collapses, more downside, everywhere. And if it breaks, it shatters a 50-year record. The S&P 500 has been higher 6 months after every single midterm since 1978. 12 for 12.\n\n\n",
    "why": "Gegenposition zum aktuellen X-Konsens"
-  },
-  {
-   "account": "zerohedge",
-   "tweet_id": "2127593419233227233",
-   "url": "https://x.com/zerohedge/status/2127593419233227233",
-   "summary": "Bitcoin back over 60K Bitcoin Hit $58K On \"AI Broke Encryption\" Panic; Then Anthropic Released The Papers: Nothing Was Broken",
-   "timestamp": "2026-12-01T02:39:34+00:00",
-   "category": "BITCOIN",
-   "relevance": 96,
-   "text": "Bitcoin back over 60K\nBitcoin Hit $58K On \"AI Broke Encryption\" Panic; Then Anthropic Released The Papers: Nothing Was Broken https://www.zerohedge.com/crypto/bitcoin-hit-58k-ai-broke-encryption-panic-then-anthropic-released-papers-nothing-was-broken",
-   "why": "Konkrete Prognose: BTC DOWN $58.000"
   }
  ],
  "top_predictions": [
@@ -533,7 +523,7 @@
    "deadline": null,
    "time_horizon": null,
    "prediction_date": "2026-11-26T09:37:37+00:00",
-   "distance_pct": 6.2,
+   "distance_pct": 7.2,
    "conditions": null,
    "evidence": "A reclaim of this could push Bitcoin to $65,000."
   },
@@ -544,7 +534,7 @@
    "deadline": "2026-12-02T05:08:34+00:00",
    "time_horizon": "tomorrow",
    "prediction_date": "2026-12-01T05:08:34+00:00",
-   "distance_pct": -5.3,
+   "distance_pct": -4.4,
    "conditions": "If this scenario were to repeat with 2D 10 hours",
    "evidence": "If this scenario were to repeat with 2D 10 hours, the pump could continue until tomorrow, after which Bitcoin might fall back toward $58,000."
   },
@@ -555,7 +545,7 @@
    "deadline": null,
    "time_horizon": null,
    "prediction_date": "2026-11-27T07:47:14+00:00",
-   "distance_pct": 5.3,
+   "distance_pct": 6.4,
    "conditions": "Once the area around 62k is secured as support",
    "evidence": "Once the area around 62k is secured as support, even if only temporarily, $64,000 to $65,000 would be the next target, before Bitcoin could potentially fall back toward $58,000."
   },
@@ -566,7 +556,7 @@
    "deadline": null,
    "time_horizon": "vor dem nächsten Ziel",
    "prediction_date": "2026-12-01T02:39:34+00:00",
-   "distance_pct": -2.0,
+   "distance_pct": -1.1,
    "conditions": null,
    "evidence": "Bitcoin back over 60K\nBitcoin Hit $58K On \"AI Broke Encryption\" Panic; Then Anthropic Released The Papers: Nothing Was Broken https://www.zerohedge.com/crypto/bitcoin-hit-58k-ai-broke-encryption-panic-then-anthropic-released-papers-nothing-was-broken"
   },
@@ -577,7 +567,7 @@
    "deadline": null,
    "time_horizon": "vor dem nächsten Ziel",
    "prediction_date": "2026-12-01T02:39:34+00:00",
-   "distance_pct": -5.3,
+   "distance_pct": -4.4,
    "conditions": null,
    "evidence": "Bitcoin back over 60K\nBitcoin Hit $58K On \"AI Broke Encryption\" Panic; Then Anthropic Released The Papers: Nothing Was Broken https://www.zerohedge.com/crypto/bitcoin-hit-58k-ai-broke-encryption-panic-then-anthropic-released-papers-nothing-was-broken"
   }
@@ -604,7 +594,7 @@
   {
    "topic": "LIQUIDITY",
    "main": "expanding",
-   "main_share": 78,
+   "main_share": 89,
    "account": "timevalueofbtc",
    "stance": "contracting",
    "text": "Elevated SOFR spread to Fed's reserve rate, and Standing repo usage on month end suggests the Fed is around the corner with money markets support. I made a quick explainer on what is happening right n",
@@ -637,17 +627,18 @@
   },
   "LIQUIDITY": {
    "majority": "expanding",
-   "score": 78,
+   "score": 89,
    "n": 9,
    "counts": {
-    "expanding": 7,
-    "neutral": 1,
+    "expanding": 8,
+    "neutral": 0,
     "contracting": 1
    },
    "supporting": [
     "killaxbt",
     "osint613",
     "tylerdurden",
+    "zerohedge",
     "tedpillows",
     "jameslavish",
     "danheld",
@@ -658,24 +649,24 @@
    ]
   },
   "FED": {
-   "majority": "tightening",
+   "majority": "easing",
    "score": 57,
    "n": 7,
    "counts": {
-    "easing": 3,
+    "easing": 4,
     "neutral": 0,
-    "tightening": 4
+    "tightening": 3
    },
    "supporting": [
+    "killaxbt",
+    "osint613",
     "zerohedge",
+    "nolimitgains"
+   ],
+   "contrarians": [
     "tedpillows",
     "jameslavish",
     "timevalueofbtc"
-   ],
-   "contrarians": [
-    "killaxbt",
-    "osint613",
-    "nolimitgains"
    ]
   },
   "GEO": {
@@ -708,11 +699,11 @@
  },
  "daily": {
   "report_date": "2026-12-01",
-  "generated_at": "2026-12-01T11:02:08.274117+00:00",
+  "generated_at": "2026-12-01T17:01:51.668599+00:00",
   "written_by": "rules",
   "window": {
-   "from": "2026-11-30T11:02:08.251285+00:00",
-   "to": "2026-12-01T11:02:08.274117+00:00"
+   "from": "2026-11-30T17:01:51.640915+00:00",
+   "to": "2026-12-01T17:01:51.668599+00:00"
   },
   "key_points": [
    {
@@ -722,9 +713,21 @@
     ]
    },
    {
+    "text": "@zerohedge wechselt Fed-These: straffend → lockernd",
+    "ids": [
+     "2127773574995779816"
+    ]
+   },
+   {
     "text": "Neue BTC-Prognose von @xapa03: BTC DOWN $58.000 (tomorrow)",
     "ids": [
      "2127630914457088293"
+    ]
+   },
+   {
+    "text": "@tedpillows: The Fed is now projected to hike rates by 25 bps this month.",
+    "ids": [
+     "2127784411877794235"
     ]
    },
    {
@@ -732,33 +735,63 @@
     "ids": [
      "2127670415338193254"
     ]
-   },
-   {
-    "text": "@xapa03: Corona pattern: Good morning ☕️ In 2017, Bitcoin reached its peak and subsequently entered the bear market. Bitcoin found its bottom, pumped nearly 30% below the previous all-time…",
-    "ids": [
-     "2127632099146617109"
-    ]
-   },
-   {
-    "text": "@killaxbt: It’s depressing watching SP500 recover while BTC keeps making lows. If $BTC had followed SP500, we’d be near 66K by now. In an environment like this, you can either look for longs…",
-    "ids": [
-     "2127476521732653329"
-    ]
    }
   ],
   "sections": {
-   "TOP_DEVELOPMENTS": "@xapa03: 🌆Good evening guys and welcome back for a quick #MomentumMonday y'all. Sheriff's been pretty busy but of course you will be provided with an update on the higher time frames. 1)… · @killaxbt: It’s depressing watching SP500 recover while BTC keeps making lows. If $BTC had followed SP500, we’d be near 66K by now. In an environment like this, you can either look for longs… · @timevalueofbtc: Not only is a Fed hike priced in (quiet period has begun thank God) for December 9th, the odds currently have them going back to back. Bring your weather gear.",
-   "BTC_OUTLOOK": "Stimmung 56 % bärisch (9/12 Accounts mit Meinung). Median offener Kursziele $60.000. @xapa03: 🌆Good evening guys and welcome back for a quick #MomentumMonday y'all. Sheriff's been pretty busy but of course you will be provided with an update on the higher time frames. 1)… · @killaxbt: It’s depressing watching SP500 recover while BTC keeps making lows. If $BTC had followed SP500, we’d be near 66K by now. In an environment like this, you can either look for longs… · @nolimitgains: READ THIS BEFORE IT’S TOO LATE… The fastest hack on record took 27 SECONDS to spread through a company. And now hackers have AI. Cybersecurity is the next BIG trade imo. 4 reasons…",
-   "MACRO_OUTLOOK": "@xapa03: Bitcoin took exactly 2 days from top to bottom, then entered the green zone of the Paranoia Indicator and immediately pumped back up. It happened exactly the same way three times… · @nolimitgains: READ THIS BEFORE IT’S TOO LATE… The fastest hack on record took 27 SECONDS to spread through a company. And now hackers have AI. Cybersecurity is the next BIG trade imo. 4 reasons… · @timevalueofbtc: Elevated SOFR spread to Fed's reserve rate, and Standing repo usage on month end suggests the Fed is around the corner with money markets support. I made a quick explainer on what…",
+   "TOP_DEVELOPMENTS": "@tedpillows: The Fed is now projected to hike rates by 25 bps this month. · @xapa03: 🌆Good evening guys and welcome back for a quick #MomentumMonday y'all. Sheriff's been pretty busy but of course you will be provided with an update on the higher time frames. 1)… · @killaxbt: It’s depressing watching SP500 recover while BTC keeps making lows. If $BTC had followed SP500, we’d be near 66K by now. In an environment like this, you can either look for longs…",
+   "BTC_OUTLOOK": "Stimmung 56 % bärisch (9/12 Accounts mit Meinung). Median offener Kursziele $60.000. @xapa03: 🌆Good evening guys and welcome back for a quick #MomentumMonday y'all. Sheriff's been pretty busy but of course you will be provided with an update on the higher time frames. 1)… · @killaxbt: It’s depressing watching SP500 recover while BTC keeps making lows. If $BTC had followed SP500, we’d be near 66K by now. In an environment like this, you can either look for longs… · @zerohedge: Bitcoin back over 60K Bitcoin Hit $58K On \"AI Broke Encryption\" Panic; Then Anthropic Released The Papers: Nothing Was Broken",
+   "MACRO_OUTLOOK": "@xapa03: Bitcoin took exactly 2 days from top to bottom, then entered the green zone of the Paranoia Indicator and immediately pumped back up. It happened exactly the same way three times… · @timevalueofbtc: Elevated SOFR spread to Fed's reserve rate, and Standing repo usage on month end suggests the Fed is around the corner with money markets support. I made a quick explainer on what… · @zerohedge: Top Overnight News President Trump’s economic pressure on Iran may not have turned the regime’s views on negotiations, but it is turning the screws on the country’s currency. The…",
    "GLOBAL_LIQUIDITY": "Keine relevanten Aussagen.",
-   "FED_RATES": "@timevalueofbtc: Not only is a Fed hike priced in (quiet period has begun thank God) for December 9th, the odds currently have them going back to back. Bring your weather gear. · @tedpillows: I don't think most people are ready for what could happen in December. Funds have de-levered massively. Stocks got cheap fast. Bill Ackman just said it out loud: a bull run into… · @zerohedge: Dec rate hike odds back over 100%",
-   "DXY_TREASURIES": "@osint613: NEW: U.S. Treasury Secretary Scott Bessent says Bank Sepah, an Iranian state bank serving the Islamic regime’s armed forces, has collapsed in the UK following UN and UK sanctions.…",
+   "FED_RATES": "@tedpillows: The Fed is now projected to hike rates by 25 bps this month. · @zerohedge: \"About To Make A Big Mistake\": Apollo's Slok Says Warsh Is Repeating Trichet's 2011 Blunder, Lists 10 Reasons Not To Hike · @timevalueofbtc: Elevated SOFR spread to Fed's reserve rate, and Standing repo usage on month end suggests the Fed is around the corner with money markets support. I made a quick explainer on what…",
+   "DXY_TREASURIES": "@zerohedge: Top Overnight News President Trump’s economic pressure on Iran may not have turned the regime’s views on negotiations, but it is turning the screws on the country’s currency. The… · @tedpillows: $BTC is back above $61,000. US stock futures are surging, while DXY is going down. Pre-market stock trading insights: ▫️Nasdaq futures is up 1.13% 🟠 ▫️S&P futures is up 0.74% 🟠 · @osint613: NEW: U.S. Treasury Secretary Scott Bessent says Bank Sepah, an Iranian state bank serving the Islamic regime’s armed forces, has collapsed in the UK following UN and UK sanctions.…",
    "GOLD": "Keine relevanten Aussagen.",
-   "GEOPOLITICS": "@nolimitgains: READ THIS BEFORE IT’S TOO LATE… The fastest hack on record took 27 SECONDS to spread through a company. And now hackers have AI. Cybersecurity is the next BIG trade imo. 4 reasons… · @osint613: NEW: U.S. Treasury Secretary Scott Bessent says Bank Sepah, an Iranian state bank serving the Islamic regime’s armed forces, has collapsed in the UK following UN and UK sanctions.…",
-   "CONSENSUS": "BTC: 56 % bärisch (5/9) · Liquidität: 78 % expandierend (7/9) · Fed: 57 % straffend (4/7) · Geopolitik-Risiko: 100 % erhöht (8/8)",
-   "CONTRARIAN": "@killaxbt (BTC bullisch): Worst observing $BTC here. \n\n\n\nIf BTC fails to reclaim the upper middle of the range, we’ll likely retest the low 60Ks & · @xapa03 (BTC bullisch): 🌆Good evening guys and welcome back for a quick #MomentumMonday y'all. Sheriff's been pretty busy but of course you will · @timevalueofbtc (Liquidität schrumpfend): Elevated SOFR spread to Fed's reserve rate, and Standing repo usage on month end suggests the Fed is around the corner w · @killaxbt (Fed lockernd): New monthly open ✅\n\n\n\nSo far, BTC has moved 2% higher from the monthly open.\n\n\n\nIf you backtested my data, 14 of the pas"
+   "GEOPOLITICS": "@zerohedge: Top Overnight News President Trump’s economic pressure on Iran may not have turned the regime’s views on negotiations, but it is turning the screws on the country’s currency. The… · @osint613: NEW: U.S. Treasury Secretary Scott Bessent says Bank Sepah, an Iranian state bank serving the Islamic regime’s armed forces, has collapsed in the UK following UN and UK sanctions.…",
+   "CONSENSUS": "BTC: 56 % bärisch (5/9) · Liquidität: 89 % expandierend (8/9) · Fed: 57 % lockernd (4/7) · Geopolitik-Risiko: 100 % erhöht (8/8)",
+   "CONTRARIAN": "@killaxbt (BTC bullisch): Worst observing $BTC here. \n\n\n\nIf BTC fails to reclaim the upper middle of the range, we’ll likely retest the low 60Ks & · @xapa03 (BTC bullisch): 🌆Good evening guys and welcome back for a quick #MomentumMonday y'all. Sheriff's been pretty busy but of course you will · @timevalueofbtc (Liquidität schrumpfend): Elevated SOFR spread to Fed's reserve rate, and Standing repo usage on month end suggests the Fed is around the corner w · @tedpillows (Fed straffend): Treasury Secretary wants to stop a big rate hike on December 9th.\n\n\n\nNo rate hike = ultra bullish\n\n25bps + soft tone = b"
   },
   "new_predictions": [
+   {
+    "id": 224,
+    "account": "tedpillows",
+    "tweet_id": "2127784411877794235",
+    "prediction_date": "2026-12-01T15:18:30+00:00",
+    "asset_or_metric": "FED_FUNDS",
+    "prediction_type": "RATE_FORECAST",
+    "direction": "HIKE",
+    "target": null,
+    "target_low": null,
+    "target_high": null,
+    "deadline": "2026-12-31T23:59:59+00:00",
+    "time_horizon": "this month",
+    "conditions": null,
+    "status": "OPEN",
+    "status_note": null,
+    "btc_price_when_prediction_made": 60663.2,
+    "evidence": "The Fed is now projected to hike rates by 25 bps this month.",
+    "label": "FED_FUNDS HIKE (this month)",
+    "url": "https://x.com/tedpillows/status/2127784411877794235"
+   },
+   {
+    "id": 223,
+    "account": "zerohedge",
+    "tweet_id": "2127773574995779816",
+    "prediction_date": "2026-12-01T14:35:27+00:00",
+    "asset_or_metric": "FED_FUNDS",
+    "prediction_type": "RATE_FORECAST",
+    "direction": "HIKE",
+    "target": null,
+    "target_low": null,
+    "target_high": null,
+    "deadline": null,
+    "time_horizon": null,
+    "conditions": null,
+    "status": "OPEN",
+    "status_note": null,
+    "btc_price_when_prediction_made": 60663.2,
+    "evidence": "\"About To Make A Big Mistake\": Apollo's Slok Says Warsh Is Repeating Trichet's 2011 Blunder, Lists 10 Reasons Not To Hike https://www.zerohedge.com/economics/about-make-big-mistake-apollos-slok-says-warsh-repeating-trichets-2011-blunder-lists-10",
+    "label": "FED_FUNDS HIKE",
+    "url": "https://x.com/zerohedge/status/2127773574995779816"
+   },
    {
     "id": 222,
     "account": "xapa03",
@@ -863,27 +896,6 @@
     "evidence": "If $BTC had followed SP500, we’d be near 66K by now.",
     "label": "BTC UP $66.000",
     "url": "https://x.com/killaxbt/status/2127476521732653329"
-   },
-   {
-    "id": 217,
-    "account": "timevalueofbtc",
-    "tweet_id": "2127411500394676361",
-    "prediction_date": "2026-11-30T14:36:41+00:00",
-    "asset_or_metric": "FED_FUNDS",
-    "prediction_type": "RATE_FORECAST",
-    "direction": "HIKE",
-    "target": null,
-    "target_low": null,
-    "target_high": null,
-    "deadline": null,
-    "time_horizon": null,
-    "conditions": null,
-    "status": "OPEN",
-    "status_note": null,
-    "btc_price_when_prediction_made": 58903.7,
-    "evidence": "Not only is a Fed hike priced in (quiet period has begun thank God) for December 9th, the odds currently have them going back to back.",
-    "label": "FED_FUNDS HIKE",
-    "url": "https://x.com/timevalueofbtc/status/2127411500394676361"
    }
   ],
   "updated_predictions": [
@@ -940,13 +952,177 @@
     "url": "https://x.com/killaxbt/status/2127476521732653329"
    }
   ],
-  "thesis_changes": [],
+  "thesis_changes": [
+   {
+    "account": "zerohedge",
+    "topic": "FED",
+    "from": "tightening",
+    "to": "easing",
+    "tweet_id": "2127773574995779816"
+   }
+  ],
   "since_morning": {
    "since": "2026-12-01T06:00:00+00:00",
-   "relevant_posts": 10,
-   "consensus_shifts": [],
-   "new_predictions": 0,
+   "relevant_posts": 24,
+   "consensus_shifts": [
+    {
+     "topic": "FED",
+     "from": {
+      "majority": "tightening",
+      "score": 57,
+      "n": 7
+     },
+     "to": {
+      "majority": "easing",
+      "score": 57,
+      "n": 7
+     }
+    }
+   ],
+   "new_predictions": 2,
    "posts": [
+    {
+     "account": "tedpillows",
+     "tweet_id": "2127803497064333464",
+     "timestamp": "2026-12-01T16:34:21+00:00",
+     "relevance": 82,
+     "summary": "Coinbase Bitcoin Premium has been negative for 12 weeks now. The good thing is it's been recovering since Bitcoin dropped to $55,000. A recovery into positive territory would be…",
+     "categories": [
+      "BITCOIN",
+      "BTC_PRICE"
+     ],
+     "url": "https://x.com/tedpillows/status/2127803497064333464"
+    },
+    {
+     "account": "zerohedge",
+     "tweet_id": "2127797193625194506",
+     "timestamp": "2026-12-01T16:09:18+00:00",
+     "relevance": 68,
+     "summary": "*US 3- THROUGH 10-YEAR YIELDS RISE 10 BASIS POINTS ON DAY",
+     "categories": [
+      "INTEREST_RATES",
+      "US_TREASURIES"
+     ],
+     "url": "https://x.com/zerohedge/status/2127797193625194506"
+    },
+    {
+     "account": "zerohedge",
+     "tweet_id": "2127795961313296485",
+     "timestamp": "2026-12-01T16:04:24+00:00",
+     "relevance": 76,
+     "summary": "*TREASURY 5-YEAR YIELD RISES 10 BASIS POINTS ON DAY TO 4.88%",
+     "categories": [
+      "INTEREST_RATES",
+      "US_TREASURIES"
+     ],
+     "url": "https://x.com/zerohedge/status/2127795961313296485"
+    },
+    {
+     "account": "tedpillows",
+     "tweet_id": "2127785949824204923",
+     "timestamp": "2026-12-01T15:24:37+00:00",
+     "relevance": 90,
+     "summary": "Treasury Secretary wants to stop a big rate hike on December 9th. No rate hike = ultra bullish 25bps + soft tone = bullish 25bps + hawkish tone = bearish 50bps = ultra bearish…",
+     "categories": [
+      "INTEREST_RATES",
+      "US_TREASURIES"
+     ],
+     "url": "https://x.com/tedpillows/status/2127785949824204923"
+    },
+    {
+     "account": "tedpillows",
+     "tweet_id": "2127784411877794235",
+     "timestamp": "2026-12-01T15:18:30+00:00",
+     "relevance": 100,
+     "summary": "The Fed is now projected to hike rates by 25 bps this month.",
+     "categories": [
+      "FED",
+      "INTEREST_RATES"
+     ],
+     "url": "https://x.com/tedpillows/status/2127784411877794235"
+    },
+    {
+     "account": "zerohedge",
+     "tweet_id": "2127773574995779816",
+     "timestamp": "2026-12-01T14:35:27+00:00",
+     "relevance": 98,
+     "summary": "\"About To Make A Big Mistake\": Apollo's Slok Says Warsh Is Repeating Trichet's 2011 Blunder, Lists 10 Reasons Not To Hike",
+     "categories": [
+      "FED",
+      "INTEREST_RATES"
+     ],
+     "url": "https://x.com/zerohedge/status/2127773574995779816"
+    },
+    {
+     "account": "tedpillows",
+     "tweet_id": "2127760638432641382",
+     "timestamp": "2026-12-01T13:44:02+00:00",
+     "relevance": 68,
+     "summary": "$BTC daily RSI is no longer in oversold territory now. It stayed 19 days in the oversold zone, the longest streak ever.",
+     "categories": [
+      "BITCOIN",
+      "BTC_TECHNICAL"
+     ],
+     "url": "https://x.com/tedpillows/status/2127760638432641382"
+    },
+    {
+     "account": "zerohedge",
+     "tweet_id": "2127758533781557457",
+     "timestamp": "2026-12-01T13:35:40+00:00",
+     "relevance": 63,
+     "summary": "*FRENCH BONDS EXTEND DROP; 10-YEAR YIELD RISES 10BPS TO 4.72%",
+     "categories": [
+      "US_TREASURIES"
+     ],
+     "url": "https://x.com/zerohedge/status/2127758533781557457"
+    },
+    {
+     "account": "zerohedge",
+     "tweet_id": "2127753543901745407",
+     "timestamp": "2026-12-01T13:15:51+00:00",
+     "relevance": 92,
+     "summary": "Top Overnight News President Trump’s economic pressure on Iran may not have turned the regime’s views on negotiations, but it is turning the screws on the country’s currency. The…",
+     "categories": [
+      "BTC_TECHNICAL",
+      "FED",
+      "ECB",
+      "INFLATION",
+      "US_TREASURIES",
+      "DXY",
+      "BANKING",
+      "ENERGY",
+      "EQUITIES",
+      "GEOPOLITICS",
+      "REGULATION"
+     ],
+     "url": "https://x.com/zerohedge/status/2127753543901745407"
+    },
+    {
+     "account": "zerohedge",
+     "tweet_id": "2127736207572447395",
+     "timestamp": "2026-12-01T12:06:57+00:00",
+     "relevance": 76,
+     "summary": "Leveraged longs have capitulated. Over the last 30 days, bitcoin:native long liquidations took out over 9% of open interest, the largest flush since 2023. Much of the leverage is…",
+     "categories": [
+      "BITCOIN",
+      "BTC_TECHNICAL"
+     ],
+     "url": "https://x.com/glassnode/status/2127736207572447395"
+    },
+    {
+     "account": "tedpillows",
+     "tweet_id": "2127735965791748556",
+     "timestamp": "2026-12-01T12:06:00+00:00",
+     "relevance": 92,
+     "summary": "$BTC is back above $61,000. US stock futures are surging, while DXY is going down. Pre-market stock trading insights: ▫️Nasdaq futures is up 1.13% 🟠 ▫️S&P futures is up 0.74% 🟠",
+     "categories": [
+      "BITCOIN",
+      "BTC_PRICE",
+      "DXY",
+      "EQUITIES"
+     ],
+     "url": "https://x.com/tedpillows/status/2127735965791748556"
+    },
     {
      "account": "killaxbt",
      "tweet_id": "2127718329234473414",
@@ -960,6 +1136,18 @@
      "url": "https://x.com/killaxbt/status/2127718329234473414"
     },
     {
+     "account": "tedpillows",
+     "tweet_id": "2127711807829684714",
+     "timestamp": "2026-12-01T10:30:00+00:00",
+     "relevance": 70,
+     "summary": "$BTC now has a monthly bullish divergence for the first time ever.",
+     "categories": [
+      "BITCOIN",
+      "BTC_TECHNICAL"
+     ],
+     "url": "https://x.com/tedpillows/status/2127711807829684714"
+    },
+    {
      "account": "killaxbt",
      "tweet_id": "2127684404348608697",
      "timestamp": "2026-12-01T08:41:07+00:00",
@@ -970,6 +1158,30 @@
       "BTC_TECHNICAL"
      ],
      "url": "https://x.com/killaxbt/status/2127684404348608697"
+    },
+    {
+     "account": "tedpillows",
+     "tweet_id": "2127678367277412753",
+     "timestamp": "2026-12-01T08:17:07+00:00",
+     "relevance": 92,
+     "summary": "Decent spot buying is happening on Asian exchanges. It seems like a lot of capital was waiting for Anthropic's report, and once it turned out to be a nothing burger, the bidding…",
+     "categories": [
+      "BITCOIN",
+      "BTC_PRICE"
+     ],
+     "url": "https://x.com/tedpillows/status/2127678367277412753"
+    },
+    {
+     "account": "tedpillows",
+     "tweet_id": "2127670919585845608",
+     "timestamp": "2026-12-01T07:47:32+00:00",
+     "relevance": 90,
+     "summary": "ETFs sold $6,200,000,000 worth of $BTC in November, the highest ever. Bitcoin closed November with a -23.12% loss, the worst month since June 2022.",
+     "categories": [
+      "BITCOIN",
+      "BTC_ETF"
+     ],
+     "url": "https://x.com/tedpillows/status/2127670919585845608"
     },
     {
      "account": "xapa03",
@@ -1077,12 +1289,12 @@
    ]
   },
   "stats": {
-   "posts_new": 60,
-   "posts_relevant": 10,
-   "predictions_new": 5,
-   "predictions_updated": 1,
-   "invalidated": 2,
-   "posts_analysed": 60,
+   "posts_new": 56,
+   "posts_relevant": 14,
+   "predictions_new": 2,
+   "predictions_updated": 0,
+   "invalidated": 0,
+   "posts_analysed": 56,
    "evaluated": 0
   }
  }
