@@ -1,51 +1,65 @@
 {
- "generated_at": "2026-12-04T05:11:37.597521+00:00",
- "btc_price": 51497.2,
+ "generated_at": "2026-12-04T11:08:34.111631+00:00",
+ "btc_price": 51165.2,
  "outlook": {
   "BTC": {
    "horizons": {
     "24h": {
-     "label": "neutral / gemischt",
+     "label": "leicht bullisch",
      "counts": {
       "pos": 3,
-      "neu": 0,
-      "neg": 3
+      "neu": 1,
+      "neg": 2
      },
      "accounts": 6
     },
     "3d": {
-     "label": "leicht bärisch",
+     "label": "neutral / gemischt",
      "counts": {
-      "pos": 2,
-      "neu": 1,
-      "neg": 3
+      "pos": 3,
+      "neu": 0,
+      "neg": 4
      },
-     "accounts": 6
+     "accounts": 7
     },
     "7d": {
      "label": "neutral / gemischt",
      "counts": {
       "pos": 4,
-      "neu": 0,
+      "neu": 1,
       "neg": 3
      },
-     "accounts": 7
+     "accounts": 8
     }
    },
    "scenario": "Mehrheit (7 T): neutral / gemischt. Wahrscheinlichste Zone laut Quellen: $50k bis $55k; Ausbruch über $55k wäre das nächste Signal.",
    "risk": "Bruch unter $50k (genannt von @killaxbt, @tylerdurden)",
    "consensus": {
     "pos": 4,
-    "neu": 0,
+    "neu": 1,
     "neg": 3
    },
-   "confidence": "Mittel",
+   "confidence": "Niedrig",
    "levels": {
     "support": "$50k",
     "resistance": "$55k"
    },
-   "n_posts": 65,
+   "n_posts": 69,
    "sources": [
+    {
+     "account": "jameslavish",
+     "tweet_id": "2128694113705005149",
+     "url": "https://x.com/jameslavish/status/2128694113705005149",
+     "summary": "First, Bitcoin must survive the penultimate boss, the Fed, which it will soon, I believe. Then it must slay the final boss: Quantum Fear, Uncertainty and Doubt. Once Bitcoin does…",
+     "timestamp": "2026-12-04T03:33:20+00:00"
+    },
+    {
+     "account": "xapa03",
+     "tweet_id": "2128577115587232142",
+     "url": "https://x.com/xapa03/status/2128577115587232142",
+     "summary": "Bitcoin has always ended its bear market when the black bar on the 1M timeframe has moved back into the green area. In 2022, during the COVID crisis and the FTX crash, Bitcoin…",
+     "timestamp": "2026-12-03T19:48:26+00:00"
+    },
     {
      "account": "killaxbt",
      "tweet_id": "2128531132799135987",
@@ -87,20 +101,6 @@
      "url": "https://x.com/xapa03/status/2128390965522260145",
      "summary": "Invalidation of the entire \"htf pattern\", when btc prints a lower low than 55k, could happen this week. Enjoy the gift for your future!",
      "timestamp": "2026-12-03T07:28:44+00:00"
-    },
-    {
-     "account": "xapa03",
-     "tweet_id": "2127859708166041788",
-     "url": "https://x.com/xapa03/status/2127859708166041788",
-     "summary": "Since this is a pattern on the higher timeframe (HTF), there may well be deviations on the lower timeframe (LTF). Good morning ☕️ In 2017, Bitcoin reached its peak and…",
-     "timestamp": "2026-12-01T20:17:42+00:00"
-    },
-    {
-     "account": "xapa03",
-     "tweet_id": "2127853491985228285",
-     "url": "https://x.com/xapa03/status/2127853491985228285",
-     "summary": "I’ve already shown you the pattern compared to Corona in advance, and so far it has played out perfectly, exactly as expected! I of course switched over to the LTF and…",
-     "timestamp": "2026-12-01T19:53:00+00:00"
     }
    ],
    "kind": "system"
@@ -108,13 +108,13 @@
   "MACRO": {
    "horizons": {
     "24h": {
-     "label": "leicht Risk-Off",
+     "label": "zu wenige Aussagen",
      "counts": {
       "pos": 0,
       "neu": 1,
-      "neg": 1
+      "neg": 0
      },
-     "accounts": 2
+     "accounts": 1
     },
     "3d": {
      "label": "Risk-Off",
@@ -301,7 +301,7 @@
    "themes": [
     {
      "name": "Nahost",
-     "posts": 47,
+     "posts": 48,
      "impact": [
       "Öl ↑",
       "Gold ↑",
@@ -311,7 +311,7 @@
     },
     {
      "name": "China / Taiwan",
-     "posts": 23,
+     "posts": 22,
      "impact": [
       "Risiko-Assets ↓",
       "Chips ↓",
@@ -319,7 +319,7 @@
      ]
     }
    ],
-   "n_posts": 102,
+   "n_posts": 101,
    "sources": [
     {
      "account": "zerohedge",
@@ -382,56 +382,72 @@
   }
  },
  "changed": {
-  "since": "2026-12-03T17:13:04.999431+00:00",
+  "since": "2026-12-04T05:11:48.166861+00:00",
   "new": [
    {
-    "account": "nolimitgains",
-    "text": "BTC RANGE $50.000–60.000",
-    "url": "https://x.com/nolimitgains/status/2128425671621754942"
+    "account": "xapa03",
+    "text": "BTC DOWN $48.000",
+    "url": "https://x.com/xapa03/status/2128577115587232142"
    },
    {
-    "account": "nolimitgains",
-    "text": "BTC UP $60.000",
-    "url": "https://x.com/nolimitgains/status/2128399798982136167"
+    "account": "xapa03",
+    "text": "BTC DOWN $38.000",
+    "url": "https://x.com/xapa03/status/2128577115587232142"
    },
    {
-    "account": "nolimitgains",
-    "text": "Here you go. I win. 126k was the top for bitcoin and there’s nothing you can do about it. In exactly 390 days, bitcoin will be below 60k. That’s when you buy.",
-    "url": "https://x.com/nolimitgains/status/2128399798982136167"
+    "account": "xapa03",
+    "text": "Bitcoin has always ended its bear market when the black bar on the 1M timeframe has moved back into the green area. In 2022, during the COVID crisis and the FTX crash, Bitcoin…",
+    "url": "https://x.com/xapa03/status/2128577115587232142"
    },
    {
-    "account": "nolimitgains",
-    "text": "People laughed at this one year ago. You already know what to do. Bitcoin will go down to $50k - $60k One capitulation candle to ~$40k ETH will make a low of $1200 XRP? $0.5 Are…",
-    "url": "https://x.com/nolimitgains/status/2128425671621754942"
+    "account": "jameslavish",
+    "text": "First, Bitcoin must survive the penultimate boss, the Fed, which it will soon, I believe. Then it must slay the final boss: Quantum Fear, Uncertainty and Doubt. Once Bitcoin does…",
+    "url": "https://x.com/jameslavish/status/2128694113705005149"
    },
    {
-    "account": "nolimitgains",
-    "text": "Bitcoin just dumped to $56K because people think AI broke encryption. Here's what's ACTUALLY going on, and whether your BTC is at risk: - The NSA told US national security systems…",
-    "url": "https://x.com/nolimitgains/status/2128384642847756645"
+    "account": "tedpillows",
+    "text": "Worst sentiment I have ever experienced in this space. Believers giving up. On chain I also see a lot of OGs and miners selling their Bitcoin. That cloudflare CEO needs to be…",
+    "url": "https://x.com/tedpillows/status/2128766118537859486"
    }
   ],
   "changed": [
    {
-    "account": "nolimitgains",
-    "text": "vorher BTC UP $60.000, jetzt BTC RANGE $50.000–60.000",
-    "url": "https://x.com/nolimitgains/status/2128425671621754942"
-   },
-   {
-    "account": "nolimitgains",
-    "text": "LIQUIDITY-These: expanding → contracting",
-    "url": "https://x.com/nolimitgains/status/2128340550612897970"
+    "account": "xapa03",
+    "text": "vorher BTC UP $64.000, jetzt BTC DOWN $48.000",
+    "url": "https://x.com/xapa03/status/2128577115587232142"
    }
   ],
-  "new_consensus": [
-   "Bitcoin: leicht bullisch → neutral / gemischt",
-   "Liquidität: expandierend → leicht expandierend"
-  ],
+  "new_consensus": [],
   "no_change": [
+   "Bitcoin bleibt neutral / gemischt",
    "Makro bleibt leicht Risk-Off",
+   "Liquidität bleibt leicht expandierend",
    "Geopolitisches Risiko bleibt Hoch"
   ]
  },
  "important_posts": [
+  {
+   "account": "jameslavish",
+   "tweet_id": "2128694113705005149",
+   "url": "https://x.com/jameslavish/status/2128694113705005149",
+   "summary": "First, Bitcoin must survive the penultimate boss, the Fed, which it will soon, I believe. Then it must slay the final boss: Quantum Fear, Uncertainty and Doubt. Once Bitcoin does…",
+   "timestamp": "2026-12-04T03:33:20+00:00",
+   "category": "BITCOIN",
+   "relevance": 100,
+   "text": "First, Bitcoin must survive the penultimate boss, the Fed, which it will soon, I believe. Then it must slay the final boss: Quantum Fear, Uncertainty and Doubt. Once Bitcoin does this, it will find its bull market footing and resume higher once more.",
+   "why": "BTC bullisch"
+  },
+  {
+   "account": "xapa03",
+   "tweet_id": "2128577115587232142",
+   "url": "https://x.com/xapa03/status/2128577115587232142",
+   "summary": "Bitcoin has always ended its bear market when the black bar on the 1M timeframe has moved back into the green area. In 2022, during the COVID crisis and the FTX crash, Bitcoin…",
+   "timestamp": "2026-12-03T19:48:26+00:00",
+   "category": "BITCOIN",
+   "relevance": 100,
+   "text": "Bitcoin has always ended its bear market when the black bar on the 1M timeframe has moved back into the green area.\n\nIn 2022, during the COVID crisis and the FTX crash, Bitcoin dropped below the yellow TEM zone by a narrow 7%, exactly as we experienced today.\n\nThe causes should be well known by now.\n\nOn the second image, you can clearly see that Bitcoin has reached the CVDD price and has never fallen below it.\n\nIt is",
+   "why": "Ändert eine frühere Prognose dieses Accounts"
+  },
   {
    "account": "killaxbt",
    "tweet_id": "2128531132799135987",
@@ -497,28 +513,6 @@
    "relevance": 100,
    "text": "Here you go.\n\n\n\nI win.\n126k was the top for bitcoin and there’s nothing you can do about it. In exactly 390 days, bitcoin will be below 60k. That’s when you buy.",
    "why": "Konkrete Prognose: BTC UP $60.000"
-  },
-  {
-   "account": "xapa03",
-   "tweet_id": "2128390965522260145",
-   "url": "https://x.com/xapa03/status/2128390965522260145",
-   "summary": "Invalidation of the entire \"htf pattern\", when btc prints a lower low than 55k, could happen this week. Enjoy the gift for your future!",
-   "timestamp": "2026-12-03T07:28:44+00:00",
-   "category": "BITCOIN",
-   "relevance": 100,
-   "text": "Invalidation of the entire \"htf pattern\", when btc prints a lower low than 55k, could happen this week.\n\nEnjoy the gift for your future!",
-   "why": "Konkrete Prognose: BTC RANGE $55.000 (this week)"
-  },
-  {
-   "account": "tedpillows",
-   "tweet_id": "2127784411877794235",
-   "url": "https://x.com/tedpillows/status/2127784411877794235",
-   "summary": "The Fed is now projected to hike rates by 25 bps this month.",
-   "timestamp": "2026-12-01T15:18:30+00:00",
-   "category": "FED",
-   "relevance": 100,
-   "text": "The Fed is now projected to hike rates by 25 bps this month.",
-   "why": "Konkrete Prognose: FED_FUNDS HIKE (this month)"
   }
  ],
  "top_predictions": [
@@ -529,7 +523,7 @@
    "deadline": "2026-12-31T23:59:59+00:00",
    "time_horizon": "this month",
    "prediction_date": "2026-12-03T13:47:26+00:00",
-   "distance_pct": -10.9,
+   "distance_pct": -10.1,
    "conditions": null,
    "evidence": "Kalshi traders think Bitcoin will hit $46,000 this month."
   },
@@ -540,20 +534,31 @@
    "deadline": null,
    "time_horizon": null,
    "prediction_date": "2026-12-03T13:47:26+00:00",
-   "distance_pct": -10.9,
+   "distance_pct": -10.1,
    "conditions": "If ETFs continue to sell",
    "evidence": "If ETFs continue to sell, Bitcoin could drop to $46K."
   },
   {
    "account": "xapa03",
-   "label": "BTC UP $64.000",
-   "url": "https://x.com/xapa03/status/2128518098873688220",
+   "label": "BTC DOWN $48.000",
+   "url": "https://x.com/xapa03/status/2128577115587232142",
    "deadline": null,
    "time_horizon": null,
-   "prediction_date": "2026-12-03T15:53:55+00:00",
-   "distance_pct": 24.0,
+   "prediction_date": "2026-12-03T19:48:26+00:00",
+   "distance_pct": -6.1,
+   "conditions": "once again",
+   "evidence": "It is quite possible that Bitcoin could hit the maximum range of $48,000 once again."
+  },
+  {
+   "account": "xapa03",
+   "label": "BTC DOWN $38.000",
+   "url": "https://x.com/xapa03/status/2128577115587232142",
+   "deadline": null,
+   "time_horizon": null,
+   "prediction_date": "2026-12-03T19:48:26+00:00",
+   "distance_pct": -25.7,
    "conditions": null,
-   "evidence": "Everyone in our discord shorted from 64k and yesterday from 60k, gave that call also public, because I said: this entire week bitcoin will dump."
+   "evidence": "Should the trendline break and the area in the yellow-marked cluster break, I strongly tend to believe that Bitcoin will fall deeper and the absolute worst case sits around 38,000$."
   },
   {
    "account": "killaxbt",
@@ -562,20 +567,9 @@
    "deadline": null,
    "time_horizon": null,
    "prediction_date": "2026-12-03T16:45:42+00:00",
-   "distance_pct": -3.1,
+   "distance_pct": -2.2,
    "conditions": "if we do not remain accept below then it opens the doors to sub-50K & lower",
    "evidence": "Crucial point for $BTC because if we do not remain accept below then it opens the doors to sub-50K & lower."
-  },
-  {
-   "account": "nolimitgains",
-   "label": "BTC RANGE $50.000–60.000",
-   "url": "https://x.com/nolimitgains/status/2128425671621754942",
-   "deadline": null,
-   "time_horizon": null,
-   "prediction_date": "2026-12-03T09:46:39+00:00",
-   "distance_pct": 6.6,
-   "conditions": null,
-   "evidence": "Bitcoin will go down to $50k - $60k One capitulation candle to ~$40k ETH will make a low of $1200 XRP?"
   }
  ],
  "contrarian": [
@@ -585,8 +579,8 @@
    "main_share": 56,
    "account": "killaxbt",
    "stance": "bullish",
-   "text": "Interesting times ahead.\n\n\n\nUSDT.D has just created a new ATH sweeping the 2021 high. \n\n\n\nCrucial point for $BTC because if we do not remain accept below then it opens the doors to sub-50K & lower.",
-   "url": "https://x.com/killaxbt/status/2128531132799135987"
+   "text": "The macro bottom is close based on history.\n\n\n\nIf you measure 500-540d from the halving, every single time $BTC has formed a bottom within that period. \n\n\n\nWe are currently 532d from the halving. \n\n\n\n",
+   "url": "https://x.com/killaxbt/status/2128596793357177285"
   },
   {
    "topic": "BTC",
@@ -594,8 +588,8 @@
    "main_share": 56,
    "account": "xapa03",
    "stance": "bullish",
-   "text": "Bitcoin just hit its realized price.\n\nIn times like these, it’s not a bad idea to buy Bitcoin as a spot asset, using DCA.\n\nWhales can now buy at extremely low prices.\n\n\n\nI am a buyer. \n\n\n\nNFA\n\n\n\nbitco",
-   "url": "https://x.com/xapa03/status/2128458262097920044"
+   "text": "Bitcoin has always ended its bear market when the black bar on the 1M timeframe has moved back into the green area.\n\nIn 2022, during the COVID crisis and the FTX crash, Bitcoin dropped below the yello",
+   "url": "https://x.com/xapa03/status/2128577115587232142"
   },
   {
    "topic": "LIQUIDITY",
@@ -698,30 +692,30 @@
   }
  },
  "btc_targets": {
-  "count": 6,
-  "median": 55000.0,
-  "low": 46000.0,
+  "count": 7,
+  "median": 48000.0,
+  "low": 38000.0,
   "high": 1000000.0
  },
  "daily": {
-  "report_date": "2026-12-03",
-  "generated_at": "2026-12-04T05:01:50.792600+00:00",
+  "report_date": "2026-12-04",
+  "generated_at": "2026-12-04T11:01:42.814000+00:00",
   "written_by": "rules",
   "window": {
-   "from": "2026-12-03T05:01:50.765462+00:00",
-   "to": "2026-12-04T05:01:50.792600+00:00"
+   "from": "2026-12-03T11:01:42.767204+00:00",
+   "to": "2026-12-04T11:01:42.814000+00:00"
   },
   "key_points": [
+   {
+    "text": "@xapa03 ändert Prognose: BTC UP $64.000 → BTC DOWN $48.000",
+    "ids": [
+     "2128577115587232142"
+    ]
+   },
    {
     "text": "@nolimitgains ändert Prognose: BTC UP $60.000 → BTC RANGE $50.000–60.000",
     "ids": [
      "2128425671621754942"
-    ]
-   },
-   {
-    "text": "@tedpillows ändert Prognose: BTC UP $65.000 → BTC DOWN $46.000 (this month)",
-    "ids": [
-     "2128486267562098839"
     ]
    },
    {
@@ -731,31 +725,73 @@
     ]
    },
    {
-    "text": "Neue BTC-Prognose von @killaxbt: BTC DOWN $50.000",
+    "text": "Neue BTC-Prognose von @xapa03: BTC DOWN $48.000",
     "ids": [
-     "2128531132799135987"
+     "2128577115587232142"
     ]
    },
    {
-    "text": "@xapa03: You can be right 100 times and being wrong one time and people forget the 100 times. You stinking subhumans, crawling out of your filthy holes and flinging trash all around you.…",
+    "text": "@jameslavish: First, Bitcoin must survive the penultimate boss, the Fed, which it will soon, I believe. Then it must slay the final boss: Quantum Fear, Uncertainty and Doubt. Once Bitcoin does…",
     "ids": [
-     "2128518098873688220"
+     "2128694113705005149"
     ]
    }
   ],
   "sections": {
-   "TOP_DEVELOPMENTS": "@killaxbt: Interesting times ahead. USDT.D has just created a new ATH sweeping the 2021 high. Crucial point for $BTC because if we do not remain accept below then it opens the doors to… · @xapa03: You can be right 100 times and being wrong one time and people forget the 100 times. You stinking subhumans, crawling out of your filthy holes and flinging trash all around you.… · @tedpillows: Kalshi traders think Bitcoin will hit $46,000 this month. Bitcoin has already dropped below its realized price, and there's decent spot demand around $48K-$50K. Also, most of the…",
-   "BTC_OUTLOOK": "Stimmung 56 % bärisch (9/12 Accounts mit Meinung). Median offener Kursziele $55.000. @killaxbt: Interesting times ahead. USDT.D has just created a new ATH sweeping the 2021 high. Crucial point for $BTC because if we do not remain accept below then it opens the doors to… · @xapa03: You can be right 100 times and being wrong one time and people forget the 100 times. You stinking subhumans, crawling out of your filthy holes and flinging trash all around you.… · @tedpillows: Kalshi traders think Bitcoin will hit $46,000 this month. Bitcoin has already dropped below its realized price, and there's decent spot demand around $48K-$50K. Also, most of the…",
-   "MACRO_OUTLOOK": "@killaxbt: Interesting times ahead. USDT.D has just created a new ATH sweeping the 2021 high. Crucial point for $BTC because if we do not remain accept below then it opens the doors to… · @zerohedge: Top Overnight News Fighting between the United States and Iran over the Strait of Hormuz has reached its highest intensity since the summer, and American forces have suffered more… · @nolimitgains: If you own any amount of crypto, please read this, because if you don't, you will regret it later. I publicly sold the top of Bitcoin a little over a year ago. I also told people…",
-   "GLOBAL_LIQUIDITY": "Keine relevanten Aussagen.",
-   "FED_RATES": "@zerohedge: Top Overnight News Fighting between the United States and Iran over the Strait of Hormuz has reached its highest intensity since the summer, and American forces have suffered more…",
-   "DXY_TREASURIES": "@zerohedge: Top Overnight News Fighting between the United States and Iran over the Strait of Hormuz has reached its highest intensity since the summer, and American forces have suffered more… · @xapa03: If you like to prepare for the worst case scenario, I suggest studying CVDD. As of today, CVDD is trailing at 51k. A drop this low which lasts a few weeks would definitely break…",
+   "TOP_DEVELOPMENTS": "@jameslavish: First, Bitcoin must survive the penultimate boss, the Fed, which it will soon, I believe. Then it must slay the final boss: Quantum Fear, Uncertainty and Doubt. Once Bitcoin does… · @xapa03: Bitcoin has always ended its bear market when the black bar on the 1M timeframe has moved back into the green area. In 2022, during the COVID crisis and the FTX crash, Bitcoin… · @killaxbt: Interesting times ahead. USDT.D has just created a new ATH sweeping the 2021 high. Crucial point for $BTC because if we do not remain accept below then it opens the doors to…",
+   "BTC_OUTLOOK": "Stimmung 56 % bärisch (9/12 Accounts mit Meinung). Median offener Kursziele $48.000. @jameslavish: First, Bitcoin must survive the penultimate boss, the Fed, which it will soon, I believe. Then it must slay the final boss: Quantum Fear, Uncertainty and Doubt. Once Bitcoin does… · @xapa03: Bitcoin has always ended its bear market when the black bar on the 1M timeframe has moved back into the green area. In 2022, during the COVID crisis and the FTX crash, Bitcoin… · @killaxbt: Interesting times ahead. USDT.D has just created a new ATH sweeping the 2021 high. Crucial point for $BTC because if we do not remain accept below then it opens the doors to…",
+   "MACRO_OUTLOOK": "@xapa03: Bitcoin has always ended its bear market when the black bar on the 1M timeframe has moved back into the green area. In 2022, during the COVID crisis and the FTX crash, Bitcoin… · @killaxbt: Interesting times ahead. USDT.D has just created a new ATH sweeping the 2021 high. Crucial point for $BTC because if we do not remain accept below then it opens the doors to… · @zerohedge: Top Overnight News Fighting between the United States and Iran over the Strait of Hormuz has reached its highest intensity since the summer, and American forces have suffered more…",
+   "GLOBAL_LIQUIDITY": "@tedpillows: $ETH swept the liquidity below $1,500 and then buyers stepped in. Ethereum has held up better than Bitcoin, which is a good sign. As long as ETH weekly close is above…",
+   "FED_RATES": "@jameslavish: First, Bitcoin must survive the penultimate boss, the Fed, which it will soon, I believe. Then it must slay the final boss: Quantum Fear, Uncertainty and Doubt. Once Bitcoin does… · @zerohedge: Top Overnight News Fighting between the United States and Iran over the Strait of Hormuz has reached its highest intensity since the summer, and American forces have suffered more…",
+   "DXY_TREASURIES": "@zerohedge: Top Overnight News Fighting between the United States and Iran over the Strait of Hormuz has reached its highest intensity since the summer, and American forces have suffered more…",
    "GOLD": "@e_boeminghaus: Physisches Gold ist die letzte Verteidigungslinie in einer Welt, die zunehmend von KI und KI-Assistenten beherrscht wird. Kein Algorithmus kann es erschaffen, keine KI kann es…",
-   "GEOPOLITICS": "@zerohedge: Top Overnight News Fighting between the United States and Iran over the Strait of Hormuz has reached its highest intensity since the summer, and American forces have suffered more… · @nolimitgains: Bitcoin just dumped to $56K because people think AI broke encryption. Here's what's ACTUALLY going on, and whether your BTC is at risk: - The NSA told US national security systems… · @danheld: BREAKING: Bitcoin isn't broken. No practical AI or quantum attack on Bitcoin’s cryptography has been demonstrated. Bitcoin can upgrade its cryptography, and developers are…",
+   "GEOPOLITICS": "@zerohedge: Top Overnight News Fighting between the United States and Iran over the Strait of Hormuz has reached its highest intensity since the summer, and American forces have suffered more… · @danheld: BREAKING: Bitcoin isn't broken. No practical AI or quantum attack on Bitcoin’s cryptography has been demonstrated. Bitcoin can upgrade its cryptography, and developers are… · @jameslavish: Bitcoin can upgrade its cryptography, and developers are already preparing for the post-quantum era. No practical AI or quantum attack on Bitcoin’s cryptography has been publicly…",
    "CONSENSUS": "BTC: 56 % bärisch (5/9) · Liquidität: 67 % expandierend (6/9) · Fed: 57 % straffend (4/7) · Geopolitik-Risiko: 100 % erhöht (9/9)",
-   "CONTRARIAN": "@killaxbt (BTC bullisch): Interesting times ahead.\n\n\n\nUSDT.D has just created a new ATH sweeping the 2021 high. \n\n\n\nCrucial point for $BTC because · @xapa03 (BTC bullisch): Bitcoin just hit its realized price.\n\nIn times like these, it’s not a bad idea to buy Bitcoin as a spot asset, using DCA · @timevalueofbtc (Liquidität schrumpfend): Elevated SOFR spread to Fed's reserve rate, and Standing repo usage on month end suggests the Fed is around the corner w · @nolimitgains (Liquidität schrumpfend): BREAKING: Banks are selling data center loans at a LOSS.\n\n\n\nLet me explain:\n\n\n\nBanks lent tens of billions to build AI d"
+   "CONTRARIAN": "@killaxbt (BTC bullisch): The macro bottom is close based on history.\n\n\n\nIf you measure 500-540d from the halving, every single time $BTC has form · @xapa03 (BTC bullisch): Bitcoin has always ended its bear market when the black bar on the 1M timeframe has moved back into the green area.\n\nIn  · @timevalueofbtc (Liquidität schrumpfend): Elevated SOFR spread to Fed's reserve rate, and Standing repo usage on month end suggests the Fed is around the corner w · @nolimitgains (Liquidität schrumpfend): BREAKING: Banks are selling data center loans at a LOSS.\n\n\n\nLet me explain:\n\n\n\nBanks lent tens of billions to build AI d"
   },
   "new_predictions": [
+   {
+    "id": 234,
+    "account": "xapa03",
+    "tweet_id": "2128577115587232142",
+    "prediction_date": "2026-12-03T19:48:26+00:00",
+    "asset_or_metric": "BTC",
+    "prediction_type": "PRICE_TARGET",
+    "direction": "DOWN",
+    "target": 48000.0,
+    "target_low": null,
+    "target_high": null,
+    "deadline": null,
+    "time_horizon": null,
+    "conditions": "once again",
+    "status": "OPEN",
+    "status_note": null,
+    "btc_price_when_prediction_made": 52760.7,
+    "evidence": "It is quite possible that Bitcoin could hit the maximum range of $48,000 once again.",
+    "label": "BTC DOWN $48.000",
+    "url": "https://x.com/xapa03/status/2128577115587232142"
+   },
+   {
+    "id": 235,
+    "account": "xapa03",
+    "tweet_id": "2128577115587232142",
+    "prediction_date": "2026-12-03T19:48:26+00:00",
+    "asset_or_metric": "BTC",
+    "prediction_type": "PRICE_TARGET",
+    "direction": "DOWN",
+    "target": 38000.0,
+    "target_low": null,
+    "target_high": null,
+    "deadline": null,
+    "time_horizon": null,
+    "conditions": null,
+    "status": "OPEN",
+    "status_note": null,
+    "btc_price_when_prediction_made": 52760.7,
+    "evidence": "Should the trendline break and the area in the yellow-marked cluster break, I strongly tend to believe that Bitcoin will fall deeper and the absolute worst case sits around 38,000$.",
+    "label": "BTC DOWN $38.000",
+    "url": "https://x.com/xapa03/status/2128577115587232142"
+   },
    {
     "id": 231,
     "account": "killaxbt",
@@ -791,8 +827,8 @@
     "deadline": null,
     "time_horizon": null,
     "conditions": null,
-    "status": "OPEN",
-    "status_note": null,
+    "status": "UPDATED",
+    "status_note": "BTC UP $64.000 → BTC DOWN $48.000",
     "btc_price_when_prediction_made": 54002.0,
     "evidence": "Everyone in our discord shorted from 64k and yesterday from 60k, gave that call also public, because I said: this entire week bitcoin will dump.",
     "label": "BTC UP $64.000",
@@ -839,72 +875,17 @@
     "evidence": "If ETFs continue to sell, Bitcoin could drop to $46K.",
     "label": "BTC DOWN $46.000",
     "url": "https://x.com/tedpillows/status/2128486267562098839"
-   },
-   {
-    "id": 233,
-    "account": "nolimitgains",
-    "tweet_id": "2128425671621754942",
-    "prediction_date": "2026-12-03T09:46:39+00:00",
-    "asset_or_metric": "BTC",
-    "prediction_type": "PRICE_TARGET",
-    "direction": "RANGE",
-    "target": null,
-    "target_low": 50000.0,
-    "target_high": 60000.0,
-    "deadline": null,
-    "time_horizon": null,
-    "conditions": null,
-    "status": "OPEN",
-    "status_note": null,
-    "btc_price_when_prediction_made": 52760.7,
-    "evidence": "Bitcoin will go down to $50k - $60k One capitulation candle to ~$40k ETH will make a low of $1200 XRP?",
-    "label": "BTC RANGE $50.000–60.000",
-    "url": "https://x.com/nolimitgains/status/2128425671621754942"
-   },
-   {
-    "id": 232,
-    "account": "nolimitgains",
-    "tweet_id": "2128399798982136167",
-    "prediction_date": "2026-12-03T08:03:50+00:00",
-    "asset_or_metric": "BTC",
-    "prediction_type": "PRICE_TARGET",
-    "direction": "UP",
-    "target": 60000.0,
-    "target_low": null,
-    "target_high": null,
-    "deadline": null,
-    "time_horizon": null,
-    "conditions": null,
-    "status": "UPDATED",
-    "status_note": "BTC UP $60.000 → BTC RANGE $50.000–60.000",
-    "btc_price_when_prediction_made": 52760.7,
-    "evidence": "In exactly 390 days, bitcoin will be below 60k.",
-    "label": "BTC UP $60.000",
-    "url": "https://x.com/nolimitgains/status/2128399798982136167"
-   },
-   {
-    "id": 227,
-    "account": "xapa03",
-    "tweet_id": "2128390965522260145",
-    "prediction_date": "2026-12-03T07:28:44+00:00",
-    "asset_or_metric": "BTC",
-    "prediction_type": "PRICE_TARGET",
-    "direction": "RANGE",
-    "target": 55000.0,
-    "target_low": null,
-    "target_high": null,
-    "deadline": "2026-12-07T07:28:44+00:00",
-    "time_horizon": "this week",
-    "conditions": null,
-    "status": "INVALIDATED",
-    "status_note": "Vom Autor zurückgenommen: https://x.com/xapa03/status/2128458262097920044",
-    "btc_price_when_prediction_made": 54002.0,
-    "evidence": "Invalidation of the entire \"htf pattern\", when btc prints a lower low than 55k, could happen this week.",
-    "label": "BTC RANGE $55.000 (this week)",
-    "url": "https://x.com/xapa03/status/2128390965522260145"
    }
   ],
   "updated_predictions": [
+   {
+    "account": "xapa03",
+    "change": "DIRECTION_FLIP,TARGET_CHANGED,CONDITION_CHANGED",
+    "note": "BTC UP $64.000 → BTC DOWN $48.000",
+    "tweet_id": "2128577115587232142",
+    "url": "https://x.com/xapa03/status/2128577115587232142",
+    "detected_at": "2026-12-04T11:01:42.667503+00:00"
+   },
    {
     "account": "nolimitgains",
     "change": "TARGET_CHANGED",
@@ -955,343 +936,175 @@
    }
   ],
   "since_morning": {
-   "since": "2026-12-03T06:00:00+00:00",
-   "relevant_posts": 59,
-   "consensus_shifts": [
-    {
-     "topic": "LIQUIDITY",
-     "from": {
-      "majority": "expanding",
-      "score": 89,
-      "n": 9
-     },
-     "to": {
-      "majority": "expanding",
-      "score": 67,
-      "n": 9
-     }
-    },
-    {
-     "topic": "FED",
-     "from": {
-      "majority": "easing",
-      "score": 43,
-      "n": 7
-     },
-     "to": {
-      "majority": "tightening",
-      "score": 57,
-      "n": 7
-     }
-    }
-   ],
-   "new_predictions": 7,
+   "since": "2026-12-04T06:00:00+00:00",
+   "relevant_posts": 13,
+   "consensus_shifts": [],
+   "new_predictions": 0,
    "posts": [
     {
-     "account": "danheld",
-     "tweet_id": "2128667919378702828",
-     "timestamp": "2026-12-04T01:49:15+00:00",
-     "relevance": 68,
-     "summary": "I sold 0% of my Bitcoin I sold 0% of my Bitcoin",
-     "categories": [
-      "BITCOIN"
-     ],
-     "url": "https://x.com/danheld/status/2128667919378702828"
-    },
-    {
-     "account": "danheld",
-     "tweet_id": "2128598941738709310",
-     "timestamp": "2026-12-03T21:15:09+00:00",
-     "relevance": 76,
-     "summary": "We are making the availability of post-quantum signatures in Bitcoin our top priority. Work on this has been going on for some time: there are draft BIPs for post-quantum…",
+     "account": "tedpillows",
+     "tweet_id": "2128804003865911441",
+     "timestamp": "2026-12-04T10:50:00+00:00",
+     "relevance": 66,
+     "summary": "BTC/SPX is now at its 2017 peak. 9 years of volatility and got outperformed by a stock index. Media",
      "categories": [
       "BITCOIN",
-      "WAR"
+      "EQUITIES"
      ],
-     "url": "https://x.com/thebluematt/status/2128598941738709310"
+     "url": "https://x.com/tedpillows/status/2128804003865911441"
     },
     {
-     "account": "osint613",
-     "tweet_id": "2128598878706597989",
-     "timestamp": "2026-12-03T21:14:54+00:00",
-     "relevance": 65,
-     "summary": "BREAKING: It would appear bulk carrier STAR HELENA is attempting to sail through the USN blockade. She set off from Iran's port of Bandar Khomeni couple of days back and has…",
+     "account": "tedpillows",
+     "tweet_id": "2128793937338884105",
+     "timestamp": "2026-12-04T10:10:00+00:00",
+     "relevance": 70,
+     "summary": "Bitcoin is now at its macro support. This is a zone that should trigger buying from large whales.",
      "categories": [
-      "GEOPOLITICS"
+      "BITCOIN",
+      "BTC_TECHNICAL"
      ],
-     "url": "https://x.com/osint613/status/2128598878706597989"
+     "url": "https://x.com/tedpillows/status/2128793937338884105"
+    },
+    {
+     "account": "tedpillows",
+     "tweet_id": "2128790151614906747",
+     "timestamp": "2026-12-04T09:54:57+00:00",
+     "relevance": 84,
+     "summary": "$ETH swept the liquidity below $1,500 and then buyers stepped in. Ethereum has held up better than Bitcoin, which is a good sign. As long as ETH weekly close is above…",
+     "categories": [
+      "BITCOIN",
+      "BTC_TECHNICAL",
+      "LIQUIDITY"
+     ],
+     "url": "https://x.com/tedpillows/status/2128790151614906747"
+    },
+    {
+     "account": "tedpillows",
+     "tweet_id": "2128766118537859486",
+     "timestamp": "2026-12-04T08:19:27+00:00",
+     "relevance": 86,
+     "summary": "Worst sentiment I have ever experienced in this space. Believers giving up. On chain I also see a lot of OGs and miners selling their Bitcoin. That cloudflare CEO needs to be…",
+     "categories": [
+      "BITCOIN",
+      "BTC_ONCHAIN",
+      "MINING"
+     ],
+     "url": "https://x.com/tedpillows/status/2128766118537859486"
+    },
+    {
+     "account": "jameslavish",
+     "tweet_id": "2128694113705005149",
+     "timestamp": "2026-12-04T03:33:20+00:00",
+     "relevance": 100,
+     "summary": "First, Bitcoin must survive the penultimate boss, the Fed, which it will soon, I believe. Then it must slay the final boss: Quantum Fear, Uncertainty and Doubt. Once Bitcoin does…",
+     "categories": [
+      "BITCOIN",
+      "FED"
+     ],
+     "url": "https://x.com/jameslavish/status/2128694113705005149"
     },
     {
      "account": "killaxbt",
-     "tweet_id": "2128531132799135987",
-     "timestamp": "2026-12-03T16:45:42+00:00",
-     "relevance": 100,
-     "summary": "Interesting times ahead. USDT.D has just created a new ATH sweeping the 2021 high. Crucial point for $BTC because if we do not remain accept below then it opens the doors to…",
-     "categories": [
-      "BITCOIN",
-      "BTC_PRICE",
-      "STABLECOINS"
-     ],
-     "url": "https://x.com/killaxbt/status/2128531132799135987"
-    },
-    {
-     "account": "tedpillows",
-     "tweet_id": "2128526353343345055",
-     "timestamp": "2026-12-03T16:26:43+00:00",
-     "relevance": 70,
-     "summary": "ETH/BTC has pumped to a 1-month high. Altcoins' strength during this BTC dump is remarkable.",
-     "categories": [
-      "BITCOIN"
-     ],
-     "url": "https://x.com/tedpillows/status/2128526353343345055"
-    },
-    {
-     "account": "xapa03",
-     "tweet_id": "2128518324070027758",
-     "timestamp": "2026-12-03T15:54:49+00:00",
-     "relevance": 84,
-     "summary": "Here is the legendary call, which validated, but I didn’t followed it. THE FINAL BITCOIN WIPEOUT MAY STILL BE COMING! Everyone is calling for new highs. Everyone thinks the…",
-     "categories": [
-      "BITCOIN"
-     ],
-     "url": "https://x.com/xapa03/status/2128518324070027758"
-    },
-    {
-     "account": "xapa03",
-     "tweet_id": "2128518098873688220",
-     "timestamp": "2026-12-03T15:53:55+00:00",
-     "relevance": 100,
-     "summary": "You can be right 100 times and being wrong one time and people forget the 100 times. You stinking subhumans, crawling out of your filthy holes and flinging trash all around you.…",
-     "categories": [
-      "BITCOIN"
-     ],
-     "url": "https://x.com/xapa03/status/2128518098873688220"
-    },
-    {
-     "account": "tedpillows",
-     "tweet_id": "2128514335563534353",
-     "timestamp": "2026-12-03T15:38:58+00:00",
-     "relevance": 62,
-     "summary": "$BTC spot buying happening on exchanges now. Big money seems to be buying the dip.",
-     "categories": [
-      "BITCOIN"
-     ],
-     "url": "https://x.com/tedpillows/status/2128514335563534353"
-    },
-    {
-     "account": "tedpillows",
-     "tweet_id": "2128507390303653980",
-     "timestamp": "2026-12-03T15:11:22+00:00",
-     "relevance": 68,
-     "summary": "Here comes the Step 4. Cloudflare $NET is up 11.5% today, and has hit a new all-time high. Step 1: Hint at a mysterious threat to encryption. Step 2: Refuse to explain it. Step 3:…",
-     "categories": [
-      "BTC_PRICE"
-     ],
-     "url": "https://x.com/tedpillows/status/2128507390303653980"
-    },
-    {
-     "account": "danheld",
-     "tweet_id": "2128507046249304338",
-     "timestamp": "2026-12-03T15:10:00+00:00",
-     "relevance": 84,
-     "summary": "BREAKING: Bitcoin isn't broken. No practical AI or quantum attack on Bitcoin’s cryptography has been demonstrated. Bitcoin can upgrade its cryptography, and developers are…",
-     "categories": [
-      "BITCOIN",
-      "WAR"
-     ],
-     "url": "https://x.com/danheld/status/2128507046249304338"
-    },
-    {
-     "account": "tedpillows",
-     "tweet_id": "2128486267562098839",
-     "timestamp": "2026-12-03T13:47:26+00:00",
-     "relevance": 100,
-     "summary": "Kalshi traders think Bitcoin will hit $46,000 this month. Bitcoin has already dropped below its realized price, and there's decent spot demand around $48K-$50K. Also, most of the…",
-     "categories": [
-      "BITCOIN",
-      "BTC_PRICE",
-      "BTC_ONCHAIN",
-      "BTC_ETF"
-     ],
-     "url": "https://x.com/tedpillows/status/2128486267562098839"
-    },
-    {
-     "account": "zerohedge",
-     "tweet_id": "2128481991569936720",
-     "timestamp": "2026-12-03T13:30:26+00:00",
-     "relevance": 61,
-     "summary": "Russia Accuses Albania Of Hosting Ukrainian Operation That Sank Warship Off Libya",
-     "categories": [
-      "FED",
-      "GEOPOLITICS"
-     ],
-     "url": "https://x.com/zerohedge/status/2128481991569936720"
-    },
-    {
-     "account": "zerohedge",
-     "tweet_id": "2128480230016733378",
-     "timestamp": "2026-12-03T13:23:26+00:00",
-     "relevance": 68,
-     "summary": "Futures Slide As AI Encryption Scare Crashes Bitcoin, Huang Back In The Hot Seat",
-     "categories": [
-      "BITCOIN"
-     ],
-     "url": "https://x.com/zerohedge/status/2128480230016733378"
-    },
-    {
-     "account": "zerohedge",
-     "tweet_id": "2128478434682614227",
-     "timestamp": "2026-12-03T13:16:18+00:00",
-     "relevance": 100,
-     "summary": "Top Overnight News Fighting between the United States and Iran over the Strait of Hormuz has reached its highest intensity since the summer, and American forces have suffered more…",
-     "categories": [
-      "BITCOIN",
-      "INTEREST_RATES",
-      "INFLATION",
-      "US_TREASURIES",
-      "EQUITIES",
-      "GEOPOLITICS",
-      "WAR",
-      "REGULATION"
-     ],
-     "url": "https://x.com/zerohedge/status/2128478434682614227"
-    },
-    {
-     "account": "tedpillows",
-     "tweet_id": "2128475852211974486",
-     "timestamp": "2026-12-03T13:06:02+00:00",
+     "tweet_id": "2128596793357177285",
+     "timestamp": "2026-12-03T21:06:37+00:00",
      "relevance": 76,
-     "summary": "Proof that I am buying. Fuck the bears. Buying more $BTC. Not scared at all. It's all rumors and believe me if this is true your bank account gets hacked first. The industry needs…",
+     "summary": "The macro bottom is close based on history. If you measure 500-540d from the halving, every single time $BTC has formed a bottom within that period. We are currently 532d from the…",
+     "categories": [
+      "BITCOIN"
+     ],
+     "url": "https://x.com/killaxbt/status/2128596793357177285"
+    },
+    {
+     "account": "tedpillows",
+     "tweet_id": "2128591475600408715",
+     "timestamp": "2026-12-03T20:45:29+00:00",
+     "relevance": 76,
+     "summary": "As I said, it was nothing but fearmongering to get you to sell your $BTC. Now send it back up. And again: RSA-2048 has not been compromised.",
+     "categories": [
+      "BITCOIN"
+     ],
+     "url": "https://x.com/tedpillows/status/2128591475600408715"
+    },
+    {
+     "account": "xapa03",
+     "tweet_id": "2128577115587232142",
+     "timestamp": "2026-12-03T19:48:26+00:00",
+     "relevance": 100,
+     "summary": "Bitcoin has always ended its bear market when the black bar on the 1M timeframe has moved back into the green area. In 2022, during the COVID crisis and the FTX crash, Bitcoin…",
      "categories": [
       "BITCOIN",
+      "BTC_PRICE",
+      "BTC_TECHNICAL",
       "BANKING"
      ],
-     "url": "https://x.com/tedpillows/status/2128475852211974486"
-    },
-    {
-     "account": "tedpillows",
-     "tweet_id": "2128472308880683370",
-     "timestamp": "2026-12-03T12:51:58+00:00",
-     "relevance": 86,
-     "summary": "Massive $BTC buy wall between $48K and $50K. Media",
-     "categories": [
-      "BITCOIN",
-      "BTC_PRICE"
-     ],
-     "url": "https://x.com/tedpillows/status/2128472308880683370"
-    },
-    {
-     "account": "e_boeminghaus",
-     "tweet_id": "2128471252444852617",
-     "timestamp": "2026-12-03T12:47:46+00:00",
-     "relevance": 66,
-     "summary": "Physisches Gold ist die letzte Verteidigungslinie in einer Welt, die zunehmend von KI und KI-Assistenten beherrscht wird. Kein Algorithmus kann es erschaffen, keine KI kann es…",
-     "categories": [
-      "BITCOIN",
-      "GOLD"
-     ],
-     "url": "https://x.com/e_boeminghaus/status/2128471252444852617"
-    },
-    {
-     "account": "killaxbt",
-     "tweet_id": "2128470591430685131",
-     "timestamp": "2026-12-03T12:45:08+00:00",
-     "relevance": 86,
-     "summary": "Insane. The last time we saw a buy wall like this get filled was during $BTC’s drop from 20K to 15.6K in 2022.",
-     "categories": [
-      "BITCOIN",
-      "BTC_PRICE"
-     ],
-     "url": "https://x.com/killaxbt/status/2128470591430685131"
-    },
-    {
-     "account": "tedpillows",
-     "tweet_id": "2128467291738411500",
-     "timestamp": "2026-12-03T12:32:02+00:00",
-     "relevance": 68,
-     "summary": "Buying opportunity. Fear is the mind killer. Buying opportunity? #bitcoin . Quantum technology will first be used to protect your Bitcoin before there are any threats. The banking…",
-     "categories": [
-      "BITCOIN"
-     ],
-     "url": "https://x.com/tedpillows/status/2128467291738411500"
-    },
-    {
-     "account": "e_boeminghaus",
-     "tweet_id": "2128464637330948531",
-     "timestamp": "2026-12-03T12:21:29+00:00",
-     "relevance": 60,
-     "summary": "Derzeit sehr sehr harte Korrektur beim Bitcoin! Minus 11,7 Prozent. Ist die Krypto-Geschichte vielleicht bald zu Ende erzählt?",
-     "categories": [
-      "BITCOIN"
-     ],
-     "url": "https://x.com/e_boeminghaus/status/2128464637330948531"
-    },
-    {
-     "account": "nolimitgains",
-     "tweet_id": "2128462705292112356",
-     "timestamp": "2026-12-03T12:13:48+00:00",
-     "relevance": 76,
-     "summary": "BREAKING: Scientists confirm Bitcoin is UP 15% today if you hold your phone upside down.",
-     "categories": [
-      "BITCOIN"
-     ],
-     "url": "https://x.com/nolimitgains/status/2128462705292112356"
+     "url": "https://x.com/xapa03/status/2128577115587232142"
     },
     {
      "account": "xapa03",
-     "tweet_id": "2128458262097920044",
-     "timestamp": "2026-12-03T11:56:09+00:00",
-     "relevance": 92,
-     "summary": "Bitcoin just hit its realized price. In times like these, it’s not a bad idea to buy Bitcoin as a spot asset, using DCA. Whales can now buy at extremely low prices. I am a buyer.…",
+     "tweet_id": "2128568383507714076",
+     "timestamp": "2026-12-03T19:13:44+00:00",
+     "relevance": 74,
+     "summary": "⚠️Don't get yourself distracted by this nonsense FUD⚠️ 1) BTC/USM2 Power Law GARCH level shows the bottom zone is imminent.🍿 2) First time going below 1.0 (0.99) in classic old…",
      "categories": [
       "BITCOIN",
       "BTC_ONCHAIN"
      ],
-     "url": "https://x.com/xapa03/status/2128458262097920044"
-    },
-    {
-     "account": "nolimitgains",
-     "tweet_id": "2128453928375468042",
-     "timestamp": "2026-12-03T11:38:55+00:00",
-     "relevance": 68,
-     "summary": "I said this almost a year ago: a long bear market is the WORST thing that can happen to Michael Saylor and Strategy. And we're now in the longest bear market in Bitcoin's history.",
-     "categories": [
-      "BITCOIN"
-     ],
-     "url": "https://x.com/nolimitgains/status/2128453928375468042"
+     "url": "https://x.com/thebtcfrontierx/status/2128568383507714076"
     },
     {
      "account": "killaxbt",
-     "tweet_id": "2128453789631779215",
-     "timestamp": "2026-12-03T11:38:22+00:00",
+     "tweet_id": "2128556448611442895",
+     "timestamp": "2026-12-03T18:26:18+00:00",
      "relevance": 60,
-     "summary": "They have been trying to kill $BTC for 17 years. It's still here. Media",
+     "summary": "JUST IN: Aliens threaten to destroy Bitcoin unless humanity hands over Satoshi’s seed phrase.",
      "categories": [
       "BITCOIN"
      ],
-     "url": "https://x.com/killaxbt/status/2128453789631779215"
+     "url": "https://x.com/killaxbt/status/2128556448611442895"
     },
     {
-     "account": "tedpillows",
-     "tweet_id": "2128452855795421212",
-     "timestamp": "2026-12-03T11:34:40+00:00",
+     "account": "killaxbt",
+     "tweet_id": "2128548842681389375",
+     "timestamp": "2026-12-03T17:56:05+00:00",
      "relevance": 76,
-     "summary": "Buying more $BTC. Not scared at all. It's all rumors and believe me if this is true your bank account gets hacked first. The industry needs to evolve but it's not fucked right…",
+     "summary": "Manipulation below lows > acceptance = expansion. If you want to play it safe until proper confirmation, wait for a forceful reclaim of 60K. Otherwise, we’ll keep fucking around…",
+     "categories": [
+      "BITCOIN"
+     ],
+     "url": "https://x.com/killaxbt/status/2128548842681389375"
+    },
+    {
+     "account": "jameslavish",
+     "tweet_id": "2128519284808671403",
+     "timestamp": "2026-12-03T15:58:38+00:00",
+     "relevance": 60,
+     "summary": "No need to panic re: #Bitcoin security. I'm confident the industry is taking the AI/quantum threats seriously and working on working on strict timelines to bake in post-quantum.…",
+     "categories": [
+      "BITCOIN"
+     ],
+     "url": "https://x.com/paoloardoino/status/2128519284808671403"
+    },
+    {
+     "account": "jameslavish",
+     "tweet_id": "2128496979781058717",
+     "timestamp": "2026-12-03T14:30:00+00:00",
+     "relevance": 82,
+     "summary": "Bitcoin can upgrade its cryptography, and developers are already preparing for the post-quantum era. No practical AI or quantum attack on Bitcoin’s cryptography has been publicly…",
      "categories": [
       "BITCOIN",
-      "BANKING"
+      "WAR"
      ],
-     "url": "https://x.com/tedpillows/status/2128452855795421212"
+     "url": "https://x.com/saylor/status/2128496979781058717"
     }
    ]
   },
   "stats": {
-   "posts_new": 66,
-   "posts_relevant": 12,
+   "posts_new": 51,
+   "posts_relevant": 13,
    "predictions_new": 2,
    "predictions_updated": 1,
    "invalidated": 0,
-   "posts_analysed": 66,
+   "posts_analysed": 53,
    "evaluated": 0
   }
  }
