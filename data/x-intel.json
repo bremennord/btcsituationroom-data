@@ -1,24 +1,24 @@
 {
- "generated_at": "2026-12-06T11:06:09.687909+00:00",
- "btc_price": 45238.2,
+ "generated_at": "2026-12-06T17:06:47.629382+00:00",
+ "btc_price": 46704.4,
  "outlook": {
   "BTC": {
    "horizons": {
     "24h": {
-     "label": "leicht bullisch",
+     "label": "leicht bärisch",
+     "counts": {
+      "pos": 1,
+      "neu": 0,
+      "neg": 2
+     },
+     "accounts": 3
+    },
+    "3d": {
+     "label": "leicht bärisch",
      "counts": {
       "pos": 2,
       "neu": 1,
-      "neg": 1
-     },
-     "accounts": 4
-    },
-    "3d": {
-     "label": "neutral / gemischt",
-     "counts": {
-      "pos": 4,
-      "neu": 0,
-      "neg": 5
+      "neg": 6
      },
      "accounts": 9
     },
@@ -32,7 +32,7 @@
      "accounts": 9
     }
    },
-   "scenario": "Mehrheit (7 T): neutral / gemischt. Wahrscheinlichste Zone laut Quellen: $23k bis $46k–48k; Ausbruch über $46k–48k wäre das nächste Signal.",
+   "scenario": "Mehrheit (7 T): neutral / gemischt. Wahrscheinlichste Zone laut Quellen: $23k bis $47k–48k; Ausbruch über $47k–48k wäre das nächste Signal.",
    "risk": "Bruch unter $23k (genannt von @tedpillows, @xapa03)",
    "consensus": {
     "pos": 4,
@@ -42,10 +42,24 @@
    "confidence": "Mittel",
    "levels": {
     "support": "$23k",
-    "resistance": "$46k–48k"
+    "resistance": "$47k–48k"
    },
-   "n_posts": 89,
+   "n_posts": 92,
    "sources": [
+    {
+     "account": "tedpillows",
+     "tweet_id": "2129588329419002078",
+     "url": "https://x.com/tedpillows/status/2129588329419002078",
+     "summary": "There's a big sell wall at $47,500 for Bitcoin. If this is cleared, $BTC could rally towards $51,000-$52,000 quickly. A rejection from here means Bitcoin will revisit the…",
+     "timestamp": "2026-12-06T14:46:38+00:00"
+    },
+    {
+     "account": "nolimitgains",
+     "tweet_id": "2129559522905608603",
+     "url": "https://x.com/nolimitgains/status/2129559522905608603",
+     "summary": "Bitcoin hit $40K and Ethereum $1.2K, exactly like I predicted a year ago. BTC is already back near $47K and ETH $1.4K. The next few weeks decide who makes it. Every move I make…",
+     "timestamp": "2026-12-06T12:52:10+00:00"
+    },
     {
      "account": "nolimitgains",
      "tweet_id": "2129427899535274009",
@@ -87,20 +101,6 @@
      "url": "https://x.com/tedpillows/status/2129180484152463701",
      "summary": "We have survived: ▫️Mt. Gox Collapse ▫️Bitfinex Hack ▫️ 2018 Crypto Winter ▫️ COVID Crash ▫️ China's Bitcoin Ban ▫️ Luna Collapse ▫️ Celsius & 3AC Collapse ▫️ FTX Collapse ▫️…",
      "timestamp": "2026-12-05T11:46:00+00:00"
-    },
-    {
-     "account": "xapa03",
-     "tweet_id": "2129133237247324337",
-     "url": "https://x.com/xapa03/status/2129133237247324337",
-     "summary": "Bitcoin is not broken and it will not break. Bitcoin will reach 180,000$ to 200,000$ by 2029/2030 Dump in to the entire week and relief the next week. January the real bull run…",
-     "timestamp": "2026-12-05T08:38:15+00:00"
-    },
-    {
-     "account": "nolimitgains",
-     "tweet_id": "2129091881443189080",
-     "url": "https://x.com/nolimitgains/status/2129091881443189080",
-     "summary": "Posted this one year ago. Read it again. Now watch what happens next. THIS IS VERY IMPORTANT 🚨 Since I predicted the last two crashes with incredible accuracy, here’s what I…",
-     "timestamp": "2026-12-05T05:53:55+00:00"
     }
    ],
    "kind": "system"
@@ -108,46 +108,46 @@
   "MACRO": {
    "horizons": {
     "24h": {
-     "label": "neutral / gemischt",
+     "label": "Risk-On",
      "counts": {
-      "pos": 1,
+      "pos": 3,
       "neu": 0,
-      "neg": 1
+      "neg": 0
      },
-     "accounts": 2
+     "accounts": 3
     },
     "3d": {
-     "label": "leicht Risk-Off",
+     "label": "leicht Risk-On",
      "counts": {
-      "pos": 1,
+      "pos": 3,
       "neu": 0,
-      "neg": 3
+      "neg": 2
      },
-     "accounts": 4
+     "accounts": 5
     },
     "7d": {
-     "label": "Risk-Off",
+     "label": "leicht Risk-Off",
      "counts": {
-      "pos": 1,
+      "pos": 2,
       "neu": 0,
       "neg": 4
      },
-     "accounts": 5
+     "accounts": 6
     }
    },
    "drivers": [
     "Fed restriktiv (9)",
-    "wachsende Liquidität (5)",
-    "stärkerer Dollar (5)"
+    "Fed-Lockerung (7)",
+    "wachsende Liquidität (6)"
    ],
    "risk": "Anstehende Termine in den Posts: PAYROLLS (4×), EARNINGS (4×), BOJ (1×)",
    "consensus": {
-    "pos": 1,
+    "pos": 2,
     "neu": 0,
     "neg": 4
    },
-   "confidence": "Hoch",
-   "n_posts": 33,
+   "confidence": "Mittel",
+   "n_posts": 34,
    "sources": [
     {
      "account": "tedpillows",
@@ -210,40 +210,40 @@
   "LIQUIDITY": {
    "horizons": {
     "24h": {
-     "label": "zu wenige Aussagen",
+     "label": "expandierend",
      "counts": {
-      "pos": 1,
+      "pos": 3,
       "neu": 0,
       "neg": 0
      },
-     "accounts": 1
+     "accounts": 3
     },
     "3d": {
-     "label": "zu wenige Aussagen",
+     "label": "expandierend",
      "counts": {
-      "pos": 1,
+      "pos": 3,
       "neu": 0,
       "neg": 0
      },
-     "accounts": 1
+     "accounts": 3
     },
     "7d": {
      "label": "leicht expandierend",
      "counts": {
       "pos": 3,
-      "neu": 0,
-      "neg": 2
+      "neu": 1,
+      "neg": 1
      },
      "accounts": 5
     }
    },
    "consensus": {
     "pos": 3,
-    "neu": 0,
-    "neg": 2
+    "neu": 1,
+    "neg": 1
    },
    "confidence": "Mittel",
-   "n_posts": 7,
+   "n_posts": 8,
    "sources": [
     {
      "account": "timevalueofbtc",
@@ -260,13 +260,6 @@
      "timestamp": "2026-12-01T13:15:51+00:00"
     },
     {
-     "account": "killaxbt",
-     "tweet_id": "2127030179360858136",
-     "url": "https://x.com/killaxbt/status/2127030179360858136",
-     "summary": "At the end of the day, I would rather be a buyer at -50% than a seller. If that means I have to endure tempoarary pain, temporary draw down, that is completely fine. The money I…",
-     "timestamp": "2026-11-29T13:21:27+00:00"
-    },
-    {
      "account": "nolimitgains",
      "tweet_id": "2128340550612897970",
      "url": "https://x.com/nolimitgains/status/2128340550612897970",
@@ -274,11 +267,25 @@
      "timestamp": "2026-12-03T04:08:24+00:00"
     },
     {
+     "account": "osint613",
+     "tweet_id": "2129606866963759485",
+     "url": "https://x.com/osint613/status/2129606866963759485",
+     "summary": "President Trump called on the Federal Reserve to make a large interest rate cut, arguing the savings should go toward paying down debt instead of accumulating more interest. \"THE…",
+     "timestamp": "2026-12-06T16:00:17+00:00"
+    },
+    {
      "account": "tedpillows",
      "tweet_id": "2128157405368426653",
      "url": "https://x.com/tedpillows/status/2128157405368426653",
      "summary": "US Strategic Petroleum Reserve is now at its lowest level ever. If war escalates from here, the US can't drain its reserves aggressively to bring oil prices down.",
      "timestamp": "2026-12-02T16:00:39+00:00"
+    },
+    {
+     "account": "tedpillows",
+     "tweet_id": "2129608014441128067",
+     "url": "https://x.com/tedpillows/status/2129608014441128067",
+     "summary": "Trump demands a “giant” interest rate cut. Not going to happen.",
+     "timestamp": "2026-12-06T16:04:51+00:00"
     },
     {
      "account": "zerohedge",
@@ -301,7 +308,7 @@
    "themes": [
     {
      "name": "Nahost",
-     "posts": 38,
+     "posts": 36,
      "impact": [
       "Öl ↑",
       "Gold ↑",
@@ -311,7 +318,7 @@
     },
     {
      "name": "Russland / Ukraine",
-     "posts": 11,
+     "posts": 10,
      "impact": [
       "Energie ↑",
       "Europa-Risiko ↑",
@@ -319,7 +326,7 @@
      ]
     }
    ],
-   "n_posts": 61,
+   "n_posts": 59,
    "sources": [
     {
      "account": "osint613",
@@ -343,11 +350,11 @@
      "timestamp": "2026-12-05T11:46:00+00:00"
     },
     {
-     "account": "zerohedge",
-     "tweet_id": "2128478434682614227",
-     "url": "https://x.com/zerohedge/status/2128478434682614227",
-     "summary": "Top Overnight News Fighting between the United States and Iran over the Strait of Hormuz has reached its highest intensity since the summer, and American forces have suffered more…",
-     "timestamp": "2026-12-03T13:16:18+00:00"
+     "account": "osint613",
+     "tweet_id": "2129606866963759485",
+     "url": "https://x.com/osint613/status/2129606866963759485",
+     "summary": "President Trump called on the Federal Reserve to make a large interest rate cut, arguing the savings should go toward paying down debt instead of accumulating more interest. \"THE…",
+     "timestamp": "2026-12-06T16:00:17+00:00"
     },
     {
      "account": "danheld",
@@ -365,46 +372,99 @@
     },
     {
      "account": "osint613",
+     "tweet_id": "2129621547845587222",
+     "url": "https://x.com/osint613/status/2129621547845587222",
+     "summary": "The IRGC Navy claims to have captured a U.S. MQM-170 drone intact south of Qeshm Island using electronic warfare, marking the 10th American drone it says it has captured in the…",
+     "timestamp": "2026-12-06T16:58:38+00:00"
+    },
+    {
+     "account": "osint613",
      "tweet_id": "2128914686850519403",
      "url": "https://x.com/osint613/status/2128914686850519403",
      "summary": "CENTCOM just announced that on Dec 3rd 2026, US forces struck an Iranian USV (Unmanned Surface Vessel) that was reportedly attempting to lay mines in the Strait of Hormuz.…",
      "timestamp": "2026-12-04T18:09:49+00:00"
-    },
-    {
-     "account": "osint613",
-     "tweet_id": "2128598878706597989",
-     "url": "https://x.com/osint613/status/2128598878706597989",
-     "summary": "BREAKING: It would appear bulk carrier STAR HELENA is attempting to sail through the USN blockade. She set off from Iran's port of Bandar Khomeni couple of days back and has…",
-     "timestamp": "2026-12-03T21:14:54+00:00"
     }
    ],
    "impact_kind": "Typisches Marktmuster (Systemeinschätzung, keine Prognose)"
   }
  },
  "changed": {
-  "since": "2026-12-06T05:09:05.492684+00:00",
+  "since": "2026-12-06T11:06:18.514510+00:00",
   "new": [
    {
-    "account": "osint613",
-    "text": "CIA Director John Ratcliffe said Trump no longer needs a deal with Iran. He predicted Iran’s oil revenue would dry up by the end of December and said inflation was near 100%. “The…",
-    "url": "https://x.com/osint613/status/2129519104801288232"
+    "account": "tedpillows",
+    "text": "BTC UP $51.000–52.000",
+    "url": "https://x.com/tedpillows/status/2129588329419002078"
    },
    {
-    "account": "jameslavish",
-    "text": "Even though a slight majority voted yes in this poll, it is clear there isn’t broad consensus to take on the debate over Satoshi’s coins in its entirety right now and doing so…",
-    "url": "https://x.com/colemacro/status/2129368952560406647"
+    "account": "tedpillows",
+    "text": "BTC DOWN $42.000–43.000",
+    "url": "https://x.com/tedpillows/status/2129588329419002078"
+   },
+   {
+    "account": "nolimitgains",
+    "text": "BTC UP $50.000–60.000",
+    "url": "https://x.com/nolimitgains/status/2129559522905608603"
+   },
+   {
+    "account": "tylerdurden",
+    "text": "BTC UP $60.000 (soon)",
+    "url": "https://x.com/tylerdurden/status/2129559190540828779"
+   },
+   {
+    "account": "nolimitgains",
+    "text": "Bitcoin hit $40K and Ethereum $1.2K, exactly like I predicted a year ago. BTC is already back near $47K and ETH $1.4K. The next few weeks decide who makes it. Every move I make…",
+    "url": "https://x.com/nolimitgains/status/2129559522905608603"
+   },
+   {
+    "account": "tedpillows",
+    "text": "There's a big sell wall at $47,500 for Bitcoin. If this is cleared, $BTC could rally towards $51,000-$52,000 quickly. A rejection from here means Bitcoin will revisit the…",
+    "url": "https://x.com/tedpillows/status/2129588329419002078"
    }
   ],
-  "changed": [],
-  "new_consensus": [],
+  "changed": [
+   {
+    "account": "tedpillows",
+    "text": "vorher BTC DOWN $37.000 (this year), jetzt BTC UP $51.000–52.000",
+    "url": "https://x.com/tedpillows/status/2129588329419002078"
+   },
+   {
+    "account": "tedpillows",
+    "text": "vorher BTC DOWN $40.000, jetzt BTC DOWN $42.000–43.000",
+    "url": "https://x.com/tedpillows/status/2129588329419002078"
+   }
+  ],
+  "new_consensus": [
+   "Makro: Risk-Off → leicht Risk-Off"
+  ],
   "no_change": [
    "Bitcoin bleibt neutral / gemischt",
-   "Makro bleibt Risk-Off",
-   "Liquidität bleibt leicht expandierend",
-   "Geopolitisches Risiko bleibt Hoch"
+   "Liquidität bleibt leicht expandierend"
   ]
  },
  "important_posts": [
+  {
+   "account": "tedpillows",
+   "tweet_id": "2129588329419002078",
+   "url": "https://x.com/tedpillows/status/2129588329419002078",
+   "summary": "There's a big sell wall at $47,500 for Bitcoin. If this is cleared, $BTC could rally towards $51,000-$52,000 quickly. A rejection from here means Bitcoin will revisit the…",
+   "timestamp": "2026-12-06T14:46:38+00:00",
+   "category": "BITCOIN",
+   "relevance": 100,
+   "text": "There's a big sell wall at $47,500 for Bitcoin.\n\n\n\nIf this is cleared, $BTC could rally towards $51,000-$52,000 quickly.\n\n\n\nA rejection from here means Bitcoin will revisit the $42,000-$43,000 again.\nMedia",
+   "why": "Ändert eine frühere Prognose dieses Accounts"
+  },
+  {
+   "account": "nolimitgains",
+   "tweet_id": "2129559522905608603",
+   "url": "https://x.com/nolimitgains/status/2129559522905608603",
+   "summary": "Bitcoin hit $40K and Ethereum $1.2K, exactly like I predicted a year ago. BTC is already back near $47K and ETH $1.4K. The next few weeks decide who makes it. Every move I make…",
+   "timestamp": "2026-12-06T12:52:10+00:00",
+   "category": "BITCOIN",
+   "relevance": 100,
+   "text": "Bitcoin hit $40K and Ethereum $1.2K, exactly like I predicted a year ago.\n\n\n\nBTC is already back near $47K and ETH $1.4K.\n\n\n\nThe next few weeks decide who makes it. Every move I make from here goes in The Assembly. Join now or regret it later.\n\n\nBitcoin will go down to $50k - $60k One capitulation candle to ~$40k ETH will make a low of $1200 XRP? $0.5 Are you ready for this to happen? End of 2026 🤞",
+   "why": "Konkrete Prognose: BTC UP $50.000–60.000"
+  },
   {
    "account": "osint613",
    "tweet_id": "2129519104801288232",
@@ -461,28 +521,6 @@
    "why": "Gegenposition zum aktuellen X-Konsens"
   },
   {
-   "account": "nolimitgains",
-   "tweet_id": "2129218846389379248",
-   "url": "https://x.com/nolimitgains/status/2129218846389379248",
-   "summary": "Told you. Now let's make some money. Bitcoin will go down to $50k - $60k One capitulation candle to ~$40k ETH will make a low of $1200 XRP? $0.5 Are you ready for this to happen?…",
-   "timestamp": "2026-12-05T14:18:26+00:00",
-   "category": "BITCOIN",
-   "relevance": 100,
-   "text": "Told you.\n\n\n\nNow let's make some money.\nBitcoin will go down to $50k - $60k One capitulation candle to ~$40k ETH will make a low of $1200 XRP? $0.5 Are you ready for this to happen? End of 2026 🤞",
-   "why": "Ändert eine frühere Prognose dieses Accounts"
-  },
-  {
-   "account": "tedpillows",
-   "tweet_id": "2129180484152463701",
-   "url": "https://x.com/tedpillows/status/2129180484152463701",
-   "summary": "We have survived: ▫️Mt. Gox Collapse ▫️Bitfinex Hack ▫️ 2018 Crypto Winter ▫️ COVID Crash ▫️ China's Bitcoin Ban ▫️ Luna Collapse ▫️ Celsius & 3AC Collapse ▫️ FTX Collapse ▫️…",
-   "timestamp": "2026-12-05T11:46:00+00:00",
-   "category": "BITCOIN",
-   "relevance": 100,
-   "text": "We have survived:\n\n\n\n▫️Mt. Gox Collapse\n\n▫️Bitfinex Hack\n\n▫️ 2018 Crypto Winter\n\n▫️ COVID Crash\n\n▫️ China's Bitcoin Ban\n\n▫️ Luna Collapse\n\n▫️ Celsius & 3AC Collapse\n\n▫️ FTX Collapse\n\n▫️ Crypto Banking Crisis\n\n▫️ SEC Crackdown\n\n▫️ Germany & Mt. Gox Bitcoin Dump\n\n▫️ Japan's Carry Trade Crash\n\n▫️ $1.5B Bybit Hack\n\n▫️ Trump's Tariff Crash\n\n▫️ October 10th Crash\n\n▫️ US-Iran War Crash\n\n▫️ $6.3B Binance Hack\n\n▫️ Strategy's ",
-   "why": "Mögliche Wirkung auf Öl, Gold, Risiko-Assets"
-  },
-  {
    "account": "xapa03",
    "tweet_id": "2129133237247324337",
    "url": "https://x.com/xapa03/status/2129133237247324337",
@@ -497,25 +535,25 @@
  "top_predictions": [
   {
    "account": "tedpillows",
-   "label": "BTC DOWN $37.000 (this year)",
-   "url": "https://x.com/tedpillows/status/2129269419809308970",
-   "deadline": "2026-12-31T23:59:59+00:00",
-   "time_horizon": "this year",
-   "prediction_date": "2026-12-05T17:39:24+00:00",
-   "distance_pct": -17.7,
-   "conditions": null,
-   "evidence": "Bitcoin is now projected to drop to $37,000 this year."
+   "label": "BTC UP $51.000–52.000",
+   "url": "https://x.com/tedpillows/status/2129588329419002078",
+   "deadline": null,
+   "time_horizon": null,
+   "prediction_date": "2026-12-06T14:46:38+00:00",
+   "distance_pct": 10.6,
+   "conditions": "If this is cleared",
+   "evidence": "If this is cleared, $BTC could rally towards $51,000-$52,000 quickly."
   },
   {
    "account": "tedpillows",
-   "label": "BTC DOWN $40.000",
-   "url": "https://x.com/tedpillows/status/2129269419809308970",
+   "label": "BTC DOWN $42.000–43.000",
+   "url": "https://x.com/tedpillows/status/2129588329419002078",
    "deadline": null,
    "time_horizon": null,
-   "prediction_date": "2026-12-05T17:39:24+00:00",
-   "distance_pct": -11.0,
+   "prediction_date": "2026-12-06T14:46:38+00:00",
+   "distance_pct": -8.8,
    "conditions": null,
-   "evidence": "Bitcoin may see a sweep of $40,000 again, as it often happens during a bottom formation."
+   "evidence": "A rejection from here means Bitcoin will revisit the $42,000-$43,000 again."
   },
   {
    "account": "xapa03",
@@ -524,31 +562,31 @@
    "deadline": "2026-12-14T08:38:15+00:00",
    "time_horizon": "next week",
    "prediction_date": "2026-12-05T08:38:15+00:00",
-   "distance_pct": 300.6,
+   "distance_pct": 286.4,
    "conditions": null,
    "evidence": "Bitcoin will reach 180,000$ to 200,000$ by 2029/2030 Dump in to the entire week and relief the next week."
   },
   {
-   "account": "killaxbt",
-   "label": "BTC UP $62.000 (vor dem nächsten Ziel)",
-   "url": "https://x.com/killaxbt/status/2129226980486762708",
-   "deadline": null,
-   "time_horizon": "vor dem nächsten Ziel",
-   "prediction_date": "2026-12-05T14:50:45+00:00",
-   "distance_pct": 38.0,
-   "conditions": "If BTC moves from my 62K average to 126K",
-   "evidence": "If BTC moves from my 62K average to 126K, a 2x position will return roughly 200% before fees."
-  },
-  {
-   "account": "killaxbt",
-   "label": "BTC UP $126.000",
-   "url": "https://x.com/killaxbt/status/2129226980486762708",
+   "account": "nolimitgains",
+   "label": "BTC UP $50.000–60.000",
+   "url": "https://x.com/nolimitgains/status/2129559522905608603",
    "deadline": null,
    "time_horizon": null,
-   "prediction_date": "2026-12-05T14:50:45+00:00",
-   "distance_pct": 180.4,
-   "conditions": "If BTC moves from my 62K average to 126K",
-   "evidence": "If BTC moves from my 62K average to 126K, a 2x position will return roughly 200% before fees."
+   "prediction_date": "2026-12-06T12:52:10+00:00",
+   "distance_pct": 18.1,
+   "conditions": null,
+   "evidence": "Bitcoin will go down to $50k - $60k One capitulation candle to ~$40k ETH will make a low of $1200 XRP?"
+  },
+  {
+   "account": "tylerdurden",
+   "label": "BTC UP $60.000 (soon)",
+   "url": "https://x.com/tylerdurden/status/2129559190540828779",
+   "deadline": null,
+   "time_horizon": "soon",
+   "prediction_date": "2026-12-06T12:50:50+00:00",
+   "distance_pct": 28.8,
+   "conditions": null,
+   "evidence": "Do you have a plan incase Bitcoin goes straight back to $60k soon?"
   }
  ],
  "contrarian": [
@@ -573,7 +611,7 @@
   {
    "topic": "LIQUIDITY",
    "main": "expanding",
-   "main_share": 62,
+   "main_share": 75,
    "account": "timevalueofbtc",
    "stance": "contracting",
    "text": "Elevated SOFR spread to Fed's reserve rate, and Standing repo usage on month end suggests the Fed is around the corner with money markets support. I made a quick explainer on what is happening right n",
@@ -606,11 +644,11 @@
   },
   "LIQUIDITY": {
    "majority": "expanding",
-   "score": 62,
+   "score": 75,
    "n": 8,
    "counts": {
-    "expanding": 5,
-    "neutral": 1,
+    "expanding": 6,
+    "neutral": 0,
     "contracting": 2
    },
    "supporting": [
@@ -618,6 +656,7 @@
     "osint613",
     "tylerdurden",
     "zerohedge",
+    "tedpillows",
     "jameslavish"
    ],
    "contrarians": [
@@ -671,30 +710,30 @@
   }
  },
  "btc_targets": {
-  "count": 7,
+  "count": 8,
   "median": 62000.0,
-  "low": 37000.0,
+  "low": 42500.0,
   "high": 1000000.0
  },
  "daily": {
   "report_date": "2026-12-06",
-  "generated_at": "2026-12-06T11:01:47.417982+00:00",
+  "generated_at": "2026-12-06T17:01:48.352524+00:00",
   "written_by": "rules",
   "window": {
-   "from": "2026-12-05T11:01:47.384406+00:00",
-   "to": "2026-12-06T11:01:47.417982+00:00"
+   "from": "2026-12-05T17:01:48.322810+00:00",
+   "to": "2026-12-06T17:01:48.352524+00:00"
   },
   "key_points": [
    {
-    "text": "@tedpillows ändert Prognose: BTC DOWN $42.000 → BTC DOWN $37.000 (this year)",
+    "text": "@tedpillows ändert Prognose: BTC DOWN $40.000 → BTC DOWN $42.000–43.000",
     "ids": [
-     "2129269419809308970"
+     "2129588329419002078"
     ]
    },
    {
-    "text": "@tedpillows ändert Prognose: BTC UP $100.000 → BTC DOWN $42.000",
+    "text": "@tedpillows ändert Prognose: BTC DOWN $37.000 (this year) → BTC UP $51.000–52.000",
     "ids": [
-     "2129162098374762821"
+     "2129588329419002078"
     ]
    },
    {
@@ -704,31 +743,115 @@
     ]
    },
    {
-    "text": "Neue BTC-Prognose von @tedpillows: BTC DOWN $37.000 (this year)",
+    "text": "Neue BTC-Prognose von @tedpillows: BTC UP $51.000–52.000",
     "ids": [
-     "2129269419809308970"
+     "2129588329419002078"
     ]
    },
    {
-    "text": "@osint613: CIA Director John Ratcliffe said Trump no longer needs a deal with Iran. He predicted Iran’s oil revenue would dry up by the end of December and said inflation was near 100%. “The…",
+    "text": "@nolimitgains: Bitcoin hit $40K and Ethereum $1.2K, exactly like I predicted a year ago. BTC is already back near $47K and ETH $1.4K. The next few weeks decide who makes it. Every move I make…",
     "ids": [
-     "2129519104801288232"
+     "2129559522905608603"
     ]
    }
   ],
   "sections": {
-   "TOP_DEVELOPMENTS": "@osint613: CIA Director John Ratcliffe said Trump no longer needs a deal with Iran. He predicted Iran’s oil revenue would dry up by the end of December and said inflation was near 100%. “The… · @nolimitgains: Robert Kiyosaki spent YEARS telling everyone to buy Bitcoin. Bitcoin gets cut in half and he dumps every last coin lol. If you want a masterclass in what NOT to do during a crash,… · @tedpillows: Bitcoin is now projected to drop to $37,000 this year. Just now, OpenAI and Anthropic have released a blog saying that their findings do not affect NIST’s post-quantum standards…",
-   "BTC_OUTLOOK": "Stimmung 56 % bärisch (9/12 Accounts mit Meinung). Median offener Kursziele $62.000. @nolimitgains: Robert Kiyosaki spent YEARS telling everyone to buy Bitcoin. Bitcoin gets cut in half and he dumps every last coin lol. If you want a masterclass in what NOT to do during a crash,… · @tedpillows: Bitcoin is now projected to drop to $37,000 this year. Just now, OpenAI and Anthropic have released a blog saying that their findings do not affect NIST’s post-quantum standards… · @timevalueofbtc: Bitcoin is now down a staggering 44% trailing 1 month. I know there is a AI-quantum crisis in cryptography, but the price is also reflecting one of the great liquidity squeezes of…",
-   "MACRO_OUTLOOK": "@osint613: CIA Director John Ratcliffe said Trump no longer needs a deal with Iran. He predicted Iran’s oil revenue would dry up by the end of December and said inflation was near 100%. “The… · @nolimitgains: Robert Kiyosaki spent YEARS telling everyone to buy Bitcoin. Bitcoin gets cut in half and he dumps every last coin lol. If you want a masterclass in what NOT to do during a crash,… · @tedpillows: We have survived: ▫️Mt. Gox Collapse ▫️Bitfinex Hack ▫️ 2018 Crypto Winter ▫️ COVID Crash ▫️ China's Bitcoin Ban ▫️ Luna Collapse ▫️ Celsius & 3AC Collapse ▫️ FTX Collapse ▫️…",
-   "GLOBAL_LIQUIDITY": "@timevalueofbtc: Bitcoin is now down a staggering 44% trailing 1 month. I know there is a AI-quantum crisis in cryptography, but the price is also reflecting one of the great liquidity squeezes of…",
-   "FED_RATES": "Keine relevanten Aussagen.",
-   "DXY_TREASURIES": "@xapa03: 🚨BREAKING NEWS FOR ALL OF YOU AT THE BITCOIN FRONTIER🚨 I herewith proudly present my solution to the biggest problem in Bitcoin right now - spotting cycle bottom territory… · @timevalueofbtc: Bitcoin has fallen $85,000 from its all-time high, or 67%. The magnitude of the dollar loss is larger than the 2021 all-time high itself. Anyone who was trying to argue the end of…",
-   "GOLD": "@nolimitgains: Robert Kiyosaki spent YEARS telling everyone to buy Bitcoin. Bitcoin gets cut in half and he dumps every last coin lol. If you want a masterclass in what NOT to do during a crash,… · @tedpillows: Read my post below if you need some hopium. And there is a massive irony in the current cryptography debate. The traditional financial system is built on the very same… · @zerohedge: Anthropic, OpenAI Issue Joint Statement On Encryption Flaws; Here's What The \"Walkback\" Means For Bitcoin, Cyber Stocks, & Gold",
-   "GEOPOLITICS": "@osint613: CIA Director John Ratcliffe said Trump no longer needs a deal with Iran. He predicted Iran’s oil revenue would dry up by the end of December and said inflation was near 100%. “The… · @nolimitgains: Robert Kiyosaki spent YEARS telling everyone to buy Bitcoin. Bitcoin gets cut in half and he dumps every last coin lol. If you want a masterclass in what NOT to do during a crash,… · @xapa03: 🚨BREAKING NEWS FOR ALL OF YOU AT THE BITCOIN FRONTIER🚨 I herewith proudly present my solution to the biggest problem in Bitcoin right now - spotting cycle bottom territory…",
-   "CONSENSUS": "BTC: 56 % bärisch (5/9) · Liquidität: 62 % expandierend (5/8) · Fed: 71 % straffend (5/7) · Geopolitik-Risiko: 100 % erhöht (10/10)",
+   "TOP_DEVELOPMENTS": "@tedpillows: There's a big sell wall at $47,500 for Bitcoin. If this is cleared, $BTC could rally towards $51,000-$52,000 quickly. A rejection from here means Bitcoin will revisit the… · @nolimitgains: Bitcoin hit $40K and Ethereum $1.2K, exactly like I predicted a year ago. BTC is already back near $47K and ETH $1.4K. The next few weeks decide who makes it. Every move I make… · @osint613: CIA Director John Ratcliffe said Trump no longer needs a deal with Iran. He predicted Iran’s oil revenue would dry up by the end of December and said inflation was near 100%. “The…",
+   "BTC_OUTLOOK": "Stimmung 56 % bärisch (9/12 Accounts mit Meinung). Median offener Kursziele $62.000. @tedpillows: There's a big sell wall at $47,500 for Bitcoin. If this is cleared, $BTC could rally towards $51,000-$52,000 quickly. A rejection from here means Bitcoin will revisit the… · @nolimitgains: Bitcoin hit $40K and Ethereum $1.2K, exactly like I predicted a year ago. BTC is already back near $47K and ETH $1.4K. The next few weeks decide who makes it. Every move I make… · @timevalueofbtc: Bitcoin has fallen $85,000 from its all-time high, or 67%. The magnitude of the dollar loss is larger than the 2021 all-time high itself. Anyone who was trying to argue the end of…",
+   "MACRO_OUTLOOK": "@osint613: CIA Director John Ratcliffe said Trump no longer needs a deal with Iran. He predicted Iran’s oil revenue would dry up by the end of December and said inflation was near 100%. “The… · @nolimitgains: Robert Kiyosaki spent YEARS telling everyone to buy Bitcoin. Bitcoin gets cut in half and he dumps every last coin lol. If you want a masterclass in what NOT to do during a crash,… · @zerohedge: Anthropic, OpenAI Issue Joint Statement On Encryption Flaws; Here's What The \"Walkback\" Means For Bitcoin, Cyber Stocks, & Gold",
+   "GLOBAL_LIQUIDITY": "Keine relevanten Aussagen.",
+   "FED_RATES": "@osint613: President Trump called on the Federal Reserve to make a large interest rate cut, arguing the savings should go toward paying down debt instead of accumulating more interest. \"THE… · @tedpillows: Trump demands a “giant” interest rate cut. Not going to happen.",
+   "DXY_TREASURIES": "@timevalueofbtc: Bitcoin has fallen $85,000 from its all-time high, or 67%. The magnitude of the dollar loss is larger than the 2021 all-time high itself. Anyone who was trying to argue the end of…",
+   "GOLD": "@nolimitgains: Robert Kiyosaki spent YEARS telling everyone to buy Bitcoin. Bitcoin gets cut in half and he dumps every last coin lol. If you want a masterclass in what NOT to do during a crash,… · @zerohedge: Anthropic, OpenAI Issue Joint Statement On Encryption Flaws; Here's What The \"Walkback\" Means For Bitcoin, Cyber Stocks, & Gold",
+   "GEOPOLITICS": "@osint613: CIA Director John Ratcliffe said Trump no longer needs a deal with Iran. He predicted Iran’s oil revenue would dry up by the end of December and said inflation was near 100%. “The… · @nolimitgains: Robert Kiyosaki spent YEARS telling everyone to buy Bitcoin. Bitcoin gets cut in half and he dumps every last coin lol. If you want a masterclass in what NOT to do during a crash,… · @jameslavish: Even though a slight majority voted yes in this poll, it is clear there isn’t broad consensus to take on the debate over Satoshi’s coins in its entirety right now and doing so…",
+   "CONSENSUS": "BTC: 56 % bärisch (5/9) · Liquidität: 75 % expandierend (6/8) · Fed: 71 % straffend (5/7) · Geopolitik-Risiko: 100 % erhöht (10/10)",
    "CONTRARIAN": "@killaxbt (BTC bullisch): $BTC (1m)\n\n\n\nBased on historical PA, now that we’ve decisively broken below $60K, there should be plenty of time to buy  · @xapa03 (BTC bullisch): 🚨BREAKING NEWS FOR ALL OF YOU AT THE BITCOIN FRONTIER🚨\n\n\n\nI herewith proudly present my solution to the biggest problem  · @timevalueofbtc (Liquidität schrumpfend): Elevated SOFR spread to Fed's reserve rate, and Standing repo usage on month end suggests the Fed is around the corner w · @nolimitgains (Liquidität schrumpfend): BREAKING: Banks are selling data center loans at a LOSS.\n\n\n\nLet me explain:\n\n\n\nBanks lent tens of billions to build AI d"
   },
   "new_predictions": [
+   {
+    "id": 255,
+    "account": "tedpillows",
+    "tweet_id": "2129588329419002078",
+    "prediction_date": "2026-12-06T14:46:38+00:00",
+    "asset_or_metric": "BTC",
+    "prediction_type": "PRICE_TARGET",
+    "direction": "UP",
+    "target": null,
+    "target_low": 51000.0,
+    "target_high": 52000.0,
+    "deadline": null,
+    "time_horizon": null,
+    "conditions": "If this is cleared",
+    "status": "OPEN",
+    "status_note": null,
+    "btc_price_when_prediction_made": 46627.4,
+    "evidence": "If this is cleared, $BTC could rally towards $51,000-$52,000 quickly.",
+    "label": "BTC UP $51.000–52.000",
+    "url": "https://x.com/tedpillows/status/2129588329419002078"
+   },
+   {
+    "id": 256,
+    "account": "tedpillows",
+    "tweet_id": "2129588329419002078",
+    "prediction_date": "2026-12-06T14:46:38+00:00",
+    "asset_or_metric": "BTC",
+    "prediction_type": "PRICE_TARGET",
+    "direction": "DOWN",
+    "target": null,
+    "target_low": 42000.0,
+    "target_high": 43000.0,
+    "deadline": null,
+    "time_horizon": null,
+    "conditions": null,
+    "status": "OPEN",
+    "status_note": null,
+    "btc_price_when_prediction_made": 46627.4,
+    "evidence": "A rejection from here means Bitcoin will revisit the $42,000-$43,000 again.",
+    "label": "BTC DOWN $42.000–43.000",
+    "url": "https://x.com/tedpillows/status/2129588329419002078"
+   },
+   {
+    "id": 254,
+    "account": "nolimitgains",
+    "tweet_id": "2129559522905608603",
+    "prediction_date": "2026-12-06T12:52:10+00:00",
+    "asset_or_metric": "BTC",
+    "prediction_type": "PRICE_TARGET",
+    "direction": "UP",
+    "target": null,
+    "target_low": 50000.0,
+    "target_high": 60000.0,
+    "deadline": null,
+    "time_horizon": null,
+    "conditions": null,
+    "status": "OPEN",
+    "status_note": null,
+    "btc_price_when_prediction_made": 46627.4,
+    "evidence": "Bitcoin will go down to $50k - $60k One capitulation candle to ~$40k ETH will make a low of $1200 XRP?",
+    "label": "BTC UP $50.000–60.000",
+    "url": "https://x.com/nolimitgains/status/2129559522905608603"
+   },
+   {
+    "id": 253,
+    "account": "tylerdurden",
+    "tweet_id": "2129559190540828779",
+    "prediction_date": "2026-12-06T12:50:50+00:00",
+    "asset_or_metric": "BTC",
+    "prediction_type": "PRICE_TARGET",
+    "direction": "UP",
+    "target": 60000.0,
+    "target_low": null,
+    "target_high": null,
+    "deadline": null,
+    "time_horizon": "soon",
+    "conditions": null,
+    "status": "OPEN",
+    "status_note": null,
+    "btc_price_when_prediction_made": 46627.4,
+    "evidence": "Do you have a plan incase Bitcoin goes straight back to $60k soon?",
+    "label": "BTC UP $60.000 (soon)",
+    "url": "https://x.com/tylerdurden/status/2129559190540828779"
+   },
    {
     "id": 251,
     "account": "tedpillows",
@@ -743,8 +866,8 @@
     "deadline": "2026-12-31T23:59:59+00:00",
     "time_horizon": "this year",
     "conditions": null,
-    "status": "OPEN",
-    "status_note": null,
+    "status": "UPDATED",
+    "status_note": "BTC DOWN $37.000 (this year) → BTC UP $51.000–52.000",
     "btc_price_when_prediction_made": 43027.7,
     "evidence": "Bitcoin is now projected to drop to $37,000 this year.",
     "label": "BTC DOWN $37.000 (this year)",
@@ -764,78 +887,31 @@
     "deadline": null,
     "time_horizon": null,
     "conditions": null,
-    "status": "OPEN",
-    "status_note": null,
+    "status": "UPDATED",
+    "status_note": "BTC DOWN $40.000 → BTC DOWN $42.000–43.000",
     "btc_price_when_prediction_made": 43027.7,
     "evidence": "Bitcoin may see a sweep of $40,000 again, as it often happens during a bottom formation.",
     "label": "BTC DOWN $40.000",
     "url": "https://x.com/tedpillows/status/2129269419809308970"
-   },
-   {
-    "id": 248,
-    "account": "killaxbt",
-    "tweet_id": "2129226980486762708",
-    "prediction_date": "2026-12-05T14:50:45+00:00",
-    "asset_or_metric": "BTC",
-    "prediction_type": "PRICE_TARGET",
-    "direction": "UP",
-    "target": 62000.0,
-    "target_low": null,
-    "target_high": null,
-    "deadline": null,
-    "time_horizon": "vor dem nächsten Ziel",
-    "conditions": "If BTC moves from my 62K average to 126K",
-    "status": "OPEN",
-    "status_note": null,
-    "btc_price_when_prediction_made": 43247.2,
-    "evidence": "If BTC moves from my 62K average to 126K, a 2x position will return roughly 200% before fees.",
-    "label": "BTC UP $62.000 (vor dem nächsten Ziel)",
-    "url": "https://x.com/killaxbt/status/2129226980486762708"
-   },
-   {
-    "id": 249,
-    "account": "killaxbt",
-    "tweet_id": "2129226980486762708",
-    "prediction_date": "2026-12-05T14:50:45+00:00",
-    "asset_or_metric": "BTC",
-    "prediction_type": "PRICE_TARGET",
-    "direction": "UP",
-    "target": 126000.0,
-    "target_low": null,
-    "target_high": null,
-    "deadline": null,
-    "time_horizon": null,
-    "conditions": "If BTC moves from my 62K average to 126K",
-    "status": "OPEN",
-    "status_note": null,
-    "btc_price_when_prediction_made": 43247.2,
-    "evidence": "If BTC moves from my 62K average to 126K, a 2x position will return roughly 200% before fees.",
-    "label": "BTC UP $126.000",
-    "url": "https://x.com/killaxbt/status/2129226980486762708"
-   },
-   {
-    "id": 247,
-    "account": "nolimitgains",
-    "tweet_id": "2129218846389379248",
-    "prediction_date": "2026-12-05T14:18:26+00:00",
-    "asset_or_metric": "BTC",
-    "prediction_type": "PRICE_TARGET",
-    "direction": "UP",
-    "target": null,
-    "target_low": 50000.0,
-    "target_high": 60000.0,
-    "deadline": null,
-    "time_horizon": null,
-    "conditions": null,
-    "status": "OPEN",
-    "status_note": null,
-    "btc_price_when_prediction_made": 43247.2,
-    "evidence": "Bitcoin will go down to $50k - $60k One capitulation candle to ~$40k ETH will make a low of $1200 XRP?",
-    "label": "BTC UP $50.000–60.000",
-    "url": "https://x.com/nolimitgains/status/2129218846389379248"
    }
   ],
   "updated_predictions": [
+   {
+    "account": "tedpillows",
+    "change": "TARGET_CHANGED",
+    "note": "BTC DOWN $40.000 → BTC DOWN $42.000–43.000",
+    "tweet_id": "2129588329419002078",
+    "url": "https://x.com/tedpillows/status/2129588329419002078",
+    "detected_at": "2026-12-06T17:01:48.208129+00:00"
+   },
+   {
+    "account": "tedpillows",
+    "change": "DIRECTION_FLIP,TARGET_CHANGED,TIMEFRAME_CHANGED,CONDITION_CHANGED",
+    "note": "BTC DOWN $37.000 (this year) → BTC UP $51.000–52.000",
+    "tweet_id": "2129588329419002078",
+    "url": "https://x.com/tedpillows/status/2129588329419002078",
+    "detected_at": "2026-12-06T17:01:48.208129+00:00"
+   },
    {
     "account": "tedpillows",
     "change": "TARGET_CHANGED,TIMEFRAME_CHANGED",
@@ -851,46 +927,6 @@
     "tweet_id": "2129162098374762821",
     "url": "https://x.com/tedpillows/status/2129162098374762821",
     "detected_at": "2026-12-06T05:02:05.102131+00:00"
-   },
-   {
-    "account": "nolimitgains",
-    "change": "TARGET_CHANGED",
-    "note": "BTC UP $120.000 → BTC UP $50.000–60.000",
-    "tweet_id": "2129218846389379248",
-    "url": "https://x.com/nolimitgains/status/2129218846389379248",
-    "detected_at": "2026-12-05T17:01:46.315317+00:00"
-   },
-   {
-    "account": "nolimitgains",
-    "change": "DIRECTION_FLIP,TARGET_CHANGED,TIMEFRAME_CHANGED",
-    "note": "BTC DOWN (next week) → BTC UP $120.000",
-    "tweet_id": "2129145761296236948",
-    "url": "https://x.com/nolimitgains/status/2129145761296236948",
-    "detected_at": "2026-12-05T17:01:46.315317+00:00"
-   },
-   {
-    "account": "xapa03",
-    "change": "DIRECTION_FLIP,TARGET_CHANGED,TIMEFRAME_CHANGED",
-    "note": "BTC DOWN $38.000 → BTC UP $180.000 (next week)",
-    "tweet_id": "2129133237247324337",
-    "url": "https://x.com/xapa03/status/2129133237247324337",
-    "detected_at": "2026-12-05T17:01:46.315317+00:00"
-   },
-   {
-    "account": "nolimitgains",
-    "change": "DIRECTION_FLIP,TARGET_CHANGED,TIMEFRAME_CHANGED",
-    "note": "BTC UP $60.000 → BTC DOWN (next week)",
-    "tweet_id": "2129091881443189080",
-    "url": "https://x.com/nolimitgains/status/2129091881443189080",
-    "detected_at": "2026-12-05T17:01:46.315317+00:00"
-   },
-   {
-    "account": "timevalueofbtc",
-    "change": "TIMEFRAME_CHANGED",
-    "note": "FED_FUNDS HIKE → FED_FUNDS HIKE (next week)",
-    "tweet_id": "2128976125615607819",
-    "url": "https://x.com/timevalueofbtc/status/2128976125615607819",
-    "detected_at": "2026-12-05T11:01:56.174967+00:00"
    }
   ],
   "invalidated_predictions": [],
@@ -908,28 +944,111 @@
     "from": "bearish",
     "to": "bullish",
     "tweet_id": "2129247715674800333"
-   },
-   {
-    "account": "tedpillows",
-    "topic": "BTC",
-    "from": "bearish",
-    "to": "bullish",
-    "tweet_id": "2128834971263811827"
-   },
-   {
-    "account": "nolimitgains",
-    "topic": "FED",
-    "from": "easing",
-    "to": "tightening",
-    "tweet_id": "2128845537365348859"
    }
   ],
   "since_morning": {
    "since": "2026-12-06T06:00:00+00:00",
-   "relevant_posts": 4,
+   "relevant_posts": 16,
    "consensus_shifts": [],
-   "new_predictions": 0,
+   "new_predictions": 4,
    "posts": [
+    {
+     "account": "osint613",
+     "tweet_id": "2129621547845587222",
+     "timestamp": "2026-12-06T16:58:38+00:00",
+     "relevance": 65,
+     "summary": "The IRGC Navy claims to have captured a U.S. MQM-170 drone intact south of Qeshm Island using electronic warfare, marking the 10th American drone it says it has captured in the…",
+     "categories": [
+      "GEOPOLITICS",
+      "WAR"
+     ],
+     "url": "https://x.com/osint613/status/2129621547845587222"
+    },
+    {
+     "account": "tedpillows",
+     "tweet_id": "2129608014441128067",
+     "timestamp": "2026-12-06T16:04:51+00:00",
+     "relevance": 62,
+     "summary": "Trump demands a “giant” interest rate cut. Not going to happen.",
+     "categories": [
+      "INTEREST_RATES",
+      "GEOPOLITICS"
+     ],
+     "url": "https://x.com/tedpillows/status/2129608014441128067"
+    },
+    {
+     "account": "osint613",
+     "tweet_id": "2129606866963759485",
+     "timestamp": "2026-12-06T16:00:17+00:00",
+     "relevance": 76,
+     "summary": "President Trump called on the Federal Reserve to make a large interest rate cut, arguing the savings should go toward paying down debt instead of accumulating more interest. \"THE…",
+     "categories": [
+      "FED",
+      "INTEREST_RATES",
+      "GEOPOLITICS"
+     ],
+     "url": "https://x.com/osint613/status/2129606866963759485"
+    },
+    {
+     "account": "tylerdurden",
+     "tweet_id": "2129592412033216850",
+     "timestamp": "2026-12-06T15:02:51+00:00",
+     "relevance": 68,
+     "summary": "Wall Street pulled $1.8B out of Bitcoin ETFs this week. I pulled $3.5k out of Rainbet. We are not the same.",
+     "categories": [
+      "BITCOIN",
+      "BTC_ETF"
+     ],
+     "url": "https://x.com/tylerdurden/status/2129592412033216850"
+    },
+    {
+     "account": "tedpillows",
+     "tweet_id": "2129588329419002078",
+     "timestamp": "2026-12-06T14:46:38+00:00",
+     "relevance": 100,
+     "summary": "There's a big sell wall at $47,500 for Bitcoin. If this is cleared, $BTC could rally towards $51,000-$52,000 quickly. A rejection from here means Bitcoin will revisit the…",
+     "categories": [
+      "BITCOIN",
+      "BTC_PRICE"
+     ],
+     "url": "https://x.com/tedpillows/status/2129588329419002078"
+    },
+    {
+     "account": "tedpillows",
+     "tweet_id": "2129561709819949314",
+     "timestamp": "2026-12-06T13:00:51+00:00",
+     "relevance": 68,
+     "summary": "Relief rally. Blocks mined by Bitcoin miners are now showing PQSB transactions. These transactions are designed to resist quantum computers and AI-driven cryptanalysis without…",
+     "categories": [
+      "BITCOIN",
+      "MINING"
+     ],
+     "url": "https://x.com/tedpillows/status/2129561709819949314"
+    },
+    {
+     "account": "nolimitgains",
+     "tweet_id": "2129559522905608603",
+     "timestamp": "2026-12-06T12:52:10+00:00",
+     "relevance": 100,
+     "summary": "Bitcoin hit $40K and Ethereum $1.2K, exactly like I predicted a year ago. BTC is already back near $47K and ETH $1.4K. The next few weeks decide who makes it. Every move I make…",
+     "categories": [
+      "BITCOIN",
+      "BTC_PRICE"
+     ],
+     "url": "https://x.com/nolimitgains/status/2129559522905608603"
+    },
+    {
+     "account": "tylerdurden",
+     "tweet_id": "2129559190540828779",
+     "timestamp": "2026-12-06T12:50:50+00:00",
+     "relevance": 91,
+     "summary": "Do you have a plan incase Bitcoin goes straight back to $60k soon?",
+     "categories": [
+      "BITCOIN",
+      "BTC_PRICE"
+     ],
+     "url": "https://x.com/tylerdurden/status/2129559190540828779"
+    },
     {
      "account": "osint613",
      "tweet_id": "2129519104801288232",
@@ -943,6 +1062,53 @@
       "WAR"
      ],
      "url": "https://x.com/osint613/status/2129519104801288232"
+    },
+    {
+     "account": "tedpillows",
+     "tweet_id": "2129511823909286309",
+     "timestamp": "2026-12-06T09:42:37+00:00",
+     "relevance": 92,
+     "summary": "$BTC is making new lows almost every day now. For a rally, Bitcoin needs to reclaim $47,500. To confirm a cycle bottom, few weekly closes above $56K should happen.",
+     "categories": [
+      "BITCOIN",
+      "BTC_PRICE"
+     ],
+     "url": "https://x.com/tedpillows/status/2129511823909286309"
+    },
+    {
+     "account": "tedpillows",
+     "tweet_id": "2129501585034428577",
+     "timestamp": "2026-12-06T09:01:56+00:00",
+     "relevance": 68,
+     "summary": "Blocks mined by Bitcoin miners are now showing PQSB transactions. These transactions are designed to resist quantum computers and AI-driven cryptanalysis without changing…",
+     "categories": [
+      "BITCOIN",
+      "MINING"
+     ],
+     "url": "https://x.com/tedpillows/status/2129501585034428577"
+    },
+    {
+     "account": "tedpillows",
+     "tweet_id": "2129496477559083071",
+     "timestamp": "2026-12-06T08:41:39+00:00",
+     "relevance": 68,
+     "summary": "Elon Musk agrees that Bitcoin is extremely safe. I have been calling this since all these FUD started. This was just a coordinated plan to crash BTC and scoop it up at cheap, and…",
+     "categories": [
+      "BITCOIN"
+     ],
+     "url": "https://x.com/tedpillows/status/2129496477559083071"
+    },
+    {
+     "account": "nolimitgains",
+     "tweet_id": "2129452039168053305",
+     "timestamp": "2026-12-06T05:45:04+00:00",
+     "relevance": 90,
+     "summary": "If you gave Cathie Wood $10,000 five years ago, you'd have roughly $6,800 today. Same $10,000 in a boring S&P 500 fund? Roughly $17,000. She’s one of the most famous fund manager…",
+     "categories": [
+      "BITCOIN",
+      "EQUITIES"
+     ],
+     "url": "https://x.com/nolimitgains/status/2129452039168053305"
     },
     {
      "account": "jameslavish",
@@ -983,12 +1149,12 @@
    ]
   },
   "stats": {
-   "posts_new": 33,
-   "posts_relevant": 4,
-   "predictions_new": 0,
-   "predictions_updated": 0,
+   "posts_new": 48,
+   "posts_relevant": 12,
+   "predictions_new": 4,
+   "predictions_updated": 2,
    "invalidated": 0,
-   "posts_analysed": 34,
+   "posts_analysed": 48,
    "evaluated": 0
   }
  }
