@@ -1,23 +1,23 @@
 {
- "generated_at": "2026-12-07T17:07:59.354785+00:00",
+ "generated_at": "2026-12-08T05:25:49.472254+00:00",
  "accounts": [
   {
    "handle": "killaxbt",
    "display_name": "Killa",
    "status": {
     "ok": true,
-    "last_ok_at": "2026-12-07T17:02:05.028783+00:00",
+    "last_ok_at": "2026-12-08T05:02:16.828757+00:00",
     "error": null
    },
    "bias": {
     "BTC": {
      "stance": "bullish",
-     "posts": 58,
+     "posts": 59,
      "last": {
-      "tweet_id": "2129918716414459915",
-      "text": "Just want to add -\n\n\n\nNegative funding on $BTC doesn’t mean we’re about to rocket higher and liquidate every short in the market.\n\n\n\nIt’s one of the clearest signs of how little conviction people have in each move to the",
-      "url": "https://x.com/killaxbt/status/2129918716414459915",
-      "timestamp": "2026-12-07T12:39:28+00:00"
+      "tweet_id": "2130022007878435242",
+      "text": "$BTC will either break 126K in 487 days or in 731 days.\n\n\n\nForming a new low in Q4 has clearly shifted the timeline for making a new high. If we’re being realistic, that puts it around April 2028 if we follow the 2022 pa",
+      "url": "https://x.com/killaxbt/status/2130022007878435242",
+      "timestamp": "2026-12-07T19:29:55+00:00"
      }
     },
     "LIQUIDITY": {
@@ -34,10 +34,10 @@
      "stance": "easing",
      "posts": 6,
      "last": {
-      "tweet_id": "2129634172385779855",
-      "text": "Unlike 99% of this space, who are going to pretend they nailed the bottom after about 200 different entries, I’m transparent and honest about my plans.\n\n\n\nI have zero reason to deceive people. My track record has been pu",
-      "url": "https://x.com/killaxbt/status/2129634172385779855",
-      "timestamp": "2026-12-06T17:48:48+00:00"
+      "tweet_id": "2129994817962959265",
+      "text": "My 5th pivot marked a major low for $BTC \n\n\n\nFollowed by a 3% move against the narrative ✅\n\n\n\nDespite all the chop, there’s still money to be made.\n\n\n\nFOMC next up ⚡️\n\nMy next key pivot for $BTC is approaching. The 5th o",
+      "url": "https://x.com/killaxbt/status/2129994817962959265",
+      "timestamp": "2026-12-07T17:41:52+00:00"
      }
     }
    },
@@ -80,6 +80,35 @@
    ],
    "open_predictions": [
     {
+     "id": 264,
+     "account": "killaxbt",
+     "tweet_id": "2130022007878435242",
+     "prediction_date": "2026-12-07T19:29:55+00:00",
+     "asset_or_metric": "BTC",
+     "prediction_type": "PRICE_TARGET",
+     "direction": "UP",
+     "target": 126000.0,
+     "target_low": null,
+     "target_high": null,
+     "deadline": null,
+     "time_horizon": null,
+     "conditions": null,
+     "status": "OPEN",
+     "status_note": null,
+     "btc_price_when_prediction_made": 47400.0,
+     "evidence": "$BTC will either break 126K in 487 days or in 731 days.",
+     "label": "BTC UP $126.000",
+     "url": "https://x.com/killaxbt/status/2130022007878435242",
+     "verifiable": true,
+     "resolved_at": null,
+     "distance_to_target_pct": 166.1,
+     "updated_by": null,
+     "updates": 261,
+     "change_type": "TARGET_CHANGED,TIMEFRAME_CHANGED"
+    }
+   ],
+   "previous_predictions": [
+    {
      "id": 261,
      "account": "killaxbt",
      "tweet_id": "2129677581943279841",
@@ -93,20 +122,18 @@
      "deadline": "2026-12-31T23:59:59+00:00",
      "time_horizon": "this quarter",
      "conditions": null,
-     "status": "OPEN",
-     "status_note": null,
+     "status": "UPDATED",
+     "status_note": "BTC UP (this quarter) → BTC UP $126.000",
      "btc_price_when_prediction_made": 46385.8,
      "evidence": "So, whatever low BTC puts in this quarter, it likely serves as the bottoming wick which we range around before the bull run begins.",
      "label": "BTC UP (this quarter)",
      "url": "https://x.com/killaxbt/status/2129677581943279841",
      "verifiable": true,
-     "resolved_at": null,
-     "updated_by": null,
+     "resolved_at": "2026-12-07T19:29:55+00:00",
+     "updated_by": 264,
      "updates": 249,
      "change_type": "TARGET_CHANGED,TIMEFRAME_CHANGED"
-    }
-   ],
-   "previous_predictions": [
+    },
     {
      "id": 260,
      "account": "killaxbt",
@@ -129,7 +156,7 @@
      "url": "https://x.com/killaxbt/status/2129549055680262623",
      "verifiable": true,
      "resolved_at": "2026-12-06T17:48:48+00:00",
-     "distance_to_target_pct": -26.3,
+     "distance_to_target_pct": -26.1,
      "updated_by": null,
      "updates": 248,
      "change_type": "DIRECTION_FLIP,TARGET_CHANGED,CONDITION_CHANGED"
@@ -156,7 +183,7 @@
      "url": "https://x.com/killaxbt/status/2129226980486762708",
      "verifiable": true,
      "resolved_at": "2026-12-06T12:10:34+00:00",
-     "distance_to_target_pct": 30.6,
+     "distance_to_target_pct": 30.9,
      "updated_by": 260,
      "updates": null,
      "change_type": "DIRECTION_FLIP,TARGET_CHANGED,CONDITION_CHANGED"
@@ -183,7 +210,7 @@
      "url": "https://x.com/killaxbt/status/2129226980486762708",
      "verifiable": true,
      "resolved_at": "2026-12-06T20:41:17+00:00",
-     "distance_to_target_pct": 165.5,
+     "distance_to_target_pct": 166.1,
      "updated_by": 261,
      "updates": null,
      "change_type": "TARGET_CHANGED,TIMEFRAME_CHANGED"
@@ -210,7 +237,7 @@
      "url": "https://x.com/killaxbt/status/2128531132799135987",
      "verifiable": true,
      "resolved_at": "2026-12-05T05:02:07.074587+00:00",
-     "distance_to_target_pct": 5.4,
+     "distance_to_target_pct": 5.6,
      "updated_by": null,
      "updates": null,
      "change_type": null
@@ -237,7 +264,7 @@
      "url": "https://x.com/killaxbt/status/2127476521732653329",
      "verifiable": true,
      "resolved_at": "2026-12-01T08:41:07+00:00",
-     "distance_to_target_pct": 39.1,
+     "distance_to_target_pct": 39.4,
      "updated_by": null,
      "updates": null,
      "change_type": null
@@ -264,7 +291,7 @@
      "url": "https://x.com/killaxbt/status/2126959179579412631",
      "verifiable": true,
      "resolved_at": "2026-11-29T13:21:27+00:00",
-     "distance_to_target_pct": 5.4,
+     "distance_to_target_pct": 5.6,
      "updated_by": null,
      "updates": null,
      "change_type": null
@@ -291,7 +318,7 @@
      "url": "https://x.com/killaxbt/status/2126691508283658296",
      "verifiable": true,
      "resolved_at": "2026-11-29T05:01:33.140568+00:00",
-     "distance_to_target_pct": 23.7,
+     "distance_to_target_pct": 24.0,
      "updated_by": null,
      "updates": 213,
      "change_type": "TARGET_CHANGED"
@@ -318,7 +345,7 @@
      "url": "https://x.com/killaxbt/status/2126398653682307304",
      "verifiable": true,
      "resolved_at": "2026-11-28T14:55:42+00:00",
-     "distance_to_target_pct": 100.2,
+     "distance_to_target_pct": 100.6,
      "updated_by": 214,
      "updates": 212,
      "change_type": "TARGET_CHANGED"
@@ -345,47 +372,20 @@
      "url": "https://x.com/killaxbt/status/2126298762532225477",
      "verifiable": true,
      "resolved_at": "2026-11-27T19:32:00+00:00",
-     "distance_to_target_pct": 25.9,
+     "distance_to_target_pct": 26.2,
      "updated_by": 213,
      "updates": null,
      "change_type": "TARGET_CHANGED,CONDITION_CHANGED"
-    },
-    {
-     "id": 203,
-     "account": "killaxbt",
-     "tweet_id": "2125923307845222515",
-     "prediction_date": "2026-11-26T12:03:08+00:00",
-     "asset_or_metric": "BTC",
-     "prediction_type": "PRICE_TARGET",
-     "direction": "UP",
-     "target": 126000.0,
-     "target_low": null,
-     "target_high": null,
-     "deadline": null,
-     "time_horizon": null,
-     "conditions": null,
-     "status": "INVALIDATED",
-     "status_note": "Vom Autor zurückgenommen: https://x.com/killaxbt/status/2126259728162656766",
-     "btc_price_when_prediction_made": 60499.2,
-     "evidence": "At 126K, many of the most reliable top indicators never flashed before BTC topped.",
-     "label": "BTC UP $126.000",
-     "url": "https://x.com/killaxbt/status/2125923307845222515",
-     "verifiable": true,
-     "resolved_at": "2026-11-27T10:19:57+00:00",
-     "distance_to_target_pct": 165.5,
-     "updated_by": null,
-     "updates": 198,
-     "change_type": "TARGET_CHANGED"
     }
    ],
    "track_record": {
-    "total": 68,
+    "total": 69,
     "open": 1,
     "correct": 4,
     "partially_correct": 0,
     "wrong": 0,
     "expired": 0,
-    "updated": 46,
+    "updated": 47,
     "invalidated": 17,
     "closed": 4,
     "hit_30d": {
@@ -404,15 +404,15 @@
      "label": "INSUFFICIENT SAMPLE SIZE"
     }
    },
-   "last_prediction": "BTC UP (this quarter)",
-   "last_prediction_date": "2026-12-06T20:41:17+00:00"
+   "last_prediction": "BTC UP $126.000",
+   "last_prediction_date": "2026-12-07T19:29:55+00:00"
   },
   {
    "handle": "xapa03",
    "display_name": "XAPA",
    "status": {
     "ok": true,
-    "last_ok_at": "2026-12-07T17:02:05.028783+00:00",
+    "last_ok_at": "2026-12-08T05:02:16.828757+00:00",
     "error": null
    },
    "bias": {
@@ -504,7 +504,7 @@
      "url": "https://x.com/xapa03/status/2129525907312230553",
      "verifiable": true,
      "resolved_at": null,
-     "distance_to_target_pct": -15.7,
+     "distance_to_target_pct": -15.5,
      "updated_by": null,
      "updates": 243,
      "change_type": "DIRECTION_FLIP,TARGET_CHANGED,TIMEFRAME_CHANGED"
@@ -531,7 +531,7 @@
      "url": "https://x.com/xapa03/status/2129525907312230553",
      "verifiable": true,
      "resolved_at": null,
-     "distance_to_target_pct": -19.9,
+     "distance_to_target_pct": -19.8,
      "updated_by": null,
      "updates": null,
      "change_type": null
@@ -560,7 +560,7 @@
      "url": "https://x.com/xapa03/status/2129133237247324337",
      "verifiable": true,
      "resolved_at": "2026-12-06T10:38:35+00:00",
-     "distance_to_target_pct": 279.3,
+     "distance_to_target_pct": 280.1,
      "updated_by": 258,
      "updates": 235,
      "change_type": "DIRECTION_FLIP,TARGET_CHANGED,TIMEFRAME_CHANGED"
@@ -587,7 +587,7 @@
      "url": "https://x.com/xapa03/status/2129133237247324337",
      "verifiable": true,
      "resolved_at": "2026-12-06T05:02:05.135793+00:00",
-     "distance_to_target_pct": 110.7,
+     "distance_to_target_pct": 111.2,
      "updated_by": null,
      "updates": null,
      "change_type": null
@@ -614,7 +614,7 @@
      "url": "https://x.com/xapa03/status/2128577115587232142",
      "verifiable": true,
      "resolved_at": "2026-12-05T05:02:07.074587+00:00",
-     "distance_to_target_pct": 1.1,
+     "distance_to_target_pct": 1.4,
      "updated_by": null,
      "updates": 230,
      "change_type": "DIRECTION_FLIP,TARGET_CHANGED,CONDITION_CHANGED"
@@ -641,7 +641,7 @@
      "url": "https://x.com/xapa03/status/2128577115587232142",
      "verifiable": true,
      "resolved_at": "2026-12-05T08:38:15+00:00",
-     "distance_to_target_pct": -19.9,
+     "distance_to_target_pct": -19.8,
      "updated_by": 243,
      "updates": null,
      "change_type": "DIRECTION_FLIP,TARGET_CHANGED,TIMEFRAME_CHANGED"
@@ -668,7 +668,7 @@
      "url": "https://x.com/xapa03/status/2128518098873688220",
      "verifiable": true,
      "resolved_at": "2026-12-03T19:48:26+00:00",
-     "distance_to_target_pct": 34.8,
+     "distance_to_target_pct": 35.1,
      "updated_by": 234,
      "updates": null,
      "change_type": "DIRECTION_FLIP,TARGET_CHANGED,CONDITION_CHANGED"
@@ -695,7 +695,7 @@
      "url": "https://x.com/xapa03/status/2128390965522260145",
      "verifiable": true,
      "resolved_at": "2026-12-03T11:56:09+00:00",
-     "distance_to_target_pct": 15.9,
+     "distance_to_target_pct": 16.1,
      "updated_by": null,
      "updates": null,
      "change_type": null
@@ -722,7 +722,7 @@
      "url": "https://x.com/xapa03/status/2127853491985228285",
      "verifiable": true,
      "resolved_at": "2026-12-02T08:13:35+00:00",
-     "distance_to_target_pct": 15.9,
+     "distance_to_target_pct": 16.1,
      "updated_by": null,
      "updates": 211,
      "change_type": "DIRECTION_FLIP,TARGET_CHANGED,TIMEFRAME_CHANGED,CONDITION_CHANGED"
@@ -749,7 +749,7 @@
      "url": "https://x.com/xapa03/status/2127630914457088293",
      "verifiable": true,
      "resolved_at": "2026-12-01T19:53:00+00:00",
-     "distance_to_target_pct": 22.2,
+     "distance_to_target_pct": 22.5,
      "updated_by": null,
      "updates": 210,
      "change_type": "TARGET_CHANGED,TIMEFRAME_CHANGED,CONDITION_CHANGED"
@@ -776,7 +776,7 @@
      "url": "https://x.com/xapa03/status/2126775730231222308",
      "verifiable": true,
      "resolved_at": "2026-12-01T05:08:34+00:00",
-     "distance_to_target_pct": 72.8,
+     "distance_to_target_pct": 73.2,
      "updated_by": null,
      "updates": 209,
      "change_type": "TARGET_CHANGED,TIMEFRAME_CHANGED"
@@ -803,7 +803,7 @@
      "url": "https://x.com/xapa03/status/2126221294329020562",
      "verifiable": true,
      "resolved_at": "2026-11-28T20:30:22+00:00",
-     "distance_to_target_pct": 27.7,
+     "distance_to_target_pct": 28.0,
      "updated_by": 215,
      "updates": 206,
      "change_type": "TARGET_CHANGED,TIMEFRAME_CHANGED"
@@ -843,7 +843,7 @@
    "display_name": "Open Source Intel",
    "status": {
     "ok": true,
-    "last_ok_at": "2026-12-07T17:02:05.028783+00:00",
+    "last_ok_at": "2026-12-08T05:02:16.828757+00:00",
     "error": null
    },
    "bias": {
@@ -869,12 +869,12 @@
     },
     "GEO": {
      "stance": "elevated",
-     "posts": 193,
+     "posts": 195,
      "last": {
-      "tweet_id": "2129967956771668036",
-      "text": "Iran Nuclear Chief: IAEA withdrew its inspectors during war, Iran did not expel them.",
-      "url": "https://x.com/osint613/status/2129967956771668036",
-      "timestamp": "2026-12-07T15:55:08+00:00"
+      "tweet_id": "2130033047739183434",
+      "text": "An LNG tanker was hit by an unknown projectile while transiting the Strait of Hormuz outbound, about 9 nautical miles northeast of Khasab, Oman. The crew is safe and no environmental impact has been reported. A fire onbo",
+      "url": "https://x.com/osint613/status/2130033047739183434",
+      "timestamp": "2026-12-07T20:13:47+00:00"
      }
     }
    },
@@ -956,7 +956,7 @@
    "display_name": "Tyler",
    "status": {
     "ok": true,
-    "last_ok_at": "2026-12-07T17:02:05.028783+00:00",
+    "last_ok_at": "2026-12-08T05:02:16.828757+00:00",
     "error": null
    },
    "bias": {
@@ -1023,7 +1023,7 @@
      "url": "https://x.com/tylerdurden/status/2129559190540828779",
      "verifiable": true,
      "resolved_at": null,
-     "distance_to_target_pct": 26.4,
+     "distance_to_target_pct": 26.7,
      "updated_by": null,
      "updates": null,
      "change_type": null
@@ -1064,7 +1064,7 @@
    "display_name": "zerohedge",
    "status": {
     "ok": true,
-    "last_ok_at": "2026-12-07T17:02:05.028783+00:00",
+    "last_ok_at": "2026-12-08T05:02:16.828757+00:00",
     "error": null
    },
    "bias": {
@@ -1080,7 +1080,7 @@
     },
     "LIQUIDITY": {
      "stance": "expanding",
-     "posts": 6,
+     "posts": 5,
      "last": {
       "tweet_id": "2129928335199285555",
       "text": "Top Overnight News\n\n\n\nTesla terminated discussions with SpaceX on a merger after special committees of both companies were unable to agree on terms, including a valuation: BBG\n\n\n\nNVIDIA delayed its quarterly filing, citi",
@@ -1092,20 +1092,20 @@
      "stance": "tightening",
      "posts": 6,
      "last": {
-      "tweet_id": "2128478434682614227",
-      "text": "Top Overnight News\n\n\n\nFighting between the United States and Iran over the Strait of Hormuz has reached its highest intensity since the summer, and American forces have suffered more damage than the Pentagon has made pub",
-      "url": "https://x.com/zerohedge/status/2128478434682614227",
-      "timestamp": "2026-12-03T13:16:18+00:00"
+      "tweet_id": "2130118013978583088",
+      "text": "The average credit card APR is 18.7% above fed funds, the hightest on record. Who needs Warsh to hike rates: banks do it for him\n\nAmericans Stop Swiping: Consumer Credit Misses By Half As Card Balances Shrink For Third T",
+      "url": "https://x.com/zerohedge/status/2130118013978583088",
+      "timestamp": "2026-12-08T01:51:24+00:00"
      }
     },
     "GEO": {
      "stance": "elevated",
-     "posts": 52,
+     "posts": 50,
      "last": {
-      "tweet_id": "2129956537917387075",
-      "text": "*IRAN CLAIMS TANKER HIT MINE IN EASTERN HORMUZ: MEHR",
-      "url": "https://x.com/zerohedge/status/2129956537917387075",
-      "timestamp": "2026-12-07T15:09:45+00:00"
+      "tweet_id": "2130016635973206396",
+      "text": "This CBS article is actual propaganda in action. \n\n\n\nIt doesn't even take the most basic critical thinking to see it. \n\n\n\nIt's barely even trying and basically just says \"you're too stupid to even see what we are doing h",
+      "url": "https://x.com/dan_jeffries1/status/2130016635973206396",
+      "timestamp": "2026-12-07T19:08:34+00:00"
      }
     }
    },
@@ -1133,6 +1133,32 @@
     }
    ],
    "open_predictions": [
+    {
+     "id": 265,
+     "account": "zerohedge",
+     "tweet_id": "2130118013978583088",
+     "prediction_date": "2026-12-08T01:51:24+00:00",
+     "asset_or_metric": "FED_FUNDS",
+     "prediction_type": "RATE_FORECAST",
+     "direction": "HIKE",
+     "target": null,
+     "target_low": null,
+     "target_high": null,
+     "deadline": null,
+     "time_horizon": null,
+     "conditions": null,
+     "status": "OPEN",
+     "status_note": null,
+     "btc_price_when_prediction_made": 47285.0,
+     "evidence": "Who needs Warsh to hike rates: banks do it for him",
+     "label": "FED_FUNDS HIKE",
+     "url": "https://x.com/zerohedge/status/2130118013978583088",
+     "verifiable": true,
+     "resolved_at": null,
+     "updated_by": null,
+     "updates": null,
+     "change_type": null
+    },
     {
      "id": 226,
      "account": "zerohedge",
@@ -1209,7 +1235,7 @@
      "url": "https://x.com/zerohedge/status/2127593419233227233",
      "verifiable": true,
      "resolved_at": "2026-12-02T05:01:37.328651+00:00",
-     "distance_to_target_pct": 26.4,
+     "distance_to_target_pct": 26.7,
      "updated_by": null,
      "updates": null,
      "change_type": null
@@ -1236,7 +1262,7 @@
      "url": "https://x.com/zerohedge/status/2127593419233227233",
      "verifiable": true,
      "resolved_at": "2026-12-03T11:01:46.691530+00:00",
-     "distance_to_target_pct": 22.2,
+     "distance_to_target_pct": 22.5,
      "updated_by": null,
      "updates": null,
      "change_type": null
@@ -1263,7 +1289,7 @@
      "url": "https://x.com/zerohedge/status/2127593419233227233",
      "verifiable": true,
      "resolved_at": "2026-12-03T11:01:46.691530+00:00",
-     "distance_to_target_pct": 22.2,
+     "distance_to_target_pct": 22.5,
      "updated_by": null,
      "updates": null,
      "change_type": null
@@ -1290,7 +1316,7 @@
      "url": "https://x.com/zerohedge/status/2123804407326208071",
      "verifiable": true,
      "resolved_at": "2026-11-21T17:01:38.655094+00:00",
-     "distance_to_target_pct": 26.4,
+     "distance_to_target_pct": 26.7,
      "updated_by": null,
      "updates": null,
      "change_type": null
@@ -1375,8 +1401,8 @@
     }
    ],
    "track_record": {
-    "total": 9,
-    "open": 1,
+    "total": 10,
+    "open": 2,
     "correct": 4,
     "partially_correct": 0,
     "wrong": 0,
@@ -1401,25 +1427,25 @@
     }
    },
    "last_prediction": "FED_FUNDS HIKE",
-   "last_prediction_date": "2026-12-02T01:40:27+00:00"
+   "last_prediction_date": "2026-12-08T01:51:24+00:00"
   },
   {
    "handle": "e_boeminghaus",
    "display_name": "Emanuel Boeminghaus",
    "status": {
-    "ok": false,
-    "last_ok_at": "2026-12-06T05:02:04.678740+00:00",
-    "error": "Account nicht verfügbar (HTTP 404)"
+    "ok": true,
+    "last_ok_at": "2026-12-08T05:02:16.828757+00:00",
+    "error": null
    },
    "bias": {
     "GEO": {
      "stance": "elevated",
-     "posts": 16,
+     "posts": 18,
      "last": {
-      "tweet_id": "2129212782813868512",
-      "text": "Der deutsche Niedergang kennt keine Weihnachtszeit. Ausgerechnet kurz vor dem Fest nimmt der angekündigte Stellenabbau noch einmal dramatisch Fahrt auf.\n\n\n\nGesamtzahl: ca. 9.020\n\n\n\n@JoergThome danke für deine Arbeit! \n\n\n",
-      "url": "https://x.com/e_boeminghaus/status/2129212782813868512",
-      "timestamp": "2026-12-05T13:54:20+00:00"
+      "tweet_id": "2129846549874192862",
+      "text": "Horrozahlen aus der Industrie - Die deutsche Industrie erleidet einen massiven Rückschlag. Die Inlandsaufträge brechen um 10,5 Prozent ein.\n\n\n\nDie Krise war nie weg. Wir hatten lediglich eine staatlich stimulierte Stabil",
+      "url": "https://x.com/e_boeminghaus/status/2129846549874192862",
+      "timestamp": "2026-12-07T07:52:42+00:00"
      }
     }
    },
@@ -1460,18 +1486,18 @@
    "display_name": "Ted",
    "status": {
     "ok": true,
-    "last_ok_at": "2026-12-07T17:02:05.028783+00:00",
+    "last_ok_at": "2026-12-08T05:02:16.828757+00:00",
     "error": null
    },
    "bias": {
     "BTC": {
      "stance": "bearish",
-     "posts": 69,
+     "posts": 70,
      "last": {
-      "tweet_id": "2129915703864242627",
-      "text": "Bitcoin crashed first, coming days stocks follow?",
-      "url": "https://x.com/tedpillows/status/2129915703864242627",
-      "timestamp": "2026-12-07T12:27:30+00:00"
+      "tweet_id": "2130000729007903167",
+      "text": "$1,000,000,000,000 has been wiped out from the US stock market today.\n\n\n\nStocks are following the crypto dump.\n\nBitcoin crashed first, coming days stocks follow?",
+      "url": "https://x.com/tedpillows/status/2130000729007903167",
+      "timestamp": "2026-12-07T18:05:21+00:00"
      }
     },
     "LIQUIDITY": {
@@ -1486,12 +1512,12 @@
     },
     "FED": {
      "stance": "tightening",
-     "posts": 12,
+     "posts": 13,
      "last": {
-      "tweet_id": "2129608014441128067",
-      "text": "Trump demands a “giant” interest rate cut.\n\n\n\nNot going to happen.",
-      "url": "https://x.com/tedpillows/status/2129608014441128067",
-      "timestamp": "2026-12-06T16:04:51+00:00"
+      "tweet_id": "2130042860678607250",
+      "text": "What if the Fed meeting is the bottom?\n\n\n\nI'm not saying it is.\n\n\n\nBut Morgan Stanley's Mike Wilson thinks so, and he's doubling down.\n\n\n\nHe calls Wednesday \"the final clearing event\" of the year, and he says \"we think i",
+      "url": "https://x.com/tedpillows/status/2130042860678607250",
+      "timestamp": "2026-12-07T20:52:46+00:00"
      }
     },
     "GEO": {
@@ -1572,7 +1598,7 @@
      "url": "https://x.com/tedpillows/status/2129873419340481016",
      "verifiable": true,
      "resolved_at": null,
-     "distance_to_target_pct": 4.3,
+     "distance_to_target_pct": 4.5,
      "updated_by": null,
      "updates": 255,
      "change_type": "TARGET_CHANGED"
@@ -1599,7 +1625,7 @@
      "url": "https://x.com/tedpillows/status/2129873419340481016",
      "verifiable": true,
      "resolved_at": null,
-     "distance_to_target_pct": -9.4,
+     "distance_to_target_pct": -9.2,
      "updated_by": null,
      "updates": null,
      "change_type": null
@@ -1626,7 +1652,7 @@
      "url": "https://x.com/tedpillows/status/2129588329419002078",
      "verifiable": true,
      "resolved_at": null,
-     "distance_to_target_pct": -10.5,
+     "distance_to_target_pct": -10.3,
      "updated_by": null,
      "updates": 252,
      "change_type": "TARGET_CHANGED"
@@ -1733,7 +1759,7 @@
      "url": "https://x.com/tedpillows/status/2129588329419002078",
      "verifiable": true,
      "resolved_at": "2026-12-07T09:39:28+00:00",
-     "distance_to_target_pct": 8.5,
+     "distance_to_target_pct": 8.7,
      "updated_by": 262,
      "updates": 251,
      "change_type": "TARGET_CHANGED"
@@ -1760,7 +1786,7 @@
      "url": "https://x.com/tedpillows/status/2129269419809308970",
      "verifiable": true,
      "resolved_at": "2026-12-06T14:46:38+00:00",
-     "distance_to_target_pct": -22.0,
+     "distance_to_target_pct": -21.9,
      "updated_by": 255,
      "updates": 250,
      "change_type": "DIRECTION_FLIP,TARGET_CHANGED,TIMEFRAME_CHANGED,CONDITION_CHANGED"
@@ -1787,7 +1813,7 @@
      "url": "https://x.com/tedpillows/status/2129269419809308970",
      "verifiable": true,
      "resolved_at": "2026-12-06T14:46:38+00:00",
-     "distance_to_target_pct": -15.7,
+     "distance_to_target_pct": -15.5,
      "updated_by": 256,
      "updates": null,
      "change_type": "TARGET_CHANGED"
@@ -1814,7 +1840,7 @@
      "url": "https://x.com/tedpillows/status/2129162098374762821",
      "verifiable": true,
      "resolved_at": "2026-12-05T17:39:24+00:00",
-     "distance_to_target_pct": -11.5,
+     "distance_to_target_pct": -11.3,
      "updated_by": 251,
      "updates": 240,
      "change_type": "TARGET_CHANGED,TIMEFRAME_CHANGED"
@@ -1841,7 +1867,7 @@
      "url": "https://x.com/tedpillows/status/2128913634227351742",
      "verifiable": true,
      "resolved_at": "2026-12-05T10:32:56+00:00",
-     "distance_to_target_pct": 110.7,
+     "distance_to_target_pct": 111.2,
      "updated_by": 250,
      "updates": 237,
      "change_type": "DIRECTION_FLIP,TARGET_CHANGED"
@@ -1895,7 +1921,7 @@
      "url": "https://x.com/tedpillows/status/2128486267562098839",
      "verifiable": true,
      "resolved_at": "2026-12-04T13:30:56+00:00",
-     "distance_to_target_pct": -3.1,
+     "distance_to_target_pct": -2.9,
      "updated_by": 237,
      "updates": 201,
      "change_type": "TARGET_CHANGED,TIMEFRAME_CHANGED"
@@ -1922,7 +1948,7 @@
      "url": "https://x.com/tedpillows/status/2128486267562098839",
      "verifiable": true,
      "resolved_at": "2026-12-05T05:02:07.074587+00:00",
-     "distance_to_target_pct": -3.1,
+     "distance_to_target_pct": -2.9,
      "updated_by": null,
      "updates": null,
      "change_type": null
@@ -1949,7 +1975,7 @@
      "url": "https://x.com/tedpillows/status/2125886684281881066",
      "verifiable": true,
      "resolved_at": "2026-12-03T13:47:26+00:00",
-     "distance_to_target_pct": 37.0,
+     "distance_to_target_pct": 37.3,
      "updated_by": 228,
      "updates": 189,
      "change_type": "DIRECTION_FLIP,TARGET_CHANGED,TIMEFRAME_CHANGED"
@@ -1976,7 +2002,7 @@
      "url": "https://x.com/tedpillows/status/2125886684281881066",
      "verifiable": true,
      "resolved_at": "2026-12-01T05:01:51.459438+00:00",
-     "distance_to_target_pct": 22.2,
+     "distance_to_target_pct": 22.5,
      "updated_by": null,
      "updates": null,
      "change_type": null
@@ -2016,18 +2042,18 @@
    "display_name": "James Lavish",
    "status": {
     "ok": true,
-    "last_ok_at": "2026-12-07T17:02:05.028783+00:00",
+    "last_ok_at": "2026-12-08T05:02:16.828757+00:00",
     "error": null
    },
    "bias": {
     "BTC": {
      "stance": "bearish",
-     "posts": 9,
+     "posts": 10,
      "last": {
-      "tweet_id": "2129368952560406647",
-      "text": "Even though a slight majority voted yes in this poll, it is clear there isn’t broad consensus to take on the debate over Satoshi’s coins in its entirety right now and doing so would be a mistake. The right move is to foc",
-      "url": "https://x.com/colemacro/status/2129368952560406647",
-      "timestamp": "2026-12-06T00:14:54+00:00"
+      "tweet_id": "2130024967957856572",
+      "text": "On the surface, this looks like Bitcoin’s mildest bear market ever.\n\n\n\nAdjust for volatility, and it’s actually the deepest we've seen in history.\n\n\n\nIn the first chart, a -65.5% drop looks fairly tame next to past crash",
+      "url": "https://x.com/werkman/status/2130024967957856572",
+      "timestamp": "2026-12-07T19:41:40+00:00"
      }
     },
     "LIQUIDITY": {
@@ -2052,12 +2078,12 @@
     },
     "GEO": {
      "stance": "elevated",
-     "posts": 3,
+     "posts": 4,
      "last": {
-      "tweet_id": "2129368952560406647",
-      "text": "Even though a slight majority voted yes in this poll, it is clear there isn’t broad consensus to take on the debate over Satoshi’s coins in its entirety right now and doing so would be a mistake. The right move is to foc",
-      "url": "https://x.com/colemacro/status/2129368952560406647",
-      "timestamp": "2026-12-06T00:14:54+00:00"
+      "tweet_id": "2130127616174969138",
+      "text": "Please tell me again that bitcoin is the one at risk here.\nBREAKING: U.S. State Department hit by major cyberattack, forcing the shutdown of its global payment system. — NBC",
+      "url": "https://x.com/jameslavish/status/2130127616174969138",
+      "timestamp": "2026-12-08T02:29:34+00:00"
      }
     }
    },
@@ -2173,7 +2199,7 @@
      "url": "https://x.com/jameslavish/status/2123805021037044095",
      "verifiable": true,
      "resolved_at": "2026-11-21T17:01:38.655094+00:00",
-     "distance_to_target_pct": 26.4,
+     "distance_to_target_pct": 26.7,
      "updated_by": null,
      "updates": 140,
      "change_type": "TARGET_CHANGED"
@@ -2200,7 +2226,7 @@
      "url": "https://x.com/jameslavish/status/2123805021037044095",
      "verifiable": true,
      "resolved_at": "2026-11-21T05:01:36.410444+00:00",
-     "distance_to_target_pct": 21.6,
+     "distance_to_target_pct": 21.8,
      "updated_by": null,
      "updates": 141,
      "change_type": "DIRECTION_FLIP,TARGET_CHANGED"
@@ -2253,7 +2279,7 @@
      "url": "https://x.com/jameslavish/status/2120232177422201068",
      "verifiable": true,
      "resolved_at": "2026-11-20T15:45:50+00:00",
-     "distance_to_target_pct": 742.8,
+     "distance_to_target_pct": 744.6,
      "updated_by": 164,
      "updates": 132,
      "change_type": "TARGET_CHANGED"
@@ -2280,7 +2306,7 @@
      "url": "https://x.com/jameslavish/status/2120232177422201068",
      "verifiable": true,
      "resolved_at": "2026-11-20T15:45:50+00:00",
-     "distance_to_target_pct": 953.5,
+     "distance_to_target_pct": 955.8,
      "updated_by": 165,
      "updates": null,
      "change_type": "DIRECTION_FLIP,TARGET_CHANGED"
@@ -2307,7 +2333,7 @@
      "url": "https://x.com/jameslavish/status/2116219137177550962",
      "verifiable": true,
      "resolved_at": "2026-11-10T19:08:37+00:00",
-     "distance_to_target_pct": -61.5,
+     "distance_to_target_pct": -61.4,
      "updated_by": 140,
      "updates": 128,
      "change_type": "DIRECTION_FLIP,TARGET_CHANGED,TIMEFRAME_CHANGED"
@@ -2425,19 +2451,19 @@
    "handle": "timevalueofbtc",
    "display_name": "Nik Bhatia",
    "status": {
-    "ok": false,
-    "last_ok_at": "2026-12-07T05:01:54.124380+00:00",
-    "error": "Account nicht verfügbar (HTTP 404)"
+    "ok": true,
+    "last_ok_at": "2026-12-08T05:02:16.828757+00:00",
+    "error": null
    },
    "bias": {
     "BTC": {
-     "stance": "neutral",
-     "posts": 9,
+     "stance": "bearish",
+     "posts": 10,
      "last": {
-      "tweet_id": "2129247715674800333",
-      "text": "Bitcoin is now down a staggering 44% trailing 1 month.\n\n\n\nI know there is a AI-quantum crisis in cryptography, but the price is also reflecting one of the great liquidity squeezes of the decade.\n\n\n\nI am encouraged to see",
-      "url": "https://x.com/timevalueofbtc/status/2129247715674800333",
-      "timestamp": "2026-12-05T16:13:09+00:00"
+      "tweet_id": "2130143242763325792",
+      "text": "A large section of bitcoin investors capitulated last week on rumors of broken encryption. The hard evidence is lacking, but that didn't stop the bitcoin price from dumping.\n\n\n\nNow, we see both devs and financial conglom",
+      "url": "https://x.com/timevalueofbtc/status/2130143242763325792",
+      "timestamp": "2026-12-08T03:31:39+00:00"
      }
     },
     "LIQUIDITY": {
@@ -2592,7 +2618,7 @@
      "url": "https://x.com/timevalueofbtc/status/2120302441929507097",
      "verifiable": true,
      "resolved_at": "2026-11-12T17:01:55.060313+00:00",
-     "distance_to_target_pct": 55.5,
+     "distance_to_target_pct": 55.8,
      "updated_by": null,
      "updates": null,
      "change_type": null
@@ -2631,9 +2657,9 @@
    "handle": "danheld",
    "display_name": "Dan Held",
    "status": {
-    "ok": true,
+    "ok": false,
     "last_ok_at": "2026-12-07T17:02:05.028783+00:00",
-    "error": null
+    "error": "Account nicht verfügbar (HTTP 404)"
    },
    "bias": {
     "BTC": {
@@ -2696,7 +2722,7 @@
      "url": "https://x.com/danheld/status/2117298145818186002",
      "verifiable": true,
      "resolved_at": null,
-     "distance_to_target_pct": 2007.0,
+     "distance_to_target_pct": 2011.6,
      "updated_by": null,
      "updates": null,
      "change_type": null
@@ -2773,7 +2799,7 @@
     },
     "GEO": {
      "stance": "elevated",
-     "posts": 4,
+     "posts": 3,
      "last": {
       "tweet_id": "2128384642847756645",
       "text": "Bitcoin just dumped to $56K because people think AI broke encryption.\n\n\n\nHere's what's ACTUALLY going on, and whether your BTC is at risk:\n\n\n\n- The NSA told US national security systems to move to post-quantum encryption",
@@ -2835,7 +2861,7 @@
      "url": "https://x.com/nolimitgains/status/2129802317662666780",
      "verifiable": true,
      "resolved_at": null,
-     "distance_to_target_pct": 110.7,
+     "distance_to_target_pct": 111.2,
      "updated_by": null,
      "updates": 254,
      "change_type": "TARGET_CHANGED,TIMEFRAME_CHANGED"
@@ -2862,7 +2888,7 @@
      "url": "https://x.com/nolimitgains/status/2129218846389379248",
      "verifiable": true,
      "resolved_at": null,
-     "distance_to_target_pct": 15.9,
+     "distance_to_target_pct": 16.1,
      "updated_by": null,
      "updates": 245,
      "change_type": "TARGET_CHANGED"
@@ -2889,7 +2915,7 @@
      "url": "https://x.com/nolimitgains/status/2129145761296236948",
      "verifiable": true,
      "resolved_at": null,
-     "distance_to_target_pct": 532.1,
+     "distance_to_target_pct": 533.5,
      "updated_by": null,
      "updates": null,
      "change_type": null
@@ -2944,7 +2970,7 @@
      "url": "https://x.com/nolimitgains/status/2129559522905608603",
      "verifiable": true,
      "resolved_at": "2026-12-07T04:56:57+00:00",
-     "distance_to_target_pct": 15.9,
+     "distance_to_target_pct": 16.1,
      "updated_by": 257,
      "updates": null,
      "change_type": "TARGET_CHANGED,TIMEFRAME_CHANGED"
@@ -2971,7 +2997,7 @@
      "url": "https://x.com/nolimitgains/status/2129145761296236948",
      "verifiable": true,
      "resolved_at": "2026-12-05T14:18:26+00:00",
-     "distance_to_target_pct": 152.8,
+     "distance_to_target_pct": 153.4,
      "updated_by": 247,
      "updates": 242,
      "change_type": "TARGET_CHANGED"
@@ -3024,7 +3050,7 @@
      "url": "https://x.com/nolimitgains/status/2128886285586833715",
      "verifiable": true,
      "resolved_at": "2026-12-05T05:53:55+00:00",
-     "distance_to_target_pct": 26.4,
+     "distance_to_target_pct": 26.7,
      "updated_by": 242,
      "updates": 236,
      "change_type": "DIRECTION_FLIP,TARGET_CHANGED,TIMEFRAME_CHANGED"
@@ -3051,7 +3077,7 @@
      "url": "https://x.com/nolimitgains/status/2128760549441950088",
      "verifiable": true,
      "resolved_at": "2026-12-04T16:16:57+00:00",
-     "distance_to_target_pct": 15.9,
+     "distance_to_target_pct": 16.1,
      "updated_by": 239,
      "updates": null,
      "change_type": "TARGET_CHANGED"
@@ -3078,7 +3104,7 @@
      "url": "https://x.com/nolimitgains/status/2128425671621754942",
      "verifiable": true,
      "resolved_at": "2026-12-05T05:02:07.074587+00:00",
-     "distance_to_target_pct": 15.9,
+     "distance_to_target_pct": 16.1,
      "updated_by": null,
      "updates": 232,
      "change_type": "TARGET_CHANGED"
@@ -3105,7 +3131,7 @@
      "url": "https://x.com/nolimitgains/status/2128399798982136167",
      "verifiable": true,
      "resolved_at": "2026-12-03T09:46:39+00:00",
-     "distance_to_target_pct": 26.4,
+     "distance_to_target_pct": 26.7,
      "updated_by": 233,
      "updates": null,
      "change_type": "TARGET_CHANGED"
@@ -3184,7 +3210,7 @@
      "url": "https://x.com/nolimitgains/status/2124051890338206065",
      "verifiable": true,
      "resolved_at": "2026-11-23T05:02:02.134489+00:00",
-     "distance_to_target_pct": 15.9,
+     "distance_to_target_pct": 16.1,
      "updated_by": null,
      "updates": null,
      "change_type": null
