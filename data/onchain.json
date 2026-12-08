@@ -1,43 +1,31 @@
 {
- "generated_at": "2026-12-08T05:25:49.472254+00:00",
+ "generated_at": "2026-12-08T11:14:31.124218+00:00",
  "source": "Beelink: jeder Block (blockchain.info/mempool.space)",
  "whales": {
   "flows": {
    "24h": {
-    "net_to_exchange_btc": -20039,
-    "coverage_pct": 81,
-    "whale_txs": 4096,
-    "whale_btc": 1355731
+    "net_to_exchange_btc": 0,
+    "coverage_pct": 74,
+    "whale_txs": 3926,
+    "whale_btc": 1213543
    },
    "7d": {
-    "net_to_exchange_btc": -188223,
-    "coverage_pct": 92,
-    "whale_txs": 32304,
-    "whale_btc": 9968595
+    "net_to_exchange_btc": -190516,
+    "coverage_pct": 91,
+    "whale_txs": 32448,
+    "whale_btc": 9899981
    },
    "30d": {
     "net_to_exchange_btc": -177133,
-    "coverage_pct": 79,
-    "whale_txs": 91752,
-    "whale_btc": 25661005
+    "coverage_pct": 80,
+    "whale_txs": 92638,
+    "whale_btc": 25846229
    }
   },
   "trend": "Akkumulation",
   "threshold_btc": 50,
   "note": "Netto zu getaggten Börsenadressen; negativ = Abzug von Börsen"
  },
- "exchanges": {
-  "tracked_btc": 549149,
-  "wallets": 6,
-  "net": {
-   "24h": -14429,
-   "7d": -231926,
-   "30d": -230335
-  },
-  "pct_supply_tracked": 2.76,
-  "change_30d_pct": -29.55,
-  "trend": "Fallend",
-  "label": "Getrackte Börsenreserven (6 Cold Wallets)"
- },
- "interpretation": "Whales ↑ · Börsenreserven ↓ → Akkumulationssignal"
+ "exchanges": null,
+ "interpretation": null
 }
