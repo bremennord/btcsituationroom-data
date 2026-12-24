@@ -1,24 +1,24 @@
 {
- "generated_at": "2026-12-24T05:08:55.578276+00:00",
- "btc_price": 47154.8,
+ "generated_at": "2026-12-24T11:06:13.842621+00:00",
+ "btc_price": 48154.7,
  "outlook": {
   "BTC": {
    "horizons": {
     "24h": {
-     "label": "leicht bullisch",
+     "label": "neutral / gemischt",
      "counts": {
-      "pos": 3,
+      "pos": 1,
       "neu": 0,
       "neg": 1
      },
-     "accounts": 4
+     "accounts": 2
     },
     "3d": {
-     "label": "leicht bärisch",
+     "label": "neutral / gemischt",
      "counts": {
       "pos": 2,
-      "neu": 1,
-      "neg": 3
+      "neu": 2,
+      "neg": 2
      },
      "accounts": 6
     },
@@ -32,8 +32,8 @@
      "accounts": 8
     }
    },
-   "scenario": "Mehrheit (7 T): bullisch. Wahrscheinlichste Zone laut Quellen: $43k–46k bis $48k; Ausbruch über $48k wäre das nächste Signal.",
-   "risk": "Bruch unter $43k–46k (genannt von @killaxbt, @tedpillows, @xapa03)",
+   "scenario": "Mehrheit (7 T): bullisch. Wahrscheinlichste Zone laut Quellen: $43k–48k bis $49k–52k; Ausbruch über $49k–52k wäre das nächste Signal.",
+   "risk": "Bruch unter $43k–48k (genannt von @killaxbt, @tedpillows, @xapa03)",
    "consensus": {
     "pos": 7,
     "neu": 0,
@@ -41,8 +41,8 @@
    },
    "confidence": "Hoch",
    "levels": {
-    "support": "$43k–46k",
-    "resistance": "$48k"
+    "support": "$43k–48k",
+    "resistance": "$49k–52k"
    },
    "n_posts": 50,
    "sources": [
@@ -112,42 +112,42 @@
      "counts": {
       "pos": 0,
       "neu": 0,
-      "neg": 2
+      "neg": 3
      },
-     "accounts": 2
+     "accounts": 3
     },
     "3d": {
+     "label": "leicht Risk-Off",
+     "counts": {
+      "pos": 0,
+      "neu": 2,
+      "neg": 1
+     },
+     "accounts": 3
+    },
+    "7d": {
      "label": "neutral / gemischt",
      "counts": {
       "pos": 2,
-      "neu": 1,
-      "neg": 2
-     },
-     "accounts": 5
-    },
-    "7d": {
-     "label": "leicht Risk-On",
-     "counts": {
-      "pos": 3,
-      "neu": 1,
+      "neu": 2,
       "neg": 2
      },
      "accounts": 6
     }
    },
    "drivers": [
-    "Fed restriktiv (4)",
+    "Fed restriktiv (5)",
     "Fed-Lockerung (3)",
     "Risk-On-Stimmung (2)"
    ],
    "risk": "Anstehende Termine in den Posts: PCE (20×), EARNINGS (5×), FOMC (1×)",
    "consensus": {
-    "pos": 3,
-    "neu": 1,
+    "pos": 2,
+    "neu": 2,
     "neg": 2
    },
    "confidence": "Niedrig",
-   "n_posts": 12,
+   "n_posts": 13,
    "sources": [
     {
      "account": "tedpillows",
@@ -192,18 +192,18 @@
      "timestamp": "2026-12-19T18:45:42+00:00"
     },
     {
+     "account": "osint613",
+     "tweet_id": "2135992830904438974",
+     "url": "https://x.com/osint613/status/2135992830904438974",
+     "summary": "President Trump ranks the Federal Reserve above China as the biggest problem facing the U.S. His target is the Fed's interest rate hikes.",
+     "timestamp": "2026-12-24T06:55:50+00:00"
+    },
+    {
      "account": "zerohedge",
      "tweet_id": "2135910877219979748",
      "url": "https://x.com/zerohedge/status/2135910877219979748",
      "summary": "\"Accelerating To A Cliff\": TS Lombard Sees One Last Risk-On Year Before The Fed, China And A Worker Shortage Collide With The AI Boom",
      "timestamp": "2026-12-24T01:30:11+00:00"
-    },
-    {
-     "account": "tylerdurden",
-     "tweet_id": "2134939430922420284",
-     "url": "https://x.com/tylerdurden/status/2134939430922420284",
-     "summary": "If you're in Pokémon, pivot to Bitcoin.",
-     "timestamp": "2026-12-21T09:10:00+00:00"
     }
    ]
   },
@@ -273,7 +273,7 @@
    "themes": [
     {
      "name": "Nahost",
-     "posts": 99,
+     "posts": 110,
      "impact": [
       "Öl ↑",
       "Gold ↑",
@@ -283,7 +283,7 @@
     },
     {
      "name": "China / Taiwan",
-     "posts": 24,
+     "posts": 26,
      "impact": [
       "Risiko-Assets ↓",
       "Chips ↓",
@@ -291,7 +291,7 @@
      ]
     }
    ],
-   "n_posts": 175,
+   "n_posts": 193,
    "sources": [
     {
      "account": "osint613",
@@ -336,56 +336,39 @@
      "timestamp": "2026-12-23T21:00:11+00:00"
     },
     {
+     "account": "osint613",
+     "tweet_id": "2136034122636144752",
+     "url": "https://x.com/osint613/status/2136034122636144752",
+     "summary": "Turkish Defense Ministry: Ankara has started giving up ownership of its Russian-made S-400 air defense systems. Turkey is negotiating with Washington at the same time on three…",
+     "timestamp": "2026-12-24T09:39:55+00:00"
+    },
+    {
      "account": "zerohedge",
      "tweet_id": "2135726137191854121",
      "url": "https://x.com/zerohedge/status/2135726137191854121",
      "summary": "Premarket movers: Mag 7 stocks are mostly higher with Nvidia leading gains as some AI-related stocks edge higher following Tuesday’s selloff (Nvidia (NVDA) +0.4%, Alphabet (GOOGL)…",
      "timestamp": "2026-12-23T13:16:05+00:00"
-    },
-    {
-     "account": "zerohedge",
-     "tweet_id": "2135728424161259930",
-     "url": "https://x.com/zerohedge/status/2135728424161259930",
-     "summary": "Futures Edge Higher As Trump Dithers On Chip Curbs, Oil Slides Ahead Of PCE",
-     "timestamp": "2026-12-23T13:25:10+00:00"
     }
    ],
    "impact_kind": "Typisches Marktmuster (Systemeinschätzung, keine Prognose)"
   }
  },
  "changed": {
-  "since": "2026-12-23T17:07:28.312022+00:00",
-  "new": [
-   {
-    "account": "timevalueofbtc",
-    "text": "BTC UP $300.000",
-    "url": "https://x.com/timevalueofbtc/status/2135819379510308998"
-   },
-   {
-    "account": "timevalueofbtc",
-    "text": "I like math, and I like the coin. An excellent visit with my friend and astrophysicist @moneyordebt to discuss bitcoin's power law, from the absolute basics to whether it was…",
-    "url": "https://x.com/timevalueofbtc/status/2135819379510308998"
-   },
-   {
-    "account": "killaxbt",
-    "text": "Unironically, $BTC is going to bottom almost precisely at the level where the IBIT ETF launched. Retail bought the entire move up, only for BlackRock to buy it all back -70%…",
-    "url": "https://x.com/killaxbt/status/2135865254219530574"
-   }
-  ],
+  "since": "2026-12-24T05:09:07.435132+00:00",
+  "new": [],
   "changed": [
    {
-    "account": "timevalueofbtc",
-    "text": "nimmt zurück: BTC UP $64.000",
-    "url": "https://x.com/timevalueofbtc/status/2133409634568565218"
+    "account": "osint613",
+    "text": "FED-These: easing → tightening",
+    "url": "https://x.com/osint613/status/2135992830904438974"
    }
   ],
   "new_consensus": [
-   "Bitcoin: leicht bullisch → bullisch",
-   "Makro: neutral / gemischt → leicht Risk-On"
+   "Makro: leicht Risk-On → neutral / gemischt"
   ],
   "no_change": [
-   "Liquidität bleibt neutral / gemischt",
-   "Geopolitisches Risiko bleibt Hoch"
+   "Bitcoin bleibt bullisch",
+   "Liquidität bleibt neutral / gemischt"
   ]
  },
  "important_posts": [
@@ -486,7 +469,7 @@
    "deadline": null,
    "time_horizon": null,
    "prediction_date": "2026-12-23T09:55:29+00:00",
-   "distance_pct": 5.0,
+   "distance_pct": 2.9,
    "conditions": null,
    "evidence": "Bitcoin tapped the $49,500 zone before rejection."
   },
@@ -497,7 +480,7 @@
    "deadline": null,
    "time_horizon": null,
    "prediction_date": "2026-12-23T19:26:36+00:00",
-   "distance_pct": 536.5,
+   "distance_pct": 523.5,
    "conditions": null,
    "evidence": "🚨 NEW VIDEO 🚨 The Power Law Says Bitcoin Is Still Destined for $300k @moneyordebt on why the power law still holds after a 67% drawdown, how network growth drives bitcoin’s value, and why a return to trend could put bitcoin at $300,000 in early 2029."
   },
@@ -508,7 +491,7 @@
    "deadline": null,
    "time_horizon": null,
    "prediction_date": "2026-12-23T03:56:14+00:00",
-   "distance_pct": 16.7,
+   "distance_pct": 14.3,
    "conditions": "If you own ANY crypto",
    "evidence": "If you own ANY crypto, read the new one before it's too late…\nBitcoin will go down to $50k - $60k One capitulation candle to ~$40k ETH will make a low of $1200 XRP?"
   },
@@ -530,7 +513,7 @@
    "deadline": "2026-12-28T15:06:00+00:00",
    "time_horizon": "this week",
    "prediction_date": "2026-12-21T15:06:00+00:00",
-   "distance_pct": -7.7,
+   "distance_pct": -9.6,
    "conditions": "if we are going to see a push towards 48-49K this week",
    "evidence": "Ideally, we want to see $BTC hold the 43-44K region if we are going to see a push towards 48-49K this week."
   }
@@ -609,15 +592,16 @@
   },
   "FED": {
    "majority": "tightening",
-   "score": 50,
+   "score": 60,
    "n": 10,
    "counts": {
-    "easing": 4,
+    "easing": 3,
     "neutral": 1,
-    "tightening": 5
+    "tightening": 6
    },
    "supporting": [
     "xapa03",
+    "osint613",
     "tedpillows",
     "timevalueofbtc",
     "danheld",
@@ -625,7 +609,6 @@
    ],
    "contrarians": [
     "killaxbt",
-    "osint613",
     "tylerdurden",
     "jameslavish"
    ]
@@ -661,12 +644,12 @@
   "high": 1000000.0
  },
  "daily": {
-  "report_date": "2026-12-23",
-  "generated_at": "2026-12-24T05:01:57.567932+00:00",
+  "report_date": "2026-12-24",
+  "generated_at": "2026-12-24T11:02:08.251719+00:00",
   "written_by": "rules",
   "window": {
-   "from": "2026-12-23T05:01:57.526718+00:00",
-   "to": "2026-12-24T05:01:57.567932+00:00"
+   "from": "2026-12-23T11:02:08.219733+00:00",
+   "to": "2026-12-24T11:02:08.251719+00:00"
   },
   "key_points": [
    {
@@ -682,9 +665,9 @@
     ]
    },
    {
-    "text": "@zerohedge wechselt Liquidität-These: expandierend → schrumpfend",
+    "text": "@osint613 wechselt Fed-These: lockernd → straffend",
     "ids": [
-     "2135762651175084379"
+     "2135992830904438974"
     ]
    },
    {
@@ -702,14 +685,14 @@
   ],
   "sections": {
    "TOP_DEVELOPMENTS": "@killaxbt: Unironically, $BTC is going to bottom almost precisely at the level where the IBIT ETF launched. Retail bought the entire move up, only for BlackRock to buy it all back -70%… · @timevalueofbtc: I like math, and I like the coin. An excellent visit with my friend and astrophysicist @moneyordebt to discuss bitcoin's power law, from the absolute basics to whether it was… · @tedpillows: There's now a 29% chance that the Fed will do 2 rate hikes next year. Today, both Core PCE and GDP data came in at a 3-year high. This means the Fed hikes have been unable to…",
-   "BTC_OUTLOOK": "Stimmung 56 % bullisch (9/12 Accounts mit Meinung). Median offener Kursziele $55.000. @killaxbt: Unironically, $BTC is going to bottom almost precisely at the level where the IBIT ETF launched. Retail bought the entire move up, only for BlackRock to buy it all back -70%… · @timevalueofbtc: I like math, and I like the coin. An excellent visit with my friend and astrophysicist @moneyordebt to discuss bitcoin's power law, from the absolute basics to whether it was… · @tedpillows: Bitcoin tapped the $49,500 zone before rejection. It's now around $47,000 and needs to hold this level. A failure to hold $47K and Bitcoin could end up erasing all the gains.",
+   "BTC_OUTLOOK": "Stimmung 56 % bullisch (9/12 Accounts mit Meinung). Median offener Kursziele $55.000. @killaxbt: Unironically, $BTC is going to bottom almost precisely at the level where the IBIT ETF launched. Retail bought the entire move up, only for BlackRock to buy it all back -70%… · @timevalueofbtc: I like math, and I like the coin. An excellent visit with my friend and astrophysicist @moneyordebt to discuss bitcoin's power law, from the absolute basics to whether it was… · @tedpillows: $BTC is hovering around $47,000. US stock futures are slightly up, while oil is down. Pre-market stock trading insights: ▫️Nasdaq futures is up 0.01% 🟠 ▫️S&P futures is up 0.13% 🟠",
    "MACRO_OUTLOOK": "@tedpillows: There's now a 29% chance that the Fed will do 2 rate hikes next year. Today, both Core PCE and GDP data came in at a 3-year high. This means the Fed hikes have been unable to… · @jameslavish: As central bankers warn people to stock up on emergency cash at home, they literally risk causing a run on their own banks, especially smaller and community-based banks who would… · @zerohedge: Oil Drops, Tech Pops, Yields Chop On Trump Tumult, Macro Mélange As 'Santa Claus Rally' Starts",
    "GLOBAL_LIQUIDITY": "@killaxbt: $BTC 50% of the wick has now been filled, which was anticipated given the imbalance left by last week's wick. We saw a nice push to the upside, followed by a test of the POI I had…",
-   "FED_RATES": "@tedpillows: There's now a 29% chance that the Fed will do 2 rate hikes next year. Today, both Core PCE and GDP data came in at a 3-year high. This means the Fed hikes have been unable to… · @zerohedge: Is The Fed Fighting Yesterday's War? PIMCO Says The Next Inflation Surprise Is To The Downside",
+   "FED_RATES": "@tedpillows: There's now a 29% chance that the Fed will do 2 rate hikes next year. Today, both Core PCE and GDP data came in at a 3-year high. This means the Fed hikes have been unable to… · @osint613: Turkish Defense Ministry: Ankara has started giving up ownership of its Russian-made S-400 air defense systems. Turkey is negotiating with Washington at the same time on three… · @zerohedge: Is The Fed Fighting Yesterday's War? PIMCO Says The Next Inflation Surprise Is To The Downside",
    "DXY_TREASURIES": "@tedpillows: The ECB is stuck. Despite three rate hikes this year, inflation is still at 3.7% and the euro is down around 9% against the dollar. The euro is now heading for its worst year… · @xapa03: Two models. Two different constructions. One Bitcoin cycle. ⬜ EQM with Maturity 🟧 @therealplanc's P2V model They were built independently, and they describe the same reality. From… · @zerohedge: Oil Drops, Tech Pops, Yields Chop On Trump Tumult, Macro Mélange As 'Santa Claus Rally' Starts",
    "GOLD": "Keine relevanten Aussagen.",
    "GEOPOLITICS": "@tedpillows: $BTC is hovering around $47,000. US stock futures are slightly up, while oil is down. Pre-market stock trading insights: ▫️Nasdaq futures is up 0.01% 🟠 ▫️S&P futures is up 0.13% 🟠 · @jameslavish: As central bankers warn people to stock up on emergency cash at home, they literally risk causing a run on their own banks, especially smaller and community-based banks who would… · @zerohedge: Oil Drops, Tech Pops, Yields Chop On Trump Tumult, Macro Mélange As 'Santa Claus Rally' Starts",
-   "CONSENSUS": "BTC: 56 % bullisch (5/9) · Liquidität: 80 % expandierend (4/5) · Fed: 50 % straffend (5/10) · Geopolitik-Risiko: 100 % erhöht (10/10)",
+   "CONSENSUS": "BTC: 56 % bullisch (5/9) · Liquidität: 80 % expandierend (4/5) · Fed: 60 % straffend (6/10) · Geopolitik-Risiko: 100 % erhöht (10/10)",
    "CONTRARIAN": "@zerohedge (BTC bärisch): Anthropic Crashed Bitcoin With What It Wouldn't Say. It Then Sparked A Rally With 222 Notes That Still Don't Say It http · @jameslavish (BTC bärisch): The Strategic Bitcoin Reserve has bought zero bitcoin.\n\n\n\nThe CLARITY Act failed 49 to 50.\n\n\n\n20+ treasury companies sol · @zerohedge (Liquidität schrumpfend): WTI Extends Slide After Surprise Crude Build, Cushing Jump; SPR Drained For 10th Straight Week https://www.zerohedge.com · @killaxbt (Fed lockernd): $BTC\n\n\n\nShorting Monday high since 126K has been flawless.\n\n\n\nIt's relatively simple. Observe the market structure, whet"
   },
   "new_predictions": [
@@ -796,48 +779,6 @@
     "evidence": "The Fed is projected to hike rates by 25 bps next month.",
     "label": "FED_FUNDS HIKE (next month)",
     "url": "https://x.com/tedpillows/status/2135734222702735665"
-   },
-   {
-    "id": 315,
-    "account": "tedpillows",
-    "tweet_id": "2135675655413215681",
-    "prediction_date": "2026-12-23T09:55:29+00:00",
-    "asset_or_metric": "BTC",
-    "prediction_type": "PRICE_TARGET",
-    "direction": "UP",
-    "target": 49500.0,
-    "target_low": null,
-    "target_high": null,
-    "deadline": null,
-    "time_horizon": null,
-    "conditions": null,
-    "status": "OPEN",
-    "status_note": null,
-    "btc_price_when_prediction_made": 47154.5,
-    "evidence": "Bitcoin tapped the $49,500 zone before rejection.",
-    "label": "BTC UP $49.500",
-    "url": "https://x.com/tedpillows/status/2135675655413215681"
-   },
-   {
-    "id": 316,
-    "account": "tedpillows",
-    "tweet_id": "2135675655413215681",
-    "prediction_date": "2026-12-23T09:55:29+00:00",
-    "asset_or_metric": "BTC",
-    "prediction_type": "PRICE_TARGET",
-    "direction": "RANGE",
-    "target": 47000.0,
-    "target_low": null,
-    "target_high": null,
-    "deadline": null,
-    "time_horizon": null,
-    "conditions": null,
-    "status": "CORRECT",
-    "status_note": "Ziel $47.000 erreicht",
-    "btc_price_when_prediction_made": 47154.5,
-    "evidence": "A failure to hold $47K and Bitcoin could end up erasing all the gains.",
-    "label": "BTC RANGE $47.000",
-    "url": "https://x.com/tedpillows/status/2135675655413215681"
    }
   ],
   "updated_predictions": [
@@ -864,38 +805,9 @@
     "tweet_id": "2135734222702735665",
     "url": "https://x.com/tedpillows/status/2135734222702735665",
     "detected_at": "2026-12-23T17:02:06.658497+00:00"
-   },
-   {
-    "account": "nolimitgains",
-    "change": "CONDITION_CHANGED",
-    "note": "BTC UP $50.000–60.000 → BTC UP $50.000–60.000",
-    "tweet_id": "2135585244354867549",
-    "url": "https://x.com/nolimitgains/status/2135585244354867549",
-    "detected_at": "2026-12-23T05:02:06.331060+00:00"
    }
   ],
   "invalidated_predictions": [
-   {
-    "id": 253,
-    "account": "tylerdurden",
-    "tweet_id": "2129559190540828779",
-    "prediction_date": "2026-12-06T12:50:50+00:00",
-    "asset_or_metric": "BTC",
-    "prediction_type": "PRICE_TARGET",
-    "direction": "UP",
-    "target": 60000.0,
-    "target_low": null,
-    "target_high": null,
-    "deadline": null,
-    "time_horizon": "soon",
-    "conditions": null,
-    "status": "INVALIDATED",
-    "status_note": "Vom Autor zurückgenommen: https://x.com/tylerdurden/status/2135666288668332479",
-    "btc_price_when_prediction_made": 46627.4,
-    "evidence": "Do you have a plan incase Bitcoin goes straight back to $60k soon?",
-    "label": "BTC UP $60.000 (soon)",
-    "url": "https://x.com/tylerdurden/status/2129559190540828779"
-   },
    {
     "id": 295,
     "account": "timevalueofbtc",
@@ -916,30 +828,16 @@
     "evidence": "There is a huge cluster of coins at $47k cost basis and then another at $64k if you're looking for levels at which bitcoin will face resistance as longs look to get out unscathed.",
     "label": "BTC UP $64.000",
     "url": "https://x.com/timevalueofbtc/status/2133409634568565218"
-   },
-   {
-    "id": 313,
-    "account": "xapa03",
-    "tweet_id": "2135573016327422028",
-    "prediction_date": "2026-12-23T03:07:38+00:00",
-    "asset_or_metric": "BTC",
-    "prediction_type": "PRICE_TARGET",
-    "direction": "DOWN",
-    "target": 44000.0,
-    "target_low": null,
-    "target_high": null,
-    "deadline": null,
-    "time_horizon": null,
-    "conditions": null,
-    "status": "INVALIDATED",
-    "status_note": "Vom Autor zurückgenommen: https://x.com/xapa03/status/2135622809414250553",
-    "btc_price_when_prediction_made": 47180.0,
-    "evidence": "44k was the maximum, my first prediction was right, this pattern invalidated and bitcoin pumped to 49,5k",
-    "label": "BTC DOWN $44.000",
-    "url": "https://x.com/xapa03/status/2135573016327422028"
    }
   ],
   "thesis_changes": [
+   {
+    "account": "osint613",
+    "topic": "FED",
+    "from": "easing",
+    "to": "tightening",
+    "tweet_id": "2135992830904438974"
+   },
    {
     "account": "zerohedge",
     "topic": "LIQUIDITY",
@@ -963,334 +861,72 @@
    }
   ],
   "since_morning": {
-   "since": "2026-12-23T06:00:00+00:00",
-   "relevant_posts": 32,
+   "since": "2026-12-24T06:00:00+00:00",
+   "relevant_posts": 4,
    "consensus_shifts": [],
-   "new_predictions": 6,
+   "new_predictions": 0,
    "posts": [
     {
-     "account": "zerohedge",
-     "tweet_id": "2135910877219979748",
-     "timestamp": "2026-12-24T01:30:11+00:00",
-     "relevance": 63,
-     "summary": "\"Accelerating To A Cliff\": TS Lombard Sees One Last Risk-On Year Before The Fed, China And A Worker Shortage Collide With The AI Boom",
-     "categories": [
-      "FED",
-      "GEOPOLITICS"
-     ],
-     "url": "https://x.com/zerohedge/status/2135910877219979748"
-    },
-    {
-     "account": "killaxbt",
-     "tweet_id": "2135865254219530574",
-     "timestamp": "2026-12-23T22:28:53+00:00",
-     "relevance": 100,
-     "summary": "Unironically, $BTC is going to bottom almost precisely at the level where the IBIT ETF launched. Retail bought the entire move up, only for BlackRock to buy it all back -70%…",
-     "categories": [
-      "BITCOIN",
-      "BTC_ETF"
-     ],
-     "url": "https://x.com/killaxbt/status/2135865254219530574"
-    },
-    {
-     "account": "zerohedge",
-     "tweet_id": "2135842931118399586",
-     "timestamp": "2026-12-23T21:00:11+00:00",
-     "relevance": 83,
-     "summary": "Oil Drops, Tech Pops, Yields Chop On Trump Tumult, Macro Mélange As 'Santa Claus Rally' Starts",
-     "categories": [
-      "US_TREASURIES",
-      "ENERGY",
-      "EQUITIES",
-      "GEOPOLITICS"
-     ],
-     "url": "https://x.com/zerohedge/status/2135842931118399586"
-    },
-    {
-     "account": "timevalueofbtc",
-     "tweet_id": "2135819379510308998",
-     "timestamp": "2026-12-23T19:26:36+00:00",
-     "relevance": 100,
-     "summary": "I like math, and I like the coin. An excellent visit with my friend and astrophysicist @moneyordebt to discuss bitcoin's power law, from the absolute basics to whether it was…",
-     "categories": [
-      "BITCOIN",
-      "BTC_PRICE"
-     ],
-     "url": "https://x.com/timevalueofbtc/status/2135819379510308998"
-    },
-    {
-     "account": "osint613",
-     "tweet_id": "2135808250318815633",
-     "timestamp": "2026-12-23T18:42:22+00:00",
-     "relevance": 65,
-     "summary": "Baghdad has dispatched a delegation headed by Hadi al-Amiri to Tehran to obtain guarantees that Iraqi oil shipments will not be hit. The move follows drone strikes on 3 tankers…",
-     "categories": [
-      "ENERGY",
-      "WAR"
-     ],
-     "url": "https://x.com/osint613/status/2135808250318815633"
-    },
-    {
-     "account": "killaxbt",
-     "tweet_id": "2135800376158822442",
-     "timestamp": "2026-12-23T18:11:05+00:00",
+     "account": "tedpillows",
+     "tweet_id": "2136036546557948069",
+     "timestamp": "2026-12-24T09:49:32+00:00",
      "relevance": 84,
-     "summary": "Pretty much, large institutions have been accumulating since the 60K lows, which have been tested. Inevitably, once $BTC breaks out of this range, you already know exactly where…",
-     "categories": [
-      "BITCOIN",
-      "BTC_TECHNICAL"
-     ],
-     "url": "https://x.com/killaxbt/status/2135800376158822442"
-    },
-    {
-     "account": "osint613",
-     "tweet_id": "2135782587440169144",
-     "timestamp": "2026-12-23T17:00:24+00:00",
-     "relevance": 65,
-     "summary": "Drones have hit oil tankers in the Basra port area of southern Iraq on a regular basis in recent days. Today the attacks stopped Iraq from exporting any oil at all, an Iraqi…",
-     "categories": [
-      "ENERGY",
-      "GEOPOLITICS",
-      "WAR"
-     ],
-     "url": "https://x.com/osint613/status/2135782587440169144"
-    },
-    {
-     "account": "jameslavish",
-     "tweet_id": "2135771412011081890",
-     "timestamp": "2026-12-23T16:15:59+00:00",
-     "relevance": 84,
-     "summary": "As central bankers warn people to stock up on emergency cash at home, they literally risk causing a run on their own banks, especially smaller and community-based banks who would…",
-     "categories": [
-      "BANKING",
-      "EQUITIES",
-      "WAR"
-     ],
-     "url": "https://x.com/jameslavish/status/2135771412011081890"
-    },
-    {
-     "account": "zerohedge",
-     "tweet_id": "2135771206372483233",
-     "timestamp": "2026-12-23T16:15:10+00:00",
-     "relevance": 74,
-     "summary": "Is The Fed Fighting Yesterday's War? PIMCO Says The Next Inflation Surprise Is To The Downside",
-     "categories": [
-      "FED",
-      "INFLATION",
-      "WAR"
-     ],
-     "url": "https://x.com/zerohedge/status/2135771206372483233"
-    },
-    {
-     "account": "tedpillows",
-     "tweet_id": "2135767514907083027",
-     "timestamp": "2026-12-23T16:00:30+00:00",
-     "relevance": 100,
-     "summary": "There's now a 29% chance that the Fed will do 2 rate hikes next year. Today, both Core PCE and GDP data came in at a 3-year high. This means the Fed hikes have been unable to…",
-     "categories": [
-      "FED",
-      "INTEREST_RATES",
-      "INFLATION"
-     ],
-     "url": "https://x.com/tedpillows/status/2135767514907083027"
-    },
-    {
-     "account": "killaxbt",
-     "tweet_id": "2135765834010153294",
-     "timestamp": "2026-12-23T15:53:50+00:00",
-     "relevance": 76,
-     "summary": "$BTC's quarterly cycle ends next week. We tend to see a significant shift in direction or market momentum within the surrounding weekly window. The key is to assess the prevailing…",
-     "categories": [
-      "BITCOIN"
-     ],
-     "url": "https://x.com/killaxbt/status/2135765834010153294"
-    },
-    {
-     "account": "zerohedge",
-     "tweet_id": "2135755358182502597",
-     "timestamp": "2026-12-23T15:12:12+00:00",
-     "relevance": 67,
-     "summary": "Tungsten miner Almonty jumps as much as 14.6%, biggest move since April, on threat of China rare earth \"nuclear option\", which has sent the entire minerals sector surging",
-     "categories": [
-      "MINING",
-      "GEOPOLITICS"
-     ],
-     "url": "https://x.com/zerohedge/status/2135755358182502597"
-    },
-    {
-     "account": "tedpillows",
-     "tweet_id": "2135755138858156119",
-     "timestamp": "2026-12-23T15:11:20+00:00",
-     "relevance": 100,
-     "summary": "The ECB is stuck. Despite three rate hikes this year, inflation is still at 3.7% and the euro is down around 9% against the dollar. The euro is now heading for its worst year…",
-     "categories": [
-      "ECB",
-      "INTEREST_RATES",
-      "INFLATION",
-      "DXY"
-     ],
-     "url": "https://x.com/tedpillows/status/2135755138858156119"
-    },
-    {
-     "account": "zerohedge",
-     "tweet_id": "2135751075047039474",
-     "timestamp": "2026-12-23T14:55:11+00:00",
-     "relevance": 68,
-     "summary": "Anthropic Crashed Bitcoin With What It Wouldn't Say. It Then Sparked A Rally With 222 Notes That Still Don't Say It",
-     "categories": [
-      "BITCOIN"
-     ],
-     "url": "https://x.com/zerohedge/status/2135751075047039474"
-    },
-    {
-     "account": "zerohedge",
-     "tweet_id": "2135735972432101401",
-     "timestamp": "2026-12-23T13:55:10+00:00",
-     "relevance": 63,
-     "summary": "Hackers Hit Fidelity International As Cyberattack Wave Targets Very Systems Underpinning Wall Street",
-     "categories": [
-      "BTC_ETF",
-      "WAR"
-     ],
-     "url": "https://x.com/zerohedge/status/2135735972432101401"
-    },
-    {
-     "account": "tedpillows",
-     "tweet_id": "2135734222702735665",
-     "timestamp": "2026-12-23T13:48:13+00:00",
-     "relevance": 100,
-     "summary": "The Fed is projected to hike rates by 25 bps next month. This is bad.",
-     "categories": [
-      "FED",
-      "INTEREST_RATES"
-     ],
-     "url": "https://x.com/tedpillows/status/2135734222702735665"
-    },
-    {
-     "account": "zerohedge",
-     "tweet_id": "2135732618842845687",
-     "timestamp": "2026-12-23T13:41:50+00:00",
-     "relevance": 65,
-     "summary": "Core PCE highlights: Core PCE was the big deal: 3.4% YoY (3.41% unrounded) vs 3.3% expected, highest since November 2023 and the fourth monthly increase in a row, from 3.00% in…",
-     "categories": [
-      "INFLATION",
-      "ENERGY"
-     ],
-     "url": "https://x.com/zerohedge/status/2135732618842845687"
-    },
-    {
-     "account": "zerohedge",
-     "tweet_id": "2135732461896172006",
-     "timestamp": "2026-12-23T13:41:13+00:00",
-     "relevance": 65,
-     "summary": "Fed's Favorite Inflation Indicator Hits Fresh 3-Year High As Hotels, Lawyers & Airlines Eat The Gasoline Dividend",
-     "categories": [
-      "FED",
-      "INFLATION"
-     ],
-     "url": "https://x.com/zerohedge/status/2135732461896172006"
-    },
-    {
-     "account": "zerohedge",
-     "tweet_id": "2135728424161259930",
-     "timestamp": "2026-12-23T13:25:10+00:00",
-     "relevance": 76,
-     "summary": "Futures Edge Higher As Trump Dithers On Chip Curbs, Oil Slides Ahead Of PCE",
-     "categories": [
-      "INFLATION",
-      "ENERGY",
-      "GEOPOLITICS"
-     ],
-     "url": "https://x.com/zerohedge/status/2135728424161259930"
-    },
-    {
-     "account": "zerohedge",
-     "tweet_id": "2135726137191854121",
-     "timestamp": "2026-12-23T13:16:05+00:00",
-     "relevance": 77,
-     "summary": "Premarket movers: Mag 7 stocks are mostly higher with Nvidia leading gains as some AI-related stocks edge higher following Tuesday’s selloff (Nvidia (NVDA) +0.4%, Alphabet (GOOGL)…",
-     "categories": [
-      "ENERGY",
-      "EQUITIES",
-      "GEOPOLITICS",
-      "WAR"
-     ],
-     "url": "https://x.com/zerohedge/status/2135726137191854121"
-    },
-    {
-     "account": "killaxbt",
-     "tweet_id": "2135717810273980561",
-     "timestamp": "2026-12-23T12:43:00+00:00",
-     "relevance": 100,
-     "summary": "$BTC 50% of the wick has now been filled, which was anticipated given the imbalance left by last week's wick. We saw a nice push to the upside, followed by a test of the POI I had…",
-     "categories": [
-      "BITCOIN",
-      "LIQUIDITY"
-     ],
-     "url": "https://x.com/killaxbt/status/2135717810273980561"
-    },
-    {
-     "account": "tedpillows",
-     "tweet_id": "2135703351241158921",
-     "timestamp": "2026-12-23T11:45:33+00:00",
-     "relevance": 92,
-     "summary": "$BTC is hovering around $47,000. US stock futures are slightly up, while oil is down. Pre-market stock trading insights: ▫️Nasdaq futures is up 0.01% 🟠 ▫️S&P futures is up 0.13% 🟠",
+     "summary": "$BTC is back above $48,000. The key resistance is around $49K-$50K, but the only concern is weak spot demand. If spot demand picks up, Bitcoin could see a Santa rally here.",
      "categories": [
       "BITCOIN",
       "BTC_PRICE",
-      "ENERGY",
-      "EQUITIES"
+      "BTC_TECHNICAL"
      ],
-     "url": "https://x.com/tedpillows/status/2135703351241158921"
+     "url": "https://x.com/tedpillows/status/2136036546557948069"
     },
     {
-     "account": "xapa03",
-     "tweet_id": "2135693316666609907",
-     "timestamp": "2026-12-23T11:05:40+00:00",
-     "relevance": 84,
-     "summary": "Two models. Two different constructions. One Bitcoin cycle. ⬜ EQM with Maturity 🟧 @therealplanc's P2V model They were built independently, and they describe the same reality. From…",
+     "account": "osint613",
+     "tweet_id": "2136034122636144752",
+     "timestamp": "2026-12-24T09:39:55+00:00",
+     "relevance": 79,
+     "summary": "Turkish Defense Ministry: Ankara has started giving up ownership of its Russian-made S-400 air defense systems. Turkey is negotiating with Washington at the same time on three…",
      "categories": [
-      "BITCOIN",
-      "BTC_TECHNICAL",
-      "DXY"
+      "FED",
+      "GEOPOLITICS"
      ],
-     "url": "https://x.com/btcanalytica/status/2135693316666609907"
+     "url": "https://x.com/osint613/status/2136034122636144752"
     },
     {
-     "account": "tedpillows",
-     "tweet_id": "2135688482773512683",
-     "timestamp": "2026-12-23T10:46:28+00:00",
-     "relevance": 64,
-     "summary": "Oil drops below $82 as Trump says there's no immediate plan for new military action against Iran.",
+     "account": "osint613",
+     "tweet_id": "2136021370987282626",
+     "timestamp": "2026-12-24T08:49:14+00:00",
+     "relevance": 72,
+     "summary": "Iran's government is drafting its budget for the next fiscal year on the assumption it will earn zero from oil. Monthly energy export revenue stood at $4 billion before the war.…",
      "categories": [
       "ENERGY",
       "GEOPOLITICS",
       "WAR"
      ],
-     "url": "https://x.com/tedpillows/status/2135688482773512683"
+     "url": "https://x.com/osint613/status/2136021370987282626"
     },
     {
-     "account": "nolimitgains",
-     "tweet_id": "2135681241135333573",
-     "timestamp": "2026-12-23T10:17:41+00:00",
-     "relevance": 62,
-     "summary": "BREAKING: Australia is taking key government portals offline until January 4 to block cyberattacks, per ASIC and the ATO. The corporate regulator ASIC shut its company registers…",
+     "account": "osint613",
+     "tweet_id": "2135992830904438974",
+     "timestamp": "2026-12-24T06:55:50+00:00",
+     "relevance": 70,
+     "summary": "President Trump ranks the Federal Reserve above China as the biggest problem facing the U.S. His target is the Fed's interest rate hikes.",
      "categories": [
-      "WAR",
-      "REGULATION"
+      "FED",
+      "INTEREST_RATES",
+      "GEOPOLITICS"
      ],
-     "url": "https://x.com/nolimitgains/status/2135681241135333573"
+     "url": "https://x.com/osint613/status/2135992830904438974"
     }
    ]
   },
   "stats": {
-   "posts_new": 82,
-   "posts_relevant": 6,
-   "predictions_new": 1,
+   "posts_new": 52,
+   "posts_relevant": 4,
+   "predictions_new": 0,
    "predictions_updated": 0,
-   "invalidated": 1,
-   "posts_analysed": 83,
-   "evaluated": 1
+   "invalidated": 0,
+   "posts_analysed": 55,
+   "evaluated": 0
   }
  }
 }
