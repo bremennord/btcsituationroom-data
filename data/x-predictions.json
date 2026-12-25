@@ -1,7 +1,86 @@
 {
- "generated_at": "2026-12-24T17:03:56.519118+00:00",
- "btc_price": 49574.6,
+ "generated_at": "2026-12-25T05:08:28.130499+00:00",
+ "btc_price": 49491.2,
  "predictions": [
+  {
+   "id": 325,
+   "account": "xapa03",
+   "tweet_id": "2136311648000582073",
+   "prediction_date": "2026-12-25T04:02:42+00:00",
+   "asset_or_metric": "BTC",
+   "prediction_type": "DIRECTION",
+   "direction": "DOWN",
+   "target": null,
+   "target_low": null,
+   "target_high": null,
+   "deadline": "2026-12-25T22:02:42+00:00",
+   "time_horizon": "today",
+   "conditions": null,
+   "status": "OPEN",
+   "status_note": null,
+   "btc_price_when_prediction_made": 49322.0,
+   "evidence": "By today afternoon the next timeframe will join the overheated zone, the last time that happened, Bitcoin dumped from that point.",
+   "label": "BTC DOWN (today)",
+   "url": "https://x.com/xapa03/status/2136311648000582073",
+   "verifiable": true,
+   "resolved_at": null,
+   "updated_by": null,
+   "updates": 324,
+   "change_type": "TARGET_CHANGED,TIMEFRAME_CHANGED"
+  },
+  {
+   "id": 324,
+   "account": "xapa03",
+   "tweet_id": "2136310196376854634",
+   "prediction_date": "2026-12-25T03:56:56+00:00",
+   "asset_or_metric": "BTC",
+   "prediction_type": "PRICE_TARGET",
+   "direction": "DOWN",
+   "target": 45500.0,
+   "target_low": null,
+   "target_high": null,
+   "deadline": null,
+   "time_horizon": null,
+   "conditions": "if this plays out",
+   "status": "UPDATED",
+   "status_note": "BTC DOWN $45.500 → BTC DOWN (today)",
+   "btc_price_when_prediction_made": 49322.0,
+   "evidence": "I’m not fully convinced yet, but if this plays out, Bitcoin shouldn’t drop below (currently) $45,500 and should continue its upward trend.",
+   "label": "BTC DOWN $45.500",
+   "url": "https://x.com/xapa03/status/2136310196376854634",
+   "verifiable": true,
+   "resolved_at": "2026-12-25T04:02:42+00:00",
+   "distance_to_target_pct": -8.1,
+   "updated_by": 325,
+   "updates": 322,
+   "change_type": "TARGET_CHANGED,TIMEFRAME_CHANGED"
+  },
+  {
+   "id": 323,
+   "account": "timevalueofbtc",
+   "tweet_id": "2136219406598565968",
+   "prediction_date": "2026-12-24T21:56:10+00:00",
+   "asset_or_metric": "FED_FUNDS",
+   "prediction_type": "RATE_FORECAST",
+   "direction": "HIKE",
+   "target": null,
+   "target_low": null,
+   "target_high": null,
+   "deadline": null,
+   "time_horizon": null,
+   "conditions": null,
+   "status": "OPEN",
+   "status_note": null,
+   "btc_price_when_prediction_made": 49183.0,
+   "evidence": "One or more will force the Fed to stop hikes.",
+   "label": "FED_FUNDS HIKE",
+   "url": "https://x.com/timevalueofbtc/status/2136219406598565968",
+   "verifiable": true,
+   "resolved_at": null,
+   "updated_by": null,
+   "updates": 285,
+   "change_type": "TIMEFRAME_CHANGED"
+  },
   {
    "id": 321,
    "account": "xapa03",
@@ -16,15 +95,15 @@
    "deadline": null,
    "time_horizon": "vor dem nächsten Ziel",
    "conditions": "If Bitcoin manages to break the trendline and isn’t rejected again",
-   "status": "OPEN",
-   "status_note": null,
+   "status": "INVALIDATED",
+   "status_note": "Vom Autor zurückgenommen: https://x.com/xapa03/status/2136310196376854634",
    "btc_price_when_prediction_made": 49758.9,
    "evidence": "If Bitcoin manages to break the trendline and isn’t rejected again, the maximum target marked on the second chart is $50,900 up to a max of $54,000 before a small pullback.",
    "label": "BTC UP $50.900 (vor dem nächsten Ziel)",
    "url": "https://x.com/xapa03/status/2136108266161598496",
    "verifiable": true,
-   "resolved_at": null,
-   "distance_to_target_pct": 2.7,
+   "resolved_at": "2026-12-25T03:56:56+00:00",
+   "distance_to_target_pct": 2.8,
    "updated_by": null,
    "updates": null,
    "change_type": null
@@ -43,18 +122,18 @@
    "deadline": null,
    "time_horizon": null,
    "conditions": "If Bitcoin manages to break the trendline and isn’t rejected again",
-   "status": "OPEN",
-   "status_note": null,
+   "status": "UPDATED",
+   "status_note": "BTC UP $54.000 → BTC DOWN $45.500",
    "btc_price_when_prediction_made": 49758.9,
    "evidence": "If Bitcoin manages to break the trendline and isn’t rejected again, the maximum target marked on the second chart is $50,900 up to a max of $54,000 before a small pullback.",
    "label": "BTC UP $54.000",
    "url": "https://x.com/xapa03/status/2136108266161598496",
    "verifiable": true,
-   "resolved_at": null,
-   "distance_to_target_pct": 8.9,
-   "updated_by": null,
+   "resolved_at": "2026-12-25T03:56:56+00:00",
+   "distance_to_target_pct": 9.1,
+   "updated_by": 324,
    "updates": null,
-   "change_type": null
+   "change_type": "DIRECTION_FLIP,TARGET_CHANGED,CONDITION_CHANGED"
   },
   {
    "id": 320,
@@ -78,7 +157,7 @@
    "url": "https://x.com/timevalueofbtc/status/2135819379510308998",
    "verifiable": true,
    "resolved_at": null,
-   "distance_to_target_pct": 505.1,
+   "distance_to_target_pct": 506.2,
    "updated_by": null,
    "updates": null,
    "change_type": null
@@ -183,7 +262,7 @@
    "url": "https://x.com/tedpillows/status/2135675655413215681",
    "verifiable": true,
    "resolved_at": "2026-12-24T17:01:58.301081+00:00",
-   "distance_to_target_pct": -0.2,
+   "distance_to_target_pct": 0.0,
    "updated_by": null,
    "updates": null,
    "change_type": null
@@ -210,7 +289,7 @@
    "url": "https://x.com/tedpillows/status/2135675655413215681",
    "verifiable": true,
    "resolved_at": "2026-12-24T05:01:57.431147+00:00",
-   "distance_to_target_pct": -5.2,
+   "distance_to_target_pct": -5.0,
    "updated_by": null,
    "updates": null,
    "change_type": null
@@ -237,7 +316,7 @@
    "url": "https://x.com/nolimitgains/status/2135585244354867549",
    "verifiable": true,
    "resolved_at": null,
-   "distance_to_target_pct": 10.9,
+   "distance_to_target_pct": 11.1,
    "updated_by": null,
    "updates": 310,
    "change_type": "CONDITION_CHANGED"
@@ -264,7 +343,7 @@
    "url": "https://x.com/xapa03/status/2135573016327422028",
    "verifiable": true,
    "resolved_at": "2026-12-23T06:25:30+00:00",
-   "distance_to_target_pct": -11.2,
+   "distance_to_target_pct": -11.1,
    "updated_by": null,
    "updates": null,
    "change_type": null
@@ -317,7 +396,7 @@
    "url": "https://x.com/xapa03/status/2135384021840564495",
    "verifiable": true,
    "resolved_at": "2026-12-23T03:04:53+00:00",
-   "distance_to_target_pct": 0.9,
+   "distance_to_target_pct": 1.0,
    "updated_by": null,
    "updates": null,
    "change_type": null
@@ -344,7 +423,7 @@
    "url": "https://x.com/nolimitgains/status/2135252758060011923",
    "verifiable": true,
    "resolved_at": "2026-12-23T03:56:14+00:00",
-   "distance_to_target_pct": 10.9,
+   "distance_to_target_pct": 11.1,
    "updated_by": 314,
    "updates": 287,
    "change_type": "CONDITION_CHANGED"
@@ -397,7 +476,7 @@
    "url": "https://x.com/tedpillows/status/2135054341140533543",
    "verifiable": true,
    "resolved_at": "2026-12-22T11:03:12.566603+00:00",
-   "distance_to_target_pct": -9.2,
+   "distance_to_target_pct": -9.1,
    "updated_by": null,
    "updates": 305,
    "change_type": "CONDITION_CHANGED"
@@ -424,7 +503,7 @@
    "url": "https://x.com/killaxbt/status/2135029021574610989",
    "verifiable": true,
    "resolved_at": null,
-   "distance_to_target_pct": -12.3,
+   "distance_to_target_pct": -12.1,
    "updated_by": null,
    "updates": 279,
    "change_type": "DIRECTION_FLIP,TARGET_CHANGED,TIMEFRAME_CHANGED,CONDITION_CHANGED"
@@ -451,7 +530,7 @@
    "url": "https://x.com/tedpillows/status/2134952692565135811",
    "verifiable": true,
    "resolved_at": "2026-12-21T16:46:36+00:00",
-   "distance_to_target_pct": -8.2,
+   "distance_to_target_pct": -8.1,
    "updated_by": 308,
    "updates": 301,
    "change_type": "CONDITION_CHANGED"
@@ -478,7 +557,7 @@
    "url": "https://x.com/tedpillows/status/2134952692565135811",
    "verifiable": true,
    "resolved_at": "2026-12-23T05:02:06.373247+00:00",
-   "distance_to_target_pct": -8.7,
+   "distance_to_target_pct": -8.6,
    "updated_by": null,
    "updates": 263,
    "change_type": "TARGET_CHANGED"
@@ -505,7 +584,7 @@
    "url": "https://x.com/xapa03/status/2134649164445454717",
    "verifiable": true,
    "resolved_at": "2026-12-20T14:50:46+00:00",
-   "distance_to_target_pct": -6.6,
+   "distance_to_target_pct": -6.4,
    "updated_by": null,
    "updates": 299,
    "change_type": "TARGET_CHANGED,CONDITION_CHANGED"
@@ -532,7 +611,7 @@
    "url": "https://x.com/xapa03/status/2134649164445454717",
    "verifiable": true,
    "resolved_at": "2026-12-20T15:06:10+00:00",
-   "distance_to_target_pct": -3.2,
+   "distance_to_target_pct": -3.0,
    "updated_by": null,
    "updates": 290,
    "change_type": "CONDITION_CHANGED"
@@ -559,7 +638,7 @@
    "url": "https://x.com/xapa03/status/2134649164445454717",
    "verifiable": true,
    "resolved_at": "2026-12-22T14:36:38+00:00",
-   "distance_to_target_pct": -11.2,
+   "distance_to_target_pct": -11.1,
    "updated_by": null,
    "updates": null,
    "change_type": null
@@ -586,7 +665,7 @@
    "url": "https://x.com/tedpillows/status/2134602119038808292",
    "verifiable": true,
    "resolved_at": "2026-12-21T10:02:42+00:00",
-   "distance_to_target_pct": 0.9,
+   "distance_to_target_pct": 1.0,
    "updated_by": 305,
    "updates": 300,
    "change_type": "TARGET_CHANGED,CONDITION_CHANGED"
@@ -613,7 +692,7 @@
    "url": "https://x.com/tedpillows/status/2134301575434899492",
    "verifiable": true,
    "resolved_at": "2026-12-20T10:49:38+00:00",
-   "distance_to_target_pct": -15.3,
+   "distance_to_target_pct": -15.1,
    "updated_by": 301,
    "updates": 266,
    "change_type": "DIRECTION_FLIP,TARGET_CHANGED,CONDITION_CHANGED"
@@ -640,7 +719,7 @@
    "url": "https://x.com/xapa03/status/2134209664489517519",
    "verifiable": true,
    "resolved_at": "2026-12-20T13:56:35+00:00",
-   "distance_to_target_pct": 2.9,
+   "distance_to_target_pct": 3.0,
    "updated_by": 302,
    "updates": 291,
    "change_type": "TARGET_CHANGED,CONDITION_CHANGED"
@@ -667,7 +746,7 @@
    "url": "https://x.com/danheld/status/2133946252329140300",
    "verifiable": true,
    "resolved_at": "2026-12-22T11:03:12.566603+00:00",
-   "distance_to_target_pct": -10.4,
+   "distance_to_target_pct": -10.2,
    "updated_by": null,
    "updates": null,
    "change_type": null
@@ -694,7 +773,7 @@
    "url": "https://x.com/killaxbt/status/2133693630099452068",
    "verifiable": true,
    "resolved_at": "2026-12-18T13:01:19+00:00",
-   "distance_to_target_pct": 21.0,
+   "distance_to_target_pct": 21.2,
    "updated_by": null,
    "updates": 296,
    "change_type": "TARGET_CHANGED"
@@ -721,7 +800,7 @@
    "url": "https://x.com/killaxbt/status/2133536125306236950",
    "verifiable": true,
    "resolved_at": "2026-12-17T22:39:38+00:00",
-   "distance_to_target_pct": -0.2,
+   "distance_to_target_pct": 0.0,
    "updated_by": 297,
    "updates": 292,
    "change_type": "TARGET_CHANGED"
@@ -748,7 +827,7 @@
    "url": "https://x.com/timevalueofbtc/status/2133409634568565218",
    "verifiable": true,
    "resolved_at": "2026-12-22T11:03:12.566603+00:00",
-   "distance_to_target_pct": -5.2,
+   "distance_to_target_pct": -5.0,
    "updated_by": null,
    "updates": null,
    "change_type": null
@@ -775,7 +854,7 @@
    "url": "https://x.com/timevalueofbtc/status/2133409634568565218",
    "verifiable": true,
    "resolved_at": "2026-12-23T19:26:36+00:00",
-   "distance_to_target_pct": 29.1,
+   "distance_to_target_pct": 29.3,
    "updated_by": null,
    "updates": null,
    "change_type": null
@@ -828,7 +907,7 @@
    "url": "https://x.com/killaxbt/status/2133200482718138712",
    "verifiable": true,
    "resolved_at": "2026-12-17T12:13:46+00:00",
-   "distance_to_target_pct": -17.3,
+   "distance_to_target_pct": -17.2,
    "updated_by": 296,
    "updates": 288,
    "change_type": "DIRECTION_FLIP,TARGET_CHANGED"
@@ -855,7 +934,7 @@
    "url": "https://x.com/xapa03/status/2133158408841056260",
    "verifiable": true,
    "resolved_at": "2026-12-19T08:50:10+00:00",
-   "distance_to_target_pct": -2.2,
+   "distance_to_target_pct": -2.0,
    "updated_by": 299,
    "updates": null,
    "change_type": "TARGET_CHANGED"
@@ -882,7 +961,7 @@
    "url": "https://x.com/xapa03/status/2132755414261617104",
    "verifiable": true,
    "resolved_at": "2026-12-20T13:56:35+00:00",
-   "distance_to_target_pct": -2.2,
+   "distance_to_target_pct": -2.0,
    "updated_by": 303,
    "updates": 280,
    "change_type": "CONDITION_CHANGED"
@@ -935,7 +1014,7 @@
    "url": "https://x.com/killaxbt/status/2132490544966504878",
    "verifiable": true,
    "resolved_at": "2026-12-16T14:00:02+00:00",
-   "distance_to_target_pct": 26.1,
+   "distance_to_target_pct": 26.3,
    "updated_by": 292,
    "updates": 286,
    "change_type": "DIRECTION_FLIP,TARGET_CHANGED"
@@ -962,7 +1041,7 @@
    "url": "https://x.com/nolimitgains/status/2132444422029619230",
    "verifiable": true,
    "resolved_at": "2026-12-22T05:55:03+00:00",
-   "distance_to_target_pct": 152.1,
+   "distance_to_target_pct": 152.6,
    "updated_by": 310,
    "updates": 281,
    "change_type": "TARGET_CHANGED,TIMEFRAME_CHANGED"
@@ -989,7 +1068,7 @@
    "url": "https://x.com/killaxbt/status/2132205278707765694",
    "verifiable": true,
    "resolved_at": "2026-12-14T14:59:00+00:00",
-   "distance_to_target_pct": -19.3,
+   "distance_to_target_pct": -19.2,
    "updated_by": 288,
    "updates": 284,
    "change_type": "DIRECTION_FLIP,TARGET_CHANGED"
@@ -1008,15 +1087,15 @@
    "deadline": "2027-01-31T23:59:59+00:00",
    "time_horizon": "in January",
    "conditions": null,
-   "status": "OPEN",
-   "status_note": null,
+   "status": "UPDATED",
+   "status_note": "FED_FUNDS HIKE (in January) → FED_FUNDS HIKE",
    "btc_price_when_prediction_made": 47570.5,
    "evidence": "Fed is probably going to hike again in January, AND has started supporting the repo markets & buying T-bills.",
    "label": "FED_FUNDS HIKE (in January)",
    "url": "https://x.com/timevalueofbtc/status/2132153196332380255",
    "verifiable": true,
-   "resolved_at": null,
-   "updated_by": null,
+   "resolved_at": "2026-12-24T21:56:10+00:00",
+   "updated_by": 323,
    "updates": 241,
    "change_type": "TIMEFRAME_CHANGED"
   },
@@ -1042,7 +1121,7 @@
    "url": "https://x.com/killaxbt/status/2132134858772136283",
    "verifiable": true,
    "resolved_at": "2026-12-13T20:05:27+00:00",
-   "distance_to_target_pct": -1.8,
+   "distance_to_target_pct": -1.6,
    "updated_by": 286,
    "updates": 283,
    "change_type": "DIRECTION_FLIP,TARGET_CHANGED"
@@ -1069,7 +1148,7 @@
    "url": "https://x.com/killaxbt/status/2132098300404773113",
    "verifiable": true,
    "resolved_at": "2026-12-13T15:25:38+00:00",
-   "distance_to_target_pct": 222.7,
+   "distance_to_target_pct": 223.3,
    "updated_by": 284,
    "updates": 282,
    "change_type": "TARGET_CHANGED,CONDITION_CHANGED"
@@ -1096,7 +1175,7 @@
    "url": "https://x.com/killaxbt/status/2131732165658583290",
    "verifiable": true,
    "resolved_at": "2026-12-13T13:00:21+00:00",
-   "distance_to_target_pct": -1.2,
+   "distance_to_target_pct": -1.0,
    "updated_by": 283,
    "updates": null,
    "change_type": "TARGET_CHANGED"
@@ -1123,7 +1202,7 @@
    "url": "https://x.com/nolimitgains/status/2131658591178244551",
    "verifiable": true,
    "resolved_at": "2026-12-14T11:55:43+00:00",
-   "distance_to_target_pct": 10.9,
+   "distance_to_target_pct": 11.1,
    "updated_by": 287,
    "updates": 257,
    "change_type": "TARGET_CHANGED,TIMEFRAME_CHANGED"
@@ -1150,7 +1229,7 @@
    "url": "https://x.com/xapa03/status/2131452496057151933",
    "verifiable": true,
    "resolved_at": "2026-12-15T08:31:30+00:00",
-   "distance_to_target_pct": -2.2,
+   "distance_to_target_pct": -2.0,
    "updated_by": 290,
    "updates": null,
    "change_type": "TIMEFRAME_CHANGED"
@@ -1177,7 +1256,7 @@
    "url": "https://x.com/killaxbt/status/2131387291448795561",
    "verifiable": true,
    "resolved_at": "2026-12-21T15:06:00+00:00",
-   "distance_to_target_pct": -1.6,
+   "distance_to_target_pct": -1.4,
    "updated_by": 307,
    "updates": 278,
    "change_type": "DIRECTION_FLIP,TARGET_CHANGED,TIMEFRAME_CHANGED,CONDITION_CHANGED"
@@ -1204,7 +1283,7 @@
    "url": "https://x.com/killaxbt/status/2131095861203435747",
    "verifiable": true,
    "resolved_at": "2026-12-11T13:55:04+00:00",
-   "distance_to_target_pct": 0.9,
+   "distance_to_target_pct": 1.0,
    "updated_by": 279,
    "updates": 277,
    "change_type": "CONDITION_CHANGED"
@@ -1231,7 +1310,7 @@
    "url": "https://x.com/killaxbt/status/2131043415185916408",
    "verifiable": true,
    "resolved_at": "2026-12-10T18:37:01+00:00",
-   "distance_to_target_pct": -19.3,
+   "distance_to_target_pct": -19.2,
    "updated_by": 278,
    "updates": 276,
    "change_type": "DIRECTION_FLIP,TARGET_CHANGED"
@@ -1258,7 +1337,7 @@
    "url": "https://x.com/killaxbt/status/2131003368315175384",
    "verifiable": true,
    "resolved_at": "2026-12-10T15:08:37+00:00",
-   "distance_to_target_pct": -3.2,
+   "distance_to_target_pct": -3.0,
    "updated_by": 277,
    "updates": 274,
    "change_type": "DIRECTION_FLIP,TARGET_CHANGED"
@@ -1285,7 +1364,7 @@
    "url": "https://x.com/xapa03/status/2130955799132262496",
    "verifiable": true,
    "resolved_at": "2026-12-11T18:14:10+00:00",
-   "distance_to_target_pct": -2.2,
+   "distance_to_target_pct": -2.0,
    "updated_by": null,
    "updates": null,
    "change_type": null
@@ -1312,7 +1391,7 @@
    "url": "https://x.com/killaxbt/status/2130843827543892169",
    "verifiable": true,
    "resolved_at": "2026-12-10T12:29:29+00:00",
-   "distance_to_target_pct": -1.6,
+   "distance_to_target_pct": -1.4,
    "updated_by": 276,
    "updates": 273,
    "change_type": "CONDITION_CHANGED"
@@ -1339,7 +1418,7 @@
    "url": "https://x.com/killaxbt/status/2130694561844371610",
    "verifiable": true,
    "resolved_at": "2026-12-10T01:55:32+00:00",
-   "distance_to_target_pct": -3.2,
+   "distance_to_target_pct": -3.0,
    "updated_by": 274,
    "updates": 271,
    "change_type": "CONDITION_CHANGED"
@@ -1366,7 +1445,7 @@
    "url": "https://x.com/xapa03/status/2130665032224514486",
    "verifiable": true,
    "resolved_at": "2026-12-09T20:57:52+00:00",
-   "distance_to_target_pct": 5.9,
+   "distance_to_target_pct": 6.1,
    "updated_by": null,
    "updates": null,
    "change_type": null
@@ -1393,7 +1472,7 @@
    "url": "https://x.com/killaxbt/status/2130647711464489341",
    "verifiable": true,
    "resolved_at": "2026-12-09T16:02:24+00:00",
-   "distance_to_target_pct": -1.6,
+   "distance_to_target_pct": -1.4,
    "updated_by": 273,
    "updates": 269,
    "change_type": "CONDITION_CHANGED"
@@ -1420,7 +1499,7 @@
    "url": "https://x.com/xapa03/status/2130582782824812798",
    "verifiable": true,
    "resolved_at": "2026-12-10T09:20:28+00:00",
-   "distance_to_target_pct": 3.9,
+   "distance_to_target_pct": 4.1,
    "updated_by": null,
    "updates": null,
    "change_type": null
@@ -1447,7 +1526,7 @@
    "url": "https://x.com/xapa03/status/2130343024781873506",
    "verifiable": true,
    "resolved_at": "2026-12-09T08:38:14+00:00",
-   "distance_to_target_pct": 65.4,
+   "distance_to_target_pct": 65.7,
    "updated_by": null,
    "updates": 259,
    "change_type": "DIRECTION_FLIP,TARGET_CHANGED,TIMEFRAME_CHANGED"
@@ -1474,7 +1553,7 @@
    "url": "https://x.com/killaxbt/status/2130266317957583234",
    "verifiable": true,
    "resolved_at": "2026-12-09T12:56:14+00:00",
-   "distance_to_target_pct": 0.9,
+   "distance_to_target_pct": 1.0,
    "updated_by": 271,
    "updates": 264,
    "change_type": "CONDITION_CHANGED"
@@ -1501,7 +1580,7 @@
    "url": "https://x.com/xapa03/status/2130224737041195181",
    "verifiable": true,
    "resolved_at": "2026-12-08T15:57:31+00:00",
-   "distance_to_target_pct": -17.5,
+   "distance_to_target_pct": -17.4,
    "updated_by": null,
    "updates": 258,
    "change_type": "CONDITION_CHANGED"
@@ -1581,7 +1660,7 @@
    "url": "https://x.com/killaxbt/status/2130022007878435242",
    "verifiable": true,
    "resolved_at": "2026-12-08T11:40:43+00:00",
-   "distance_to_target_pct": 154.2,
+   "distance_to_target_pct": 154.6,
    "updated_by": 269,
    "updates": 261,
    "change_type": "TARGET_CHANGED"
@@ -1608,7 +1687,7 @@
    "url": "https://x.com/tedpillows/status/2129873419340481016",
    "verifiable": true,
    "resolved_at": "2026-12-08T08:48:30+00:00",
-   "distance_to_target_pct": -0.2,
+   "distance_to_target_pct": 0.0,
    "updated_by": 266,
    "updates": 255,
    "change_type": "DIRECTION_FLIP,TARGET_CHANGED,TIMEFRAME_CHANGED"
@@ -1635,7 +1714,7 @@
    "url": "https://x.com/tedpillows/status/2129873419340481016",
    "verifiable": true,
    "resolved_at": "2026-12-21T10:02:42+00:00",
-   "distance_to_target_pct": -13.3,
+   "distance_to_target_pct": -13.1,
    "updated_by": 306,
    "updates": null,
    "change_type": "TARGET_CHANGED"
@@ -1662,7 +1741,7 @@
    "url": "https://x.com/nolimitgains/status/2129802317662666780",
    "verifiable": true,
    "resolved_at": "2026-12-12T07:53:07+00:00",
-   "distance_to_target_pct": 101.7,
+   "distance_to_target_pct": 102.1,
    "updated_by": 281,
    "updates": 254,
    "change_type": "TARGET_CHANGED,TIMEFRAME_CHANGED"
@@ -1715,7 +1794,7 @@
    "url": "https://x.com/tedpillows/status/2129588329419002078",
    "verifiable": true,
    "resolved_at": "2026-12-07T09:39:28+00:00",
-   "distance_to_target_pct": 3.9,
+   "distance_to_target_pct": 4.1,
    "updated_by": 262,
    "updates": 251,
    "change_type": "TARGET_CHANGED"
@@ -1742,7 +1821,7 @@
    "url": "https://x.com/tedpillows/status/2129588329419002078",
    "verifiable": true,
    "resolved_at": "2026-12-22T11:03:12.566603+00:00",
-   "distance_to_target_pct": -14.3,
+   "distance_to_target_pct": -14.1,
    "updated_by": null,
    "updates": 252,
    "change_type": "TARGET_CHANGED"
@@ -1769,7 +1848,7 @@
    "url": "https://x.com/nolimitgains/status/2129559522905608603",
    "verifiable": true,
    "resolved_at": "2026-12-07T04:56:57+00:00",
-   "distance_to_target_pct": 10.9,
+   "distance_to_target_pct": 11.1,
    "updated_by": 257,
    "updates": null,
    "change_type": "TARGET_CHANGED,TIMEFRAME_CHANGED"
@@ -1796,7 +1875,7 @@
    "url": "https://x.com/tylerdurden/status/2129559190540828779",
    "verifiable": true,
    "resolved_at": "2026-12-23T09:18:16+00:00",
-   "distance_to_target_pct": 21.0,
+   "distance_to_target_pct": 21.2,
    "updated_by": null,
    "updates": null,
    "change_type": null
@@ -1823,7 +1902,7 @@
    "url": "https://x.com/killaxbt/status/2129549055680262623",
    "verifiable": true,
    "resolved_at": "2026-12-06T17:48:48+00:00",
-   "distance_to_target_pct": -29.4,
+   "distance_to_target_pct": -29.3,
    "updated_by": null,
    "updates": 248,
    "change_type": "DIRECTION_FLIP,TARGET_CHANGED,CONDITION_CHANGED"
@@ -1850,7 +1929,7 @@
    "url": "https://x.com/xapa03/status/2129525907312230553",
    "verifiable": true,
    "resolved_at": "2026-12-08T08:55:29+00:00",
-   "distance_to_target_pct": -19.3,
+   "distance_to_target_pct": -19.2,
    "updated_by": 267,
    "updates": 243,
    "change_type": "CONDITION_CHANGED"
@@ -1877,7 +1956,7 @@
    "url": "https://x.com/xapa03/status/2129525907312230553",
    "verifiable": true,
    "resolved_at": "2026-12-08T16:45:31+00:00",
-   "distance_to_target_pct": -23.3,
+   "distance_to_target_pct": -23.2,
    "updated_by": 268,
    "updates": null,
    "change_type": "DIRECTION_FLIP,TARGET_CHANGED,TIMEFRAME_CHANGED"
@@ -1904,7 +1983,7 @@
    "url": "https://x.com/tedpillows/status/2129269419809308970",
    "verifiable": true,
    "resolved_at": "2026-12-06T14:46:38+00:00",
-   "distance_to_target_pct": -25.4,
+   "distance_to_target_pct": -25.2,
    "updated_by": 255,
    "updates": 250,
    "change_type": "DIRECTION_FLIP,TARGET_CHANGED,TIMEFRAME_CHANGED,CONDITION_CHANGED"
@@ -1931,7 +2010,7 @@
    "url": "https://x.com/tedpillows/status/2129269419809308970",
    "verifiable": true,
    "resolved_at": "2026-12-06T14:46:38+00:00",
-   "distance_to_target_pct": -19.3,
+   "distance_to_target_pct": -19.2,
    "updated_by": 256,
    "updates": null,
    "change_type": "TARGET_CHANGED"
@@ -1958,7 +2037,7 @@
    "url": "https://x.com/killaxbt/status/2129226980486762708",
    "verifiable": true,
    "resolved_at": "2026-12-06T12:10:34+00:00",
-   "distance_to_target_pct": 25.1,
+   "distance_to_target_pct": 25.3,
    "updated_by": 260,
    "updates": null,
    "change_type": "DIRECTION_FLIP,TARGET_CHANGED,CONDITION_CHANGED"
@@ -1985,7 +2064,7 @@
    "url": "https://x.com/killaxbt/status/2129226980486762708",
    "verifiable": true,
    "resolved_at": "2026-12-06T20:41:17+00:00",
-   "distance_to_target_pct": 154.2,
+   "distance_to_target_pct": 154.6,
    "updated_by": 261,
    "updates": null,
    "change_type": "TARGET_CHANGED,TIMEFRAME_CHANGED"
@@ -2012,7 +2091,7 @@
    "url": "https://x.com/nolimitgains/status/2129218846389379248",
    "verifiable": true,
    "resolved_at": "2026-12-22T11:03:12.566603+00:00",
-   "distance_to_target_pct": 10.9,
+   "distance_to_target_pct": 11.1,
    "updated_by": null,
    "updates": 245,
    "change_type": "TARGET_CHANGED"
@@ -2039,7 +2118,7 @@
    "url": "https://x.com/tedpillows/status/2129162098374762821",
    "verifiable": true,
    "resolved_at": "2026-12-05T17:39:24+00:00",
-   "distance_to_target_pct": -15.3,
+   "distance_to_target_pct": -15.1,
    "updated_by": 251,
    "updates": 240,
    "change_type": "TARGET_CHANGED,TIMEFRAME_CHANGED"
@@ -2066,7 +2145,7 @@
    "url": "https://x.com/nolimitgains/status/2129145761296236948",
    "verifiable": true,
    "resolved_at": "2026-12-05T14:18:26+00:00",
-   "distance_to_target_pct": 142.1,
+   "distance_to_target_pct": 142.5,
    "updated_by": 247,
    "updates": 242,
    "change_type": "TARGET_CHANGED"
@@ -2093,7 +2172,7 @@
    "url": "https://x.com/nolimitgains/status/2129145761296236948",
    "verifiable": true,
    "resolved_at": null,
-   "distance_to_target_pct": 505.1,
+   "distance_to_target_pct": 506.2,
    "updated_by": null,
    "updates": null,
    "change_type": null
@@ -2120,7 +2199,7 @@
    "url": "https://x.com/xapa03/status/2129133237247324337",
    "verifiable": true,
    "resolved_at": "2026-12-06T10:38:35+00:00",
-   "distance_to_target_pct": 263.1,
+   "distance_to_target_pct": 263.7,
    "updated_by": 258,
    "updates": 235,
    "change_type": "DIRECTION_FLIP,TARGET_CHANGED,TIMEFRAME_CHANGED"
@@ -2147,7 +2226,7 @@
    "url": "https://x.com/xapa03/status/2129133237247324337",
    "verifiable": true,
    "resolved_at": "2026-12-06T05:02:05.135793+00:00",
-   "distance_to_target_pct": 101.7,
+   "distance_to_target_pct": 102.1,
    "updated_by": null,
    "updates": null,
    "change_type": null
@@ -2226,7 +2305,7 @@
    "url": "https://x.com/tedpillows/status/2128913634227351742",
    "verifiable": true,
    "resolved_at": "2026-12-05T10:32:56+00:00",
-   "distance_to_target_pct": 101.7,
+   "distance_to_target_pct": 102.1,
    "updated_by": 250,
    "updates": 237,
    "change_type": "DIRECTION_FLIP,TARGET_CHANGED"
@@ -2253,7 +2332,7 @@
    "url": "https://x.com/nolimitgains/status/2128886285586833715",
    "verifiable": true,
    "resolved_at": "2026-12-05T05:53:55+00:00",
-   "distance_to_target_pct": 21.0,
+   "distance_to_target_pct": 21.2,
    "updated_by": 242,
    "updates": 236,
    "change_type": "DIRECTION_FLIP,TARGET_CHANGED,TIMEFRAME_CHANGED"
@@ -2333,7 +2412,7 @@
    "url": "https://x.com/nolimitgains/status/2128760549441950088",
    "verifiable": true,
    "resolved_at": "2026-12-04T16:16:57+00:00",
-   "distance_to_target_pct": 10.9,
+   "distance_to_target_pct": 11.1,
    "updated_by": 239,
    "updates": null,
    "change_type": "TARGET_CHANGED"
@@ -2360,7 +2439,7 @@
    "url": "https://x.com/xapa03/status/2128577115587232142",
    "verifiable": true,
    "resolved_at": "2026-12-05T05:02:07.074587+00:00",
-   "distance_to_target_pct": -3.2,
+   "distance_to_target_pct": -3.0,
    "updated_by": null,
    "updates": 230,
    "change_type": "DIRECTION_FLIP,TARGET_CHANGED,CONDITION_CHANGED"
@@ -2387,7 +2466,7 @@
    "url": "https://x.com/xapa03/status/2128577115587232142",
    "verifiable": true,
    "resolved_at": "2026-12-05T08:38:15+00:00",
-   "distance_to_target_pct": -23.3,
+   "distance_to_target_pct": -23.2,
    "updated_by": 243,
    "updates": null,
    "change_type": "DIRECTION_FLIP,TARGET_CHANGED,TIMEFRAME_CHANGED"
@@ -2414,7 +2493,7 @@
    "url": "https://x.com/killaxbt/status/2128531132799135987",
    "verifiable": true,
    "resolved_at": "2026-12-05T05:02:07.074587+00:00",
-   "distance_to_target_pct": 0.9,
+   "distance_to_target_pct": 1.0,
    "updated_by": null,
    "updates": null,
    "change_type": null
@@ -2441,7 +2520,7 @@
    "url": "https://x.com/xapa03/status/2128518098873688220",
    "verifiable": true,
    "resolved_at": "2026-12-03T19:48:26+00:00",
-   "distance_to_target_pct": 29.1,
+   "distance_to_target_pct": 29.3,
    "updated_by": 234,
    "updates": null,
    "change_type": "DIRECTION_FLIP,TARGET_CHANGED,CONDITION_CHANGED"
@@ -2468,7 +2547,7 @@
    "url": "https://x.com/tedpillows/status/2128486267562098839",
    "verifiable": true,
    "resolved_at": "2026-12-04T13:30:56+00:00",
-   "distance_to_target_pct": -7.2,
+   "distance_to_target_pct": -7.1,
    "updated_by": 237,
    "updates": 201,
    "change_type": "TARGET_CHANGED,TIMEFRAME_CHANGED"
@@ -2495,7 +2574,7 @@
    "url": "https://x.com/tedpillows/status/2128486267562098839",
    "verifiable": true,
    "resolved_at": "2026-12-05T05:02:07.074587+00:00",
-   "distance_to_target_pct": -7.2,
+   "distance_to_target_pct": -7.1,
    "updated_by": null,
    "updates": null,
    "change_type": null
@@ -2522,7 +2601,7 @@
    "url": "https://x.com/nolimitgains/status/2128425671621754942",
    "verifiable": true,
    "resolved_at": "2026-12-05T05:02:07.074587+00:00",
-   "distance_to_target_pct": 10.9,
+   "distance_to_target_pct": 11.1,
    "updated_by": null,
    "updates": 232,
    "change_type": "TARGET_CHANGED"
@@ -2549,7 +2628,7 @@
    "url": "https://x.com/nolimitgains/status/2128399798982136167",
    "verifiable": true,
    "resolved_at": "2026-12-03T09:46:39+00:00",
-   "distance_to_target_pct": 21.0,
+   "distance_to_target_pct": 21.2,
    "updated_by": 233,
    "updates": null,
    "change_type": "TARGET_CHANGED"
@@ -2576,7 +2655,7 @@
    "url": "https://x.com/xapa03/status/2128390965522260145",
    "verifiable": true,
    "resolved_at": "2026-12-03T11:56:09+00:00",
-   "distance_to_target_pct": 10.9,
+   "distance_to_target_pct": 11.1,
    "updated_by": null,
    "updates": null,
    "change_type": null
@@ -2629,7 +2708,7 @@
    "url": "https://x.com/xapa03/status/2127853491985228285",
    "verifiable": true,
    "resolved_at": "2026-12-02T08:13:35+00:00",
-   "distance_to_target_pct": 10.9,
+   "distance_to_target_pct": 11.1,
    "updated_by": null,
    "updates": 211,
    "change_type": "DIRECTION_FLIP,TARGET_CHANGED,TIMEFRAME_CHANGED,CONDITION_CHANGED"
@@ -2708,7 +2787,7 @@
    "url": "https://x.com/xapa03/status/2127630914457088293",
    "verifiable": true,
    "resolved_at": "2026-12-01T19:53:00+00:00",
-   "distance_to_target_pct": 17.0,
+   "distance_to_target_pct": 17.2,
    "updated_by": null,
    "updates": 210,
    "change_type": "TARGET_CHANGED,TIMEFRAME_CHANGED,CONDITION_CHANGED"
@@ -2735,7 +2814,7 @@
    "url": "https://x.com/zerohedge/status/2127593419233227233",
    "verifiable": true,
    "resolved_at": "2026-12-02T05:01:37.328651+00:00",
-   "distance_to_target_pct": 21.0,
+   "distance_to_target_pct": 21.2,
    "updated_by": null,
    "updates": null,
    "change_type": null
@@ -2762,7 +2841,7 @@
    "url": "https://x.com/zerohedge/status/2127593419233227233",
    "verifiable": true,
    "resolved_at": "2026-12-03T11:01:46.691530+00:00",
-   "distance_to_target_pct": 17.0,
+   "distance_to_target_pct": 17.2,
    "updated_by": null,
    "updates": null,
    "change_type": null
@@ -2789,7 +2868,7 @@
    "url": "https://x.com/zerohedge/status/2127593419233227233",
    "verifiable": true,
    "resolved_at": "2026-12-03T11:01:46.691530+00:00",
-   "distance_to_target_pct": 17.0,
+   "distance_to_target_pct": 17.2,
    "updated_by": null,
    "updates": null,
    "change_type": null
@@ -2816,7 +2895,7 @@
    "url": "https://x.com/killaxbt/status/2127476521732653329",
    "verifiable": true,
    "resolved_at": "2026-12-01T08:41:07+00:00",
-   "distance_to_target_pct": 33.1,
+   "distance_to_target_pct": 33.4,
    "updated_by": null,
    "updates": null,
    "change_type": null
@@ -2869,7 +2948,7 @@
    "url": "https://x.com/killaxbt/status/2126959179579412631",
    "verifiable": true,
    "resolved_at": "2026-11-29T13:21:27+00:00",
-   "distance_to_target_pct": 0.9,
+   "distance_to_target_pct": 1.0,
    "updated_by": null,
    "updates": null,
    "change_type": null
@@ -2896,7 +2975,7 @@
    "url": "https://x.com/xapa03/status/2126775730231222308",
    "verifiable": true,
    "resolved_at": "2026-12-01T05:08:34+00:00",
-   "distance_to_target_pct": 65.4,
+   "distance_to_target_pct": 65.7,
    "updated_by": null,
    "updates": 209,
    "change_type": "TARGET_CHANGED,TIMEFRAME_CHANGED"
@@ -2923,7 +3002,7 @@
    "url": "https://x.com/killaxbt/status/2126691508283658296",
    "verifiable": true,
    "resolved_at": "2026-11-29T05:01:33.140568+00:00",
-   "distance_to_target_pct": 18.4,
+   "distance_to_target_pct": 18.6,
    "updated_by": null,
    "updates": 213,
    "change_type": "TARGET_CHANGED"
@@ -2950,7 +3029,7 @@
    "url": "https://x.com/killaxbt/status/2126398653682307304",
    "verifiable": true,
    "resolved_at": "2026-11-28T14:55:42+00:00",
-   "distance_to_target_pct": 91.6,
+   "distance_to_target_pct": 92.0,
    "updated_by": 214,
    "updates": 212,
    "change_type": "TARGET_CHANGED"
@@ -2977,7 +3056,7 @@
    "url": "https://x.com/killaxbt/status/2126298762532225477",
    "verifiable": true,
    "resolved_at": "2026-11-27T19:32:00+00:00",
-   "distance_to_target_pct": 20.5,
+   "distance_to_target_pct": 20.7,
    "updated_by": 213,
    "updates": null,
    "change_type": "TARGET_CHANGED,CONDITION_CHANGED"
@@ -3004,7 +3083,7 @@
    "url": "https://x.com/xapa03/status/2126221294329020562",
    "verifiable": true,
    "resolved_at": "2026-11-28T20:30:22+00:00",
-   "distance_to_target_pct": 22.2,
+   "distance_to_target_pct": 22.4,
    "updated_by": 215,
    "updates": 206,
    "change_type": "TARGET_CHANGED,TIMEFRAME_CHANGED"
@@ -3031,7 +3110,7 @@
    "url": "https://x.com/xapa03/status/2126221294329020562",
    "verifiable": true,
    "resolved_at": "2026-12-01T05:08:34+00:00",
-   "distance_to_target_pct": 25.1,
+   "distance_to_target_pct": 25.3,
    "updated_by": 222,
    "updates": 207,
    "change_type": "TARGET_CHANGED,TIMEFRAME_CHANGED,CONDITION_CHANGED"
@@ -3058,7 +3137,7 @@
    "url": "https://x.com/xapa03/status/2126221294329020562",
    "verifiable": true,
    "resolved_at": "2026-12-01T19:53:00+00:00",
-   "distance_to_target_pct": 30.1,
+   "distance_to_target_pct": 30.3,
    "updated_by": 225,
    "updates": 208,
    "change_type": "DIRECTION_FLIP,TARGET_CHANGED,TIMEFRAME_CHANGED,CONDITION_CHANGED"
@@ -3085,7 +3164,7 @@
    "url": "https://x.com/killaxbt/status/2125923307845222515",
    "verifiable": true,
    "resolved_at": "2026-11-27T10:19:57+00:00",
-   "distance_to_target_pct": 154.2,
+   "distance_to_target_pct": 154.6,
    "updated_by": null,
    "updates": 198,
    "change_type": "TARGET_CHANGED"
@@ -3112,7 +3191,7 @@
    "url": "https://x.com/xapa03/status/2125896964332232981",
    "verifiable": true,
    "resolved_at": "2026-11-26T11:21:11+00:00",
-   "distance_to_target_pct": 15.6,
+   "distance_to_target_pct": 15.8,
    "updated_by": null,
    "updates": null,
    "change_type": null
@@ -3139,7 +3218,7 @@
    "url": "https://x.com/xapa03/status/2125896964332232981",
    "verifiable": true,
    "resolved_at": "2026-11-27T07:47:14+00:00",
-   "distance_to_target_pct": 29.1,
+   "distance_to_target_pct": 29.3,
    "updated_by": null,
    "updates": 197,
    "change_type": "DIRECTION_FLIP,TARGET_CHANGED,TIMEFRAME_CHANGED"
@@ -3166,7 +3245,7 @@
    "url": "https://x.com/xapa03/status/2125896964332232981",
    "verifiable": true,
    "resolved_at": "2026-11-27T07:47:14+00:00",
-   "distance_to_target_pct": 17.0,
+   "distance_to_target_pct": 17.2,
    "updated_by": 209,
    "updates": null,
    "change_type": "TARGET_CHANGED"
@@ -3193,7 +3272,7 @@
    "url": "https://x.com/xapa03/status/2125896964332232981",
    "verifiable": true,
    "resolved_at": "2026-11-27T07:47:14+00:00",
-   "distance_to_target_pct": 31.1,
+   "distance_to_target_pct": 31.3,
    "updated_by": 210,
    "updates": 183,
    "change_type": "TARGET_CHANGED"
@@ -3220,7 +3299,7 @@
    "url": "https://x.com/xapa03/status/2125896964332232981",
    "verifiable": true,
    "resolved_at": "2026-11-27T07:47:14+00:00",
-   "distance_to_target_pct": 38.2,
+   "distance_to_target_pct": 38.4,
    "updated_by": 211,
    "updates": null,
    "change_type": "TARGET_CHANGED,CONDITION_CHANGED"
@@ -3247,7 +3326,7 @@
    "url": "https://x.com/tedpillows/status/2125886684281881066",
    "verifiable": true,
    "resolved_at": "2026-12-03T13:47:26+00:00",
-   "distance_to_target_pct": 31.1,
+   "distance_to_target_pct": 31.3,
    "updated_by": 228,
    "updates": 189,
    "change_type": "DIRECTION_FLIP,TARGET_CHANGED,TIMEFRAME_CHANGED"
@@ -3274,7 +3353,7 @@
    "url": "https://x.com/tedpillows/status/2125886684281881066",
    "verifiable": true,
    "resolved_at": "2026-12-01T05:01:51.459438+00:00",
-   "distance_to_target_pct": 17.0,
+   "distance_to_target_pct": 17.2,
    "updated_by": null,
    "updates": null,
    "change_type": null
@@ -3301,7 +3380,7 @@
    "url": "https://x.com/killaxbt/status/2125706218706522593",
    "verifiable": true,
    "resolved_at": "2026-11-26T12:03:08+00:00",
-   "distance_to_target_pct": 20.5,
+   "distance_to_target_pct": 20.7,
    "updated_by": 203,
    "updates": 191,
    "change_type": "TARGET_CHANGED"
@@ -3328,7 +3407,7 @@
    "url": "https://x.com/xapa03/status/2125673286734672145",
    "verifiable": true,
    "resolved_at": "2026-11-26T05:01:52.383049+00:00",
-   "distance_to_target_pct": 22.0,
+   "distance_to_target_pct": 22.2,
    "updated_by": null,
    "updates": 180,
    "change_type": "CONDITION_CHANGED"
@@ -3355,7 +3434,7 @@
    "url": "https://x.com/xapa03/status/2125673286734672145",
    "verifiable": true,
    "resolved_at": "2026-11-26T10:18:28+00:00",
-   "distance_to_target_pct": 15.6,
+   "distance_to_target_pct": 15.8,
    "updated_by": 205,
    "updates": 181,
    "change_type": "DIRECTION_FLIP,TARGET_CHANGED,TIMEFRAME_CHANGED"
@@ -3512,7 +3591,7 @@
    "url": "https://x.com/killaxbt/status/2125501850661363999",
    "verifiable": true,
    "resolved_at": "2026-11-25T15:53:36+00:00",
-   "distance_to_target_pct": 20.5,
+   "distance_to_target_pct": 20.7,
    "updated_by": null,
    "updates": 190,
    "change_type": "TARGET_CHANGED,CONDITION_CHANGED"
@@ -3539,7 +3618,7 @@
    "url": "https://x.com/killaxbt/status/2125331284688068834",
    "verifiable": true,
    "resolved_at": "2026-11-25T08:08:25+00:00",
-   "distance_to_target_pct": 30.1,
+   "distance_to_target_pct": 30.3,
    "updated_by": 192,
    "updates": 186,
    "change_type": "TARGET_CHANGED,CONDITION_CHANGED"
@@ -3566,7 +3645,7 @@
    "url": "https://x.com/killaxbt/status/2125331284688068834",
    "verifiable": true,
    "resolved_at": "2026-11-25T21:40:30+00:00",
-   "distance_to_target_pct": 28.1,
+   "distance_to_target_pct": 28.3,
    "updated_by": 198,
    "updates": null,
    "change_type": "TARGET_CHANGED,CONDITION_CHANGED"
@@ -3593,7 +3672,7 @@
    "url": "https://x.com/tedpillows/status/2125299043278418375",
    "verifiable": true,
    "resolved_at": "2026-11-26T09:37:37+00:00",
-   "distance_to_target_pct": 5.9,
+   "distance_to_target_pct": 6.1,
    "updated_by": 201,
    "updates": 170,
    "change_type": "DIRECTION_FLIP,TARGET_CHANGED"
@@ -3620,7 +3699,7 @@
    "url": "https://x.com/xapa03/status/2125180517544808959",
    "verifiable": true,
    "resolved_at": "2026-11-24T17:32:07+00:00",
-   "distance_to_target_pct": 38.2,
+   "distance_to_target_pct": 38.4,
    "updated_by": null,
    "updates": 187,
    "change_type": "DIRECTION_FLIP,TARGET_CHANGED"
@@ -3647,7 +3726,7 @@
    "url": "https://x.com/killaxbt/status/2124934757826048087",
    "verifiable": true,
    "resolved_at": "2026-11-24T20:50:39+00:00",
-   "distance_to_target_pct": 154.2,
+   "distance_to_target_pct": 154.6,
    "updated_by": 190,
    "updates": null,
    "change_type": "TARGET_CHANGED,TIMEFRAME_CHANGED,CONDITION_CHANGED"
@@ -3674,7 +3753,7 @@
    "url": "https://x.com/xapa03/status/2124913172146782525",
    "verifiable": true,
    "resolved_at": "2026-11-24T10:51:33+00:00",
-   "distance_to_target_pct": 15.6,
+   "distance_to_target_pct": 15.8,
    "updated_by": 188,
    "updates": 185,
    "change_type": "DIRECTION_FLIP,TARGET_CHANGED"
@@ -3701,7 +3780,7 @@
    "url": "https://x.com/xapa03/status/2124887288706736465",
    "verifiable": true,
    "resolved_at": "2026-11-23T17:09:13+00:00",
-   "distance_to_target_pct": 48.8,
+   "distance_to_target_pct": 49.0,
    "updated_by": 187,
    "updates": 179,
    "change_type": "DIRECTION_FLIP,TARGET_CHANGED,CONDITION_CHANGED"
@@ -3728,7 +3807,7 @@
    "url": "https://x.com/killaxbt/status/2124862531764445202",
    "verifiable": true,
    "resolved_at": "2026-11-23T18:35:00+00:00",
-   "distance_to_target_pct": 28.1,
+   "distance_to_target_pct": 28.3,
    "updated_by": null,
    "updates": 178,
    "change_type": "TARGET_CHANGED,TIMEFRAME_CHANGED"
@@ -3755,7 +3834,7 @@
    "url": "https://x.com/xapa03/status/2124775574732448111",
    "verifiable": true,
    "resolved_at": "2026-11-23T15:26:22+00:00",
-   "distance_to_target_pct": 25.1,
+   "distance_to_target_pct": 25.3,
    "updated_by": 185,
    "updates": null,
    "change_type": "TARGET_CHANGED"
@@ -3782,7 +3861,7 @@
    "url": "https://x.com/xapa03/status/2124775574732448111",
    "verifiable": true,
    "resolved_at": "2026-11-25T19:29:39+00:00",
-   "distance_to_target_pct": 25.1,
+   "distance_to_target_pct": 25.3,
    "updated_by": 196,
    "updates": null,
    "change_type": "CONDITION_CHANGED"
@@ -3809,7 +3888,7 @@
    "url": "https://x.com/xapa03/status/2124775574732448111",
    "verifiable": true,
    "resolved_at": "2026-11-25T19:29:39+00:00",
-   "distance_to_target_pct": 31.1,
+   "distance_to_target_pct": 31.3,
    "updated_by": 197,
    "updates": null,
    "change_type": "DIRECTION_FLIP,TARGET_CHANGED,CONDITION_CHANGED"
@@ -3836,7 +3915,7 @@
    "url": "https://x.com/xapa03/status/2124775574732448111",
    "verifiable": true,
    "resolved_at": "2026-11-25T17:01:55.143368+00:00",
-   "distance_to_target_pct": 17.0,
+   "distance_to_target_pct": 17.2,
    "updated_by": null,
    "updates": null,
    "change_type": null
@@ -3863,7 +3942,7 @@
    "url": "https://x.com/xapa03/status/2124775574732448111",
    "verifiable": true,
    "resolved_at": "2026-11-26T10:18:28+00:00",
-   "distance_to_target_pct": 15.0,
+   "distance_to_target_pct": 15.2,
    "updated_by": 207,
    "updates": null,
    "change_type": "DIRECTION_FLIP,TARGET_CHANGED"
@@ -3890,7 +3969,7 @@
    "url": "https://x.com/killaxbt/status/2124576899401748506",
    "verifiable": true,
    "resolved_at": "2026-11-23T13:48:00+00:00",
-   "distance_to_target_pct": 41.2,
+   "distance_to_target_pct": 41.4,
    "updated_by": 184,
    "updates": 176,
    "change_type": "TARGET_CHANGED,TIMEFRAME_CHANGED"
@@ -3943,7 +4022,7 @@
    "url": "https://x.com/killaxbt/status/2124223253019332708",
    "verifiable": true,
    "resolved_at": "2026-11-22T18:53:00+00:00",
-   "distance_to_target_pct": -7.2,
+   "distance_to_target_pct": -7.1,
    "updated_by": 178,
    "updates": null,
    "change_type": "DIRECTION_FLIP,TARGET_CHANGED,TIMEFRAME_CHANGED,CONDITION_CHANGED"
@@ -3996,7 +4075,7 @@
    "url": "https://x.com/nolimitgains/status/2124051890338206065",
    "verifiable": true,
    "resolved_at": "2026-11-23T05:02:02.134489+00:00",
-   "distance_to_target_pct": 10.9,
+   "distance_to_target_pct": 11.1,
    "updated_by": null,
    "updates": null,
    "change_type": null
@@ -4023,7 +4102,7 @@
    "url": "https://x.com/tedpillows/status/2123866415245795784",
    "verifiable": true,
    "resolved_at": "2026-11-21T05:01:36.410444+00:00",
-   "distance_to_target_pct": 15.0,
+   "distance_to_target_pct": 15.2,
    "updated_by": null,
    "updates": 168,
    "change_type": "TARGET_CHANGED,TIMEFRAME_CHANGED"
@@ -4050,7 +4129,7 @@
    "url": "https://x.com/tedpillows/status/2123866415245795784",
    "verifiable": true,
    "resolved_at": "2026-11-23T17:01:54.714372+00:00",
-   "distance_to_target_pct": 29.1,
+   "distance_to_target_pct": 29.3,
    "updated_by": null,
    "updates": 169,
    "change_type": "TARGET_CHANGED"
@@ -4077,7 +4156,7 @@
    "url": "https://x.com/killaxbt/status/2123849425499939091",
    "verifiable": true,
    "resolved_at": "2026-11-21T03:48:18+00:00",
-   "distance_to_target_pct": 10.9,
+   "distance_to_target_pct": 11.1,
    "updated_by": null,
    "updates": null,
    "change_type": null
@@ -4104,7 +4183,7 @@
    "url": "https://x.com/killaxbt/status/2123822628162974124",
    "verifiable": true,
    "resolved_at": "2026-11-20T17:38:28+00:00",
-   "distance_to_target_pct": 154.2,
+   "distance_to_target_pct": 154.6,
    "updated_by": null,
    "updates": null,
    "change_type": null
@@ -4131,7 +4210,7 @@
    "url": "https://x.com/tedpillows/status/2123816457922322731",
    "verifiable": true,
    "resolved_at": "2026-11-20T19:49:47+00:00",
-   "distance_to_target_pct": 10.9,
+   "distance_to_target_pct": 11.1,
    "updated_by": 171,
    "updates": 159,
    "change_type": "TARGET_CHANGED,TIMEFRAME_CHANGED"
@@ -4158,7 +4237,7 @@
    "url": "https://x.com/tedpillows/status/2123816457922322731",
    "verifiable": true,
    "resolved_at": "2026-11-20T19:49:47+00:00",
-   "distance_to_target_pct": 21.0,
+   "distance_to_target_pct": 21.2,
    "updated_by": 172,
    "updates": null,
    "change_type": "TARGET_CHANGED"
@@ -4185,7 +4264,7 @@
    "url": "https://x.com/tedpillows/status/2123816457922322731",
    "verifiable": true,
    "resolved_at": "2026-11-24T18:42:32+00:00",
-   "distance_to_target_pct": 10.9,
+   "distance_to_target_pct": 11.1,
    "updated_by": 189,
    "updates": null,
    "change_type": "TARGET_CHANGED,TIMEFRAME_CHANGED"
@@ -4238,7 +4317,7 @@
    "url": "https://x.com/jameslavish/status/2123805021037044095",
    "verifiable": true,
    "resolved_at": "2026-11-21T17:01:38.655094+00:00",
-   "distance_to_target_pct": 21.0,
+   "distance_to_target_pct": 21.2,
    "updated_by": null,
    "updates": 140,
    "change_type": "TARGET_CHANGED"
@@ -4265,7 +4344,7 @@
    "url": "https://x.com/jameslavish/status/2123805021037044095",
    "verifiable": true,
    "resolved_at": "2026-11-21T05:01:36.410444+00:00",
-   "distance_to_target_pct": 16.4,
+   "distance_to_target_pct": 16.6,
    "updated_by": null,
    "updates": 141,
    "change_type": "DIRECTION_FLIP,TARGET_CHANGED"
@@ -4292,7 +4371,7 @@
    "url": "https://x.com/zerohedge/status/2123804407326208071",
    "verifiable": true,
    "resolved_at": "2026-11-21T17:01:38.655094+00:00",
-   "distance_to_target_pct": 21.0,
+   "distance_to_target_pct": 21.2,
    "updated_by": null,
    "updates": null,
    "change_type": null
@@ -4319,7 +4398,7 @@
    "url": "https://x.com/xapa03/status/2123712429851062581",
    "verifiable": true,
    "resolved_at": "2026-11-21T05:01:36.410444+00:00",
-   "distance_to_target_pct": 21.0,
+   "distance_to_target_pct": 21.2,
    "updated_by": null,
    "updates": null,
    "change_type": null
@@ -4346,7 +4425,7 @@
    "url": "https://x.com/killaxbt/status/2123544690343510223",
    "verifiable": true,
    "resolved_at": "2026-11-20T16:55:47+00:00",
-   "distance_to_target_pct": 21.0,
+   "distance_to_target_pct": 21.2,
    "updated_by": null,
    "updates": 158,
    "change_type": "DIRECTION_FLIP,TARGET_CHANGED,TIMEFRAME_CHANGED"
@@ -4373,7 +4452,7 @@
    "url": "https://x.com/xapa03/status/2123291553313464513",
    "verifiable": true,
    "resolved_at": "2026-11-20T09:37:54+00:00",
-   "distance_to_target_pct": -39.5,
+   "distance_to_target_pct": -39.4,
    "updated_by": null,
    "updates": null,
    "change_type": null
@@ -4400,7 +4479,7 @@
    "url": "https://x.com/tedpillows/status/2122976560919789979",
    "verifiable": true,
    "resolved_at": "2026-11-20T16:31:16+00:00",
-   "distance_to_target_pct": 32.1,
+   "distance_to_target_pct": 32.3,
    "updated_by": 168,
    "updates": 156,
    "change_type": "TARGET_CHANGED,TIMEFRAME_CHANGED"
@@ -4427,7 +4506,7 @@
    "url": "https://x.com/killaxbt/status/2122425461439598758",
    "verifiable": true,
    "resolved_at": "2026-11-19T22:31:22+00:00",
-   "distance_to_target_pct": 154.7,
+   "distance_to_target_pct": 155.1,
    "updated_by": 161,
    "updates": null,
    "change_type": "DIRECTION_FLIP,TARGET_CHANGED,TIMEFRAME_CHANGED"
@@ -4480,7 +4559,7 @@
    "url": "https://x.com/tedpillows/status/2122329592161608069",
    "verifiable": true,
    "resolved_at": "2026-11-18T08:53:49+00:00",
-   "distance_to_target_pct": 20.0,
+   "distance_to_target_pct": 20.2,
    "updated_by": 159,
    "updates": 153,
    "change_type": "TARGET_CHANGED"
@@ -4507,7 +4586,7 @@
    "url": "https://x.com/tedpillows/status/2121911466798252483",
    "verifiable": true,
    "resolved_at": "2026-11-16T14:03:00+00:00",
-   "distance_to_target_pct": 25.1,
+   "distance_to_target_pct": 25.3,
    "updated_by": 156,
    "updates": 152,
    "change_type": "TARGET_CHANGED,CONDITION_CHANGED"
@@ -4534,7 +4613,7 @@
    "url": "https://x.com/tedpillows/status/2121911466798252483",
    "verifiable": true,
    "resolved_at": "2026-11-20T17:01:42.343678+00:00",
-   "distance_to_target_pct": 21.0,
+   "distance_to_target_pct": 21.2,
    "updated_by": null,
    "updates": null,
    "change_type": null
@@ -4561,7 +4640,7 @@
    "url": "https://x.com/killaxbt/status/2121729604805185566",
    "verifiable": true,
    "resolved_at": "2026-11-15T17:02:03.755731+00:00",
-   "distance_to_target_pct": 13.0,
+   "distance_to_target_pct": 13.2,
    "updated_by": null,
    "updates": null,
    "change_type": null
@@ -4615,7 +4694,7 @@
    "url": "https://x.com/tedpillows/status/2121627019704226066",
    "verifiable": true,
    "resolved_at": "2026-11-14T16:39:01+00:00",
-   "distance_to_target_pct": 61.4,
+   "distance_to_target_pct": 61.6,
    "updated_by": 152,
    "updates": null,
    "change_type": "DIRECTION_FLIP,TARGET_CHANGED"
@@ -4694,7 +4773,7 @@
    "url": "https://x.com/xapa03/status/2121140335363735669",
    "verifiable": true,
    "resolved_at": "2026-11-13T10:19:39+00:00",
-   "distance_to_target_pct": 34.3,
+   "distance_to_target_pct": 34.6,
    "updated_by": null,
    "updates": null,
    "change_type": null
@@ -4721,7 +4800,7 @@
    "url": "https://x.com/xapa03/status/2121096144319308138",
    "verifiable": true,
    "resolved_at": "2026-11-13T07:17:19+00:00",
-   "distance_to_target_pct": 34.3,
+   "distance_to_target_pct": 34.6,
    "updated_by": null,
    "updates": null,
    "change_type": null
@@ -4748,7 +4827,7 @@
    "url": "https://x.com/killaxbt/status/2120889950556061803",
    "verifiable": true,
    "resolved_at": "2026-11-12T19:38:05+00:00",
-   "distance_to_target_pct": 52.3,
+   "distance_to_target_pct": 52.6,
    "updated_by": null,
    "updates": 145,
    "change_type": "DIRECTION_FLIP,TARGET_CHANGED,CONDITION_CHANGED"
@@ -4775,7 +4854,7 @@
    "url": "https://x.com/killaxbt/status/2120667900235419859",
    "verifiable": true,
    "resolved_at": "2026-11-12T14:42:23+00:00",
-   "distance_to_target_pct": 0.9,
+   "distance_to_target_pct": 1.0,
    "updated_by": null,
    "updates": 143,
    "change_type": "DIRECTION_FLIP,TARGET_CHANGED"
@@ -4828,7 +4907,7 @@
    "url": "https://x.com/timevalueofbtc/status/2120302441929507097",
    "verifiable": true,
    "resolved_at": "2026-11-12T17:01:55.060313+00:00",
-   "distance_to_target_pct": 48.9,
+   "distance_to_target_pct": 49.1,
    "updated_by": null,
    "updates": null,
    "change_type": null
@@ -4855,7 +4934,7 @@
    "url": "https://x.com/jameslavish/status/2120232177422201068",
    "verifiable": true,
    "resolved_at": "2026-11-20T15:45:50+00:00",
-   "distance_to_target_pct": 706.9,
+   "distance_to_target_pct": 708.2,
    "updated_by": 164,
    "updates": 132,
    "change_type": "TARGET_CHANGED"
@@ -4882,7 +4961,7 @@
    "url": "https://x.com/jameslavish/status/2120232177422201068",
    "verifiable": true,
    "resolved_at": "2026-11-20T15:45:50+00:00",
-   "distance_to_target_pct": 908.6,
+   "distance_to_target_pct": 910.3,
    "updated_by": 165,
    "updates": null,
    "change_type": "DIRECTION_FLIP,TARGET_CHANGED"
@@ -4909,7 +4988,7 @@
    "url": "https://x.com/killaxbt/status/2119872551669092526",
    "verifiable": true,
    "resolved_at": "2026-11-12T00:00:02+00:00",
-   "distance_to_target_pct": 54.3,
+   "distance_to_target_pct": 54.6,
    "updated_by": 144,
    "updates": null,
    "change_type": "DIRECTION_FLIP,TARGET_CHANGED"
@@ -4936,7 +5015,7 @@
    "url": "https://x.com/xapa03/status/2119765538427621508",
    "verifiable": true,
    "resolved_at": "2026-11-12T15:20:26+00:00",
-   "distance_to_target_pct": 77.5,
+   "distance_to_target_pct": 77.8,
    "updated_by": null,
    "updates": 137,
    "change_type": "TARGET_CHANGED,TIMEFRAME_CHANGED"
@@ -4963,7 +5042,7 @@
    "url": "https://x.com/xapa03/status/2119765538427621508",
    "verifiable": true,
    "resolved_at": "2026-11-12T17:01:55.060313+00:00",
-   "distance_to_target_pct": 45.2,
+   "distance_to_target_pct": 45.5,
    "updated_by": null,
    "updates": 136,
    "change_type": "TARGET_CHANGED,TIMEFRAME_CHANGED"
@@ -4990,7 +5069,7 @@
    "url": "https://x.com/xapa03/status/2118842757787914314",
    "verifiable": true,
    "resolved_at": "2026-11-09T12:14:22+00:00",
-   "distance_to_target_pct": 58.3,
+   "distance_to_target_pct": 58.6,
    "updated_by": 138,
    "updates": null,
    "change_type": "TARGET_CHANGED,TIMEFRAME_CHANGED"
@@ -5017,7 +5096,7 @@
    "url": "https://x.com/xapa03/status/2118842207759413639",
    "verifiable": true,
    "resolved_at": "2026-11-09T12:14:22+00:00",
-   "distance_to_target_pct": 58.3,
+   "distance_to_target_pct": 58.6,
    "updated_by": 139,
    "updates": 135,
    "change_type": "TARGET_CHANGED,TIMEFRAME_CHANGED"
@@ -5044,7 +5123,7 @@
    "url": "https://x.com/xapa03/status/2118644786601054609",
    "verifiable": true,
    "resolved_at": "2026-11-06T23:05:23+00:00",
-   "distance_to_target_pct": 51.3,
+   "distance_to_target_pct": 51.5,
    "updated_by": 136,
    "updates": 134,
    "change_type": "TARGET_CHANGED,TIMEFRAME_CHANGED"
@@ -5071,7 +5150,7 @@
    "url": "https://x.com/xapa03/status/2118008693765922840",
    "verifiable": true,
    "resolved_at": "2026-11-06T10:00:54+00:00",
-   "distance_to_target_pct": -10.2,
+   "distance_to_target_pct": -10.1,
    "updated_by": 135,
    "updates": null,
    "change_type": "DIRECTION_FLIP,TARGET_CHANGED"
@@ -5098,7 +5177,7 @@
    "url": "https://x.com/danheld/status/2117298145818186002",
    "verifiable": true,
    "resolved_at": null,
-   "distance_to_target_pct": 1917.2,
+   "distance_to_target_pct": 1920.6,
    "updated_by": null,
    "updates": null,
    "change_type": null
@@ -5152,7 +5231,7 @@
    "url": "https://x.com/killaxbt/status/2113941069599588836",
    "verifiable": true,
    "resolved_at": "2026-11-12T17:01:55.060313+00:00",
-   "distance_to_target_pct": 49.3,
+   "distance_to_target_pct": 49.5,
    "updated_by": null,
    "updates": 127,
    "change_type": "DIRECTION_FLIP,TARGET_CHANGED,CONDITION_CHANGED"
@@ -5205,7 +5284,7 @@
    "url": "https://x.com/tedpillows/status/2113546864893083997",
    "verifiable": true,
    "resolved_at": "2026-10-24T05:02:12.728208+00:00",
-   "distance_to_target_pct": 65.4,
+   "distance_to_target_pct": 65.7,
    "updated_by": null,
    "updates": null,
    "change_type": null
@@ -5258,7 +5337,7 @@
    "url": "https://x.com/killaxbt/status/2113109977439068212",
    "verifiable": true,
    "resolved_at": "2026-10-24T10:30:00+00:00",
-   "distance_to_target_pct": 75.5,
+   "distance_to_target_pct": 75.8,
    "updated_by": 131,
    "updates": 122,
    "change_type": "DIRECTION_FLIP,TARGET_CHANGED,CONDITION_CHANGED"
@@ -5285,7 +5364,7 @@
    "url": "https://x.com/tedpillows/status/2112914560084791350",
    "verifiable": true,
    "resolved_at": "2026-10-22T05:02:04.434034+00:00",
-   "distance_to_target_pct": 69.4,
+   "distance_to_target_pct": 69.7,
    "updated_by": null,
    "updates": 125,
    "change_type": "TARGET_CHANGED,TIMEFRAME_CHANGED"
@@ -5312,7 +5391,7 @@
    "url": "https://x.com/tedpillows/status/2112872485972533386",
    "verifiable": true,
    "resolved_at": "2026-10-21T14:31:01+00:00",
-   "distance_to_target_pct": 81.5,
+   "distance_to_target_pct": 81.9,
    "updated_by": 126,
    "updates": 124,
    "change_type": "TARGET_CHANGED,TIMEFRAME_CHANGED"
@@ -5339,7 +5418,7 @@
    "url": "https://x.com/tedpillows/status/2112831831728922690",
    "verifiable": true,
    "resolved_at": "2026-10-21T11:43:50+00:00",
-   "distance_to_target_pct": 71.0,
+   "distance_to_target_pct": 71.2,
    "updated_by": 125,
    "updates": 123,
    "change_type": "TARGET_CHANGED,CONDITION_CHANGED"
@@ -5366,7 +5445,7 @@
    "url": "https://x.com/tedpillows/status/2112821297864687670",
    "verifiable": true,
    "resolved_at": "2026-10-21T09:02:17+00:00",
-   "distance_to_target_pct": 71.5,
+   "distance_to_target_pct": 71.7,
    "updated_by": 124,
    "updates": null,
    "change_type": "CONDITION_CHANGED"
@@ -5393,7 +5472,7 @@
    "url": "https://x.com/killaxbt/status/2112602017692889402",
    "verifiable": true,
    "resolved_at": "2026-10-22T03:27:32+00:00",
-   "distance_to_target_pct": 202.6,
+   "distance_to_target_pct": 203.1,
    "updated_by": 127,
    "updates": 116,
    "change_type": "TARGET_CHANGED,CONDITION_CHANGED"
@@ -5420,7 +5499,7 @@
    "url": "https://x.com/xapa03/status/2112469564546248831",
    "verifiable": true,
    "resolved_at": "2026-10-23T12:35:50+00:00",
-   "distance_to_target_pct": 89.6,
+   "distance_to_target_pct": 89.9,
    "updated_by": 130,
    "updates": null,
    "change_type": "TARGET_CHANGED,TIMEFRAME_CHANGED"
@@ -5447,7 +5526,7 @@
    "url": "https://x.com/tedpillows/status/2112084828828963020",
    "verifiable": true,
    "resolved_at": "2026-10-21T17:01:51.051087+00:00",
-   "distance_to_target_pct": 70.5,
+   "distance_to_target_pct": 70.7,
    "updated_by": null,
    "updates": 118,
    "change_type": "TIMEFRAME_CHANGED"
@@ -5474,7 +5553,7 @@
    "url": "https://x.com/tedpillows/status/2111757932010594396",
    "verifiable": true,
    "resolved_at": "2026-10-19T05:01:47.441071+00:00",
-   "distance_to_target_pct": 67.0,
+   "distance_to_target_pct": 67.3,
    "updated_by": null,
    "updates": null,
    "change_type": null
@@ -5501,7 +5580,7 @@
    "url": "https://x.com/tedpillows/status/2111515581815947550",
    "verifiable": true,
    "resolved_at": "2026-10-19T07:33:58+00:00",
-   "distance_to_target_pct": 67.4,
+   "distance_to_target_pct": 67.7,
    "updated_by": 120,
    "updates": 117,
    "change_type": "TIMEFRAME_CHANGED"
@@ -5528,7 +5607,7 @@
    "url": "https://x.com/tedpillows/status/2111392516884852869",
    "verifiable": true,
    "resolved_at": "2026-10-17T17:51:59+00:00",
-   "distance_to_target_pct": 67.0,
+   "distance_to_target_pct": 67.3,
    "updated_by": 118,
    "updates": 103,
    "change_type": "TIMEFRAME_CHANGED,CONDITION_CHANGED"
@@ -5555,7 +5634,7 @@
    "url": "https://x.com/killaxbt/status/2111177575934673239",
    "verifiable": true,
    "resolved_at": "2026-10-20T17:49:05+00:00",
-   "distance_to_target_pct": 154.2,
+   "distance_to_target_pct": 154.6,
    "updated_by": 122,
    "updates": 109,
    "change_type": "TARGET_CHANGED"
@@ -5635,7 +5714,7 @@
    "url": "https://x.com/tedpillows/status/2110787882717729092",
    "verifiable": true,
    "resolved_at": "2026-10-16T05:02:05.077041+00:00",
-   "distance_to_target_pct": 65.4,
+   "distance_to_target_pct": 65.7,
    "updated_by": null,
    "updates": 112,
    "change_type": "CONDITION_CHANGED"
@@ -5662,7 +5741,7 @@
    "url": "https://x.com/tedpillows/status/2110779624510648578",
    "verifiable": true,
    "resolved_at": "2026-10-15T17:40:22+00:00",
-   "distance_to_target_pct": 63.8,
+   "distance_to_target_pct": 64.1,
    "updated_by": 113,
    "updates": null,
    "change_type": "CONDITION_CHANGED"
@@ -5689,7 +5768,7 @@
    "url": "https://x.com/tedpillows/status/2110737282290384919",
    "verifiable": true,
    "resolved_at": "2026-10-16T05:02:05.077041+00:00",
-   "distance_to_target_pct": 63.8,
+   "distance_to_target_pct": 64.1,
    "updated_by": null,
    "updates": 107,
    "change_type": "TARGET_CHANGED,TIMEFRAME_CHANGED"
@@ -5742,7 +5821,7 @@
    "url": "https://x.com/killaxbt/status/2110422812150435998",
    "verifiable": true,
    "resolved_at": "2026-10-16T19:28:52+00:00",
-   "distance_to_target_pct": 101.7,
+   "distance_to_target_pct": 102.1,
    "updated_by": 116,
    "updates": null,
    "change_type": "TARGET_CHANGED,CONDITION_CHANGED"
@@ -5795,7 +5874,7 @@
    "url": "https://x.com/tedpillows/status/2110311505837101479",
    "verifiable": true,
    "resolved_at": "2026-10-15T14:19:18+00:00",
-   "distance_to_target_pct": -27.1,
+   "distance_to_target_pct": -26.9,
    "updated_by": 111,
    "updates": 106,
    "change_type": "TARGET_CHANGED,TIMEFRAME_CHANGED"
@@ -5822,7 +5901,7 @@
    "url": "https://x.com/tedpillows/status/2110299572593733918",
    "verifiable": true,
    "resolved_at": "2026-10-14T10:07:25+00:00",
-   "distance_to_target_pct": 61.4,
+   "distance_to_target_pct": 61.6,
    "updated_by": 107,
    "updates": 102,
    "change_type": "TARGET_CHANGED,TIMEFRAME_CHANGED"
@@ -5849,7 +5928,7 @@
    "url": "https://x.com/killaxbt/status/2110082903443116269",
    "verifiable": true,
    "resolved_at": "2026-11-08T22:40:56+00:00",
-   "distance_to_target_pct": 101.7,
+   "distance_to_target_pct": 102.1,
    "updated_by": null,
    "updates": 104,
    "change_type": "TARGET_CHANGED,TIMEFRAME_CHANGED"
@@ -5876,7 +5955,7 @@
    "url": "https://x.com/killaxbt/status/2110064229625536521",
    "verifiable": true,
    "resolved_at": "2026-10-13T18:59:02+00:00",
-   "distance_to_target_pct": 154.7,
+   "distance_to_target_pct": 155.1,
    "updated_by": 105,
    "updates": 97,
    "change_type": "TARGET_CHANGED,TIMEFRAME_CHANGED"
@@ -5903,7 +5982,7 @@
    "url": "https://x.com/tedpillows/status/2110036970651226343",
    "verifiable": true,
    "resolved_at": "2026-10-14T09:20:00+00:00",
-   "distance_to_target_pct": 154.7,
+   "distance_to_target_pct": 155.1,
    "updated_by": 106,
    "updates": 95,
    "change_type": "DIRECTION_FLIP,TARGET_CHANGED,TIMEFRAME_CHANGED,CONDITION_CHANGED"
@@ -5930,7 +6009,7 @@
    "url": "https://x.com/tedpillows/status/2110036970651226343",
    "verifiable": true,
    "resolved_at": "2026-10-17T09:42:58+00:00",
-   "distance_to_target_pct": 154.7,
+   "distance_to_target_pct": 155.1,
    "updated_by": 117,
    "updates": null,
    "change_type": "TARGET_CHANGED,TIMEFRAME_CHANGED"
@@ -5957,7 +6036,7 @@
    "url": "https://x.com/xapa03/status/2109801787888722229",
    "verifiable": true,
    "resolved_at": "2026-10-19T05:01:47.441071+00:00",
-   "distance_to_target_pct": 154.7,
+   "distance_to_target_pct": 155.1,
    "updated_by": null,
    "updates": null,
    "change_type": null
@@ -5984,7 +6063,7 @@
    "url": "https://x.com/killaxbt/status/2109689403224297605",
    "verifiable": true,
    "resolved_at": "2026-10-13T16:48:16+00:00",
-   "distance_to_target_pct": 61.4,
+   "distance_to_target_pct": 61.6,
    "updated_by": null,
    "updates": 99,
    "change_type": "DIRECTION_FLIP,TARGET_CHANGED,CONDITION_CHANGED"
@@ -6011,7 +6090,7 @@
    "url": "https://x.com/killaxbt/status/2109297721798447498",
    "verifiable": true,
    "resolved_at": "2026-10-12T16:55:24+00:00",
-   "distance_to_target_pct": 101.7,
+   "distance_to_target_pct": 102.1,
    "updated_by": 100,
    "updates": 98,
    "change_type": "DIRECTION_FLIP,TARGET_CHANGED,CONDITION_CHANGED"
@@ -6038,7 +6117,7 @@
    "url": "https://x.com/killaxbt/status/2108978618361676225",
    "verifiable": true,
    "resolved_at": "2026-10-11T14:59:00+00:00",
-   "distance_to_target_pct": 242.9,
+   "distance_to_target_pct": 243.5,
    "updated_by": 99,
    "updates": 96,
    "change_type": "TARGET_CHANGED"
@@ -6065,7 +6144,7 @@
    "url": "https://x.com/killaxbt/status/2108920202687840278",
    "verifiable": true,
    "resolved_at": "2026-10-10T17:51:00+00:00",
-   "distance_to_target_pct": 65.8,
+   "distance_to_target_pct": 66.1,
    "updated_by": 98,
    "updates": 94,
    "change_type": "TARGET_CHANGED"
@@ -6092,7 +6171,7 @@
    "url": "https://x.com/killaxbt/status/2108920202687840278",
    "verifiable": true,
    "resolved_at": "2026-10-13T17:44:50+00:00",
-   "distance_to_target_pct": 86.6,
+   "distance_to_target_pct": 86.9,
    "updated_by": 104,
    "updates": 92,
    "change_type": "TARGET_CHANGED,TIMEFRAME_CHANGED"
@@ -6119,7 +6198,7 @@
    "url": "https://x.com/tedpillows/status/2108861988520800655",
    "verifiable": true,
    "resolved_at": "2026-10-13T15:56:31+00:00",
-   "distance_to_target_pct": 76.5,
+   "distance_to_target_pct": 76.8,
    "updated_by": 102,
    "updates": 88,
    "change_type": "TARGET_CHANGED,TIMEFRAME_CHANGED"
@@ -6146,7 +6225,7 @@
    "url": "https://x.com/killaxbt/status/2108557868890779936",
    "verifiable": true,
    "resolved_at": "2026-10-10T13:58:52+00:00",
-   "distance_to_target_pct": 81.5,
+   "distance_to_target_pct": 81.9,
    "updated_by": 96,
    "updates": 91,
    "change_type": "TARGET_CHANGED"
@@ -6225,7 +6304,7 @@
    "url": "https://x.com/killaxbt/status/2108526625612558560",
    "verifiable": true,
    "resolved_at": "2026-10-10T13:58:52+00:00",
-   "distance_to_target_pct": 75.5,
+   "distance_to_target_pct": 75.8,
    "updated_by": 97,
    "updates": 55,
    "change_type": "TARGET_CHANGED,CONDITION_CHANGED"
@@ -6252,7 +6331,7 @@
    "url": "https://x.com/tedpillows/status/2108479553664639166",
    "verifiable": true,
    "resolved_at": "2026-10-10T10:07:33+00:00",
-   "distance_to_target_pct": 61.4,
+   "distance_to_target_pct": 61.6,
    "updated_by": 95,
    "updates": 84,
    "change_type": "DIRECTION_FLIP,TARGET_CHANGED"
@@ -6279,7 +6358,7 @@
    "url": "https://x.com/tedpillows/status/2108479553664639166",
    "verifiable": true,
    "resolved_at": "2026-10-10T11:02:23.665831+00:00",
-   "distance_to_target_pct": 66.8,
+   "distance_to_target_pct": 67.1,
    "updated_by": null,
    "updates": 85,
    "change_type": "TARGET_CHANGED"
@@ -6306,7 +6385,7 @@
    "url": "https://x.com/killaxbt/status/2108474403474252110",
    "verifiable": true,
    "resolved_at": "2026-10-09T11:54:56+00:00",
-   "distance_to_target_pct": 70.5,
+   "distance_to_target_pct": 70.7,
    "updated_by": 91,
    "updates": 86,
    "change_type": "TARGET_CHANGED,CONDITION_CHANGED"
@@ -6333,7 +6412,7 @@
    "url": "https://x.com/xapa03/status/2108469329364689256",
    "verifiable": true,
    "resolved_at": "2026-10-09T12:08:59+00:00",
-   "distance_to_target_pct": 63.4,
+   "distance_to_target_pct": 63.7,
    "updated_by": null,
    "updates": 82,
    "change_type": "TARGET_CHANGED,TIMEFRAME_CHANGED"
@@ -6360,7 +6439,7 @@
    "url": "https://x.com/killaxbt/status/2108229866726269230",
    "verifiable": true,
    "resolved_at": "2026-10-09T08:27:26+00:00",
-   "distance_to_target_pct": 57.3,
+   "distance_to_target_pct": 57.6,
    "updated_by": 90,
    "updates": 83,
    "change_type": "TARGET_CHANGED,TIMEFRAME_CHANGED"
@@ -6387,7 +6466,7 @@
    "url": "https://x.com/tedpillows/status/2108220875984228439",
    "verifiable": true,
    "resolved_at": "2026-10-09T08:47:53+00:00",
-   "distance_to_target_pct": 57.3,
+   "distance_to_target_pct": 57.6,
    "updated_by": 88,
    "updates": 77,
    "change_type": "TIMEFRAME_CHANGED"
@@ -6414,7 +6493,7 @@
    "url": "https://x.com/tedpillows/status/2108220875984228439",
    "verifiable": true,
    "resolved_at": "2026-10-09T08:47:53+00:00",
-   "distance_to_target_pct": 51.3,
+   "distance_to_target_pct": 51.5,
    "updated_by": 89,
    "updates": 59,
    "change_type": "TARGET_CHANGED"
@@ -6441,7 +6520,7 @@
    "url": "https://x.com/killaxbt/status/2108164103097213373",
    "verifiable": true,
    "resolved_at": "2026-10-08T16:15:43+00:00",
-   "distance_to_target_pct": 55.3,
+   "distance_to_target_pct": 55.6,
    "updated_by": 86,
    "updates": 54,
    "change_type": "TIMEFRAME_CHANGED"
@@ -6468,7 +6547,7 @@
    "url": "https://x.com/xapa03/status/2108133504999415864",
    "verifiable": true,
    "resolved_at": "2026-10-09T08:07:16+00:00",
-   "distance_to_target_pct": 94.7,
+   "distance_to_target_pct": 95.0,
    "updated_by": null,
    "updates": 23,
    "change_type": "DIRECTION_FLIP,TARGET_CHANGED,TIMEFRAME_CHANGED"
@@ -6495,7 +6574,7 @@
    "url": "https://x.com/xapa03/status/2108133504999415864",
    "verifiable": true,
    "resolved_at": "2026-10-09T08:07:16+00:00",
-   "distance_to_target_pct": 154.7,
+   "distance_to_target_pct": 155.1,
    "updated_by": 87,
    "updates": 24,
    "change_type": "TARGET_CHANGED,TIMEFRAME_CHANGED"
@@ -6548,7 +6627,7 @@
    "url": "https://x.com/killaxbt/status/2107850216044917032",
    "verifiable": true,
    "resolved_at": "2026-10-07T17:57:07+00:00",
-   "distance_to_target_pct": 154.2,
+   "distance_to_target_pct": 154.6,
    "updated_by": null,
    "updates": 67,
    "change_type": "DIRECTION_FLIP,TARGET_CHANGED,TIMEFRAME_CHANGED"
@@ -6575,7 +6654,7 @@
    "url": "https://x.com/killaxbt/status/2107821439688516081",
    "verifiable": true,
    "resolved_at": "2026-10-07T15:07:08+00:00",
-   "distance_to_target_pct": 75.5,
+   "distance_to_target_pct": 75.8,
    "updated_by": null,
    "updates": 69,
    "change_type": "DIRECTION_FLIP,TARGET_CHANGED,CONDITION_CHANGED"
@@ -6602,7 +6681,7 @@
    "url": "https://x.com/tedpillows/status/2107746007186555153",
    "verifiable": true,
    "resolved_at": "2026-10-08T05:01:57.604301+00:00",
-   "distance_to_target_pct": 69.4,
+   "distance_to_target_pct": 69.7,
    "updated_by": null,
    "updates": 71,
    "change_type": "TARGET_CHANGED,TIMEFRAME_CHANGED"
@@ -6629,7 +6708,7 @@
    "url": "https://x.com/tedpillows/status/2107746007186555153",
    "verifiable": true,
    "resolved_at": "2026-10-08T15:40:00+00:00",
-   "distance_to_target_pct": 61.4,
+   "distance_to_target_pct": 61.6,
    "updated_by": 84,
    "updates": 72,
    "change_type": "TIMEFRAME_CHANGED"
@@ -6656,7 +6735,7 @@
    "url": "https://x.com/xapa03/status/2107737028657877149",
    "verifiable": true,
    "resolved_at": "2026-10-08T09:52:49+00:00",
-   "distance_to_target_pct": 154.7,
+   "distance_to_target_pct": 155.1,
    "updated_by": null,
    "updates": 22,
    "change_type": "DIRECTION_FLIP,TARGET_CHANGED,TIMEFRAME_CHANGED,CONDITION_CHANGED"
@@ -6683,7 +6762,7 @@
    "url": "https://x.com/xapa03/status/2107523268005466218",
    "verifiable": true,
    "resolved_at": "2026-10-07T07:37:22+00:00",
-   "distance_to_target_pct": 99.7,
+   "distance_to_target_pct": 100.0,
    "updated_by": null,
    "updates": 73,
    "change_type": "TARGET_CHANGED"
@@ -6710,7 +6789,7 @@
    "url": "https://x.com/xapa03/status/2107519244845920288",
    "verifiable": true,
    "resolved_at": "2026-10-06T17:27:57+00:00",
-   "distance_to_target_pct": 154.7,
+   "distance_to_target_pct": 155.1,
    "updated_by": 74,
    "updates": 42,
    "change_type": "TARGET_CHANGED"
@@ -6737,7 +6816,7 @@
    "url": "https://x.com/tedpillows/status/2107517983761289685",
    "verifiable": true,
    "resolved_at": "2026-10-07T08:13:02+00:00",
-   "distance_to_target_pct": 101.7,
+   "distance_to_target_pct": 102.1,
    "updated_by": 76,
    "updates": 70,
    "change_type": "TARGET_CHANGED,TIMEFRAME_CHANGED"
@@ -6764,7 +6843,7 @@
    "url": "https://x.com/tedpillows/status/2107517983761289685",
    "verifiable": true,
    "resolved_at": "2026-10-07T08:13:02+00:00",
-   "distance_to_target_pct": 101.7,
+   "distance_to_target_pct": 102.1,
    "updated_by": 77,
    "updates": 64,
    "change_type": "DIRECTION_FLIP,TARGET_CHANGED,TIMEFRAME_CHANGED"
@@ -6791,7 +6870,7 @@
    "url": "https://x.com/tedpillows/status/2107395990055719258",
    "verifiable": true,
    "resolved_at": "2026-10-06T17:06:57+00:00",
-   "distance_to_target_pct": 75.5,
+   "distance_to_target_pct": 75.8,
    "updated_by": 71,
    "updates": null,
    "change_type": "TARGET_CHANGED,TIMEFRAME_CHANGED"
@@ -6818,7 +6897,7 @@
    "url": "https://x.com/killaxbt/status/2107195230663421984",
    "verifiable": true,
    "resolved_at": "2026-10-07T13:12:47+00:00",
-   "distance_to_target_pct": 54.1,
+   "distance_to_target_pct": 54.4,
    "updated_by": 78,
    "updates": null,
    "change_type": "DIRECTION_FLIP,TARGET_CHANGED,CONDITION_CHANGED"
@@ -6845,7 +6924,7 @@
    "url": "https://x.com/killaxbt/status/2107170248717742542",
    "verifiable": true,
    "resolved_at": "2026-10-05T19:44:27+00:00",
-   "distance_to_target_pct": 91.6,
+   "distance_to_target_pct": 92.0,
    "updated_by": null,
    "updates": 66,
    "change_type": "TARGET_CHANGED,TIMEFRAME_CHANGED"
@@ -6872,7 +6951,7 @@
    "url": "https://x.com/killaxbt/status/2107119996123902441",
    "verifiable": true,
    "resolved_at": "2026-10-05T18:05:11+00:00",
-   "distance_to_target_pct": 81.5,
+   "distance_to_target_pct": 81.9,
    "updated_by": 68,
    "updates": 65,
    "change_type": "TARGET_CHANGED,TIMEFRAME_CHANGED"
@@ -6899,7 +6978,7 @@
    "url": "https://x.com/killaxbt/status/2107119996123902441",
    "verifiable": true,
    "resolved_at": "2026-10-07T15:07:08+00:00",
-   "distance_to_target_pct": 54.1,
+   "distance_to_target_pct": 54.4,
    "updated_by": 79,
    "updates": 61,
    "change_type": "DIRECTION_FLIP,TARGET_CHANGED,TIMEFRAME_CHANGED"
@@ -6926,7 +7005,7 @@
    "url": "https://x.com/killaxbt/status/2107098902532882654",
    "verifiable": true,
    "resolved_at": "2026-10-05T14:45:30+00:00",
-   "distance_to_target_pct": 75.5,
+   "distance_to_target_pct": 75.8,
    "updated_by": 66,
    "updates": 63,
    "change_type": "TARGET_CHANGED"
@@ -6953,7 +7032,7 @@
    "url": "https://x.com/tedpillows/status/2107024246597624155",
    "verifiable": true,
    "resolved_at": "2026-10-06T17:06:57+00:00",
-   "distance_to_target_pct": 76.5,
+   "distance_to_target_pct": 76.8,
    "updated_by": 72,
    "updates": null,
    "change_type": "TARGET_CHANGED,TIMEFRAME_CHANGED"
@@ -6980,7 +7059,7 @@
    "url": "https://x.com/killaxbt/status/2106918427701215360",
    "verifiable": true,
    "resolved_at": "2026-10-05T13:21:41+00:00",
-   "distance_to_target_pct": 75.5,
+   "distance_to_target_pct": 75.8,
    "updated_by": 65,
    "updates": 62,
    "change_type": "TIMEFRAME_CHANGED,CONDITION_CHANGED"
@@ -7007,7 +7086,7 @@
    "url": "https://x.com/killaxbt/status/2106816025173930138",
    "verifiable": true,
    "resolved_at": "2026-10-05T01:24:32+00:00",
-   "distance_to_target_pct": 63.4,
+   "distance_to_target_pct": 63.7,
    "updated_by": 63,
    "updates": 60,
    "change_type": "TARGET_CHANGED,TIMEFRAME_CHANGED"
@@ -7034,7 +7113,7 @@
    "url": "https://x.com/killaxbt/status/2106757104526643459",
    "verifiable": true,
    "resolved_at": "2026-10-04T18:37:37+00:00",
-   "distance_to_target_pct": 154.2,
+   "distance_to_target_pct": 154.6,
    "updated_by": 62,
    "updates": 53,
    "change_type": "DIRECTION_FLIP,TARGET_CHANGED,TIMEFRAME_CHANGED"
@@ -7087,7 +7166,7 @@
    "url": "https://x.com/tedpillows/status/2106752701367500983",
    "verifiable": true,
    "resolved_at": "2026-10-08T15:40:00+00:00",
-   "distance_to_target_pct": 76.5,
+   "distance_to_target_pct": 76.8,
    "updated_by": 85,
    "updates": null,
    "change_type": "DIRECTION_FLIP,TARGET_CHANGED"
@@ -7114,7 +7193,7 @@
    "url": "https://x.com/tedpillows/status/2106394918050549980",
    "verifiable": true,
    "resolved_at": "2026-10-04T11:01:50.812659+00:00",
-   "distance_to_target_pct": 71.5,
+   "distance_to_target_pct": 71.7,
    "updated_by": null,
    "updates": 57,
    "change_type": "CONDITION_CHANGED"
@@ -7141,7 +7220,7 @@
    "url": "https://x.com/tedpillows/status/2106316577616363767",
    "verifiable": true,
    "resolved_at": "2026-10-03T14:44:18+00:00",
-   "distance_to_target_pct": 75.5,
+   "distance_to_target_pct": 75.8,
    "updated_by": 58,
    "updates": null,
    "change_type": "CONDITION_CHANGED"
@@ -7194,7 +7273,7 @@
    "url": "https://x.com/tedpillows/status/2106074466694410639",
    "verifiable": true,
    "resolved_at": "2026-10-03T05:02:06.960039+00:00",
-   "distance_to_target_pct": 70.5,
+   "distance_to_target_pct": 70.7,
    "updated_by": null,
    "updates": 50,
    "change_type": "TARGET_CHANGED,TIMEFRAME_CHANGED"
@@ -7221,7 +7300,7 @@
    "url": "https://x.com/killaxbt/status/2106071714186866781",
    "verifiable": true,
    "resolved_at": "2026-10-04T14:43:30+00:00",
-   "distance_to_target_pct": 95.7,
+   "distance_to_target_pct": 96.0,
    "updated_by": 60,
    "updates": 48,
    "change_type": "TARGET_CHANGED,TIMEFRAME_CHANGED"
@@ -7274,7 +7353,7 @@
    "url": "https://x.com/killaxbt/status/2106071714186866781",
    "verifiable": true,
    "resolved_at": "2026-10-09T11:54:56+00:00",
-   "distance_to_target_pct": 101.7,
+   "distance_to_target_pct": 102.1,
    "updated_by": 92,
    "updates": null,
    "change_type": "TARGET_CHANGED,TIMEFRAME_CHANGED,CONDITION_CHANGED"
@@ -7301,7 +7380,7 @@
    "url": "https://x.com/killaxbt/status/2106043183738110004",
    "verifiable": true,
    "resolved_at": "2026-10-02T17:20:00+00:00",
-   "distance_to_target_pct": 80.5,
+   "distance_to_target_pct": 80.8,
    "updated_by": 53,
    "updates": 39,
    "change_type": "TARGET_CHANGED"
@@ -7328,7 +7407,7 @@
    "url": "https://x.com/xapa03/status/2106040022050730414",
    "verifiable": true,
    "resolved_at": "2026-10-03T09:35:57+00:00",
-   "distance_to_target_pct": 51.3,
+   "distance_to_target_pct": 51.5,
    "updated_by": null,
    "updates": null,
    "change_type": null
@@ -7355,7 +7434,7 @@
    "url": "https://x.com/tedpillows/status/2106022448911065199",
    "verifiable": true,
    "resolved_at": "2026-10-02T17:30:56+00:00",
-   "distance_to_target_pct": 76.5,
+   "distance_to_target_pct": 76.8,
    "updated_by": 52,
    "updates": 44,
    "change_type": "TARGET_CHANGED,TIMEFRAME_CHANGED"
@@ -7382,7 +7461,7 @@
    "url": "https://x.com/tedpillows/status/2106022448911065199",
    "verifiable": true,
    "resolved_at": "2026-10-03T05:02:06.960039+00:00",
-   "distance_to_target_pct": 70.5,
+   "distance_to_target_pct": 70.7,
    "updated_by": null,
    "updates": 45,
    "change_type": "TARGET_CHANGED"
@@ -7461,7 +7540,7 @@
    "url": "https://x.com/tedpillows/status/2105942922063749240",
    "verifiable": true,
    "resolved_at": "2026-10-02T14:04:14+00:00",
-   "distance_to_target_pct": 75.5,
+   "distance_to_target_pct": 75.8,
    "updated_by": 50,
    "updates": 15,
    "change_type": "CONDITION_CHANGED"
@@ -7488,7 +7567,7 @@
    "url": "https://x.com/tedpillows/status/2105942922063749240",
    "verifiable": true,
    "resolved_at": "2026-10-02T14:04:14+00:00",
-   "distance_to_target_pct": 76.5,
+   "distance_to_target_pct": 76.8,
    "updated_by": 51,
    "updates": null,
    "change_type": "TARGET_CHANGED"
@@ -7515,7 +7594,7 @@
    "url": "https://x.com/tedpillows/status/2105712992130122208",
    "verifiable": true,
    "resolved_at": "2026-10-02T05:02:04.823996+00:00",
-   "distance_to_target_pct": 73.5,
+   "distance_to_target_pct": 73.8,
    "updated_by": null,
    "updates": 37,
    "change_type": "TARGET_CHANGED,CONDITION_CHANGED"
@@ -7542,7 +7621,7 @@
    "url": "https://x.com/xapa03/status/2105712489413349696",
    "verifiable": true,
    "resolved_at": "2026-10-06T17:11:58+00:00",
-   "distance_to_target_pct": 51.3,
+   "distance_to_target_pct": 51.5,
    "updated_by": null,
    "updates": 38,
    "change_type": "TARGET_CHANGED"
@@ -7569,7 +7648,7 @@
    "url": "https://x.com/xapa03/status/2105712489413349696",
    "verifiable": true,
    "resolved_at": "2026-10-06T17:11:58+00:00",
-   "distance_to_target_pct": 101.7,
+   "distance_to_target_pct": 102.1,
    "updated_by": 73,
    "updates": 36,
    "change_type": "TARGET_CHANGED,TIMEFRAME_CHANGED,CONDITION_CHANGED"
@@ -7596,7 +7675,7 @@
    "url": "https://x.com/killaxbt/status/2105711354665714108",
    "verifiable": true,
    "resolved_at": "2026-10-02T15:26:38+00:00",
-   "distance_to_target_pct": 101.7,
+   "distance_to_target_pct": 102.1,
    "updated_by": 48,
    "updates": 29,
    "change_type": "TARGET_CHANGED,CONDITION_CHANGED"
@@ -7623,7 +7702,7 @@
    "url": "https://x.com/killaxbt/status/2105711354665714108",
    "verifiable": true,
    "resolved_at": "2026-10-02T17:20:00+00:00",
-   "distance_to_target_pct": 242.9,
+   "distance_to_target_pct": 243.5,
    "updated_by": 54,
    "updates": 30,
    "change_type": "DIRECTION_FLIP,TARGET_CHANGED,TIMEFRAME_CHANGED"
@@ -7650,7 +7729,7 @@
    "url": "https://x.com/xapa03/status/2105590833873404225",
    "verifiable": true,
    "resolved_at": "2026-10-01T17:32:34+00:00",
-   "distance_to_target_pct": 57.3,
+   "distance_to_target_pct": 57.6,
    "updated_by": 41,
    "updates": 35,
    "change_type": "TARGET_CHANGED"
@@ -7677,7 +7756,7 @@
    "url": "https://x.com/tedpillows/status/2105579134676090890",
    "verifiable": true,
    "resolved_at": "2026-10-01T17:34:34+00:00",
-   "distance_to_target_pct": 60.4,
+   "distance_to_target_pct": 60.6,
    "updated_by": 43,
    "updates": 28,
    "change_type": "TARGET_CHANGED,CONDITION_CHANGED"
@@ -7704,7 +7783,7 @@
    "url": "https://x.com/xapa03/status/2105404255138206114",
    "verifiable": true,
    "resolved_at": "2026-10-01T06:12:00.942685+00:00",
-   "distance_to_target_pct": 67.4,
+   "distance_to_target_pct": 67.7,
    "updated_by": null,
    "updates": 31,
    "change_type": "CONDITION_CHANGED"
@@ -7731,7 +7810,7 @@
    "url": "https://x.com/xapa03/status/2105404255138206114",
    "verifiable": true,
    "resolved_at": "2026-10-01T09:29:09+00:00",
-   "distance_to_target_pct": 65.4,
+   "distance_to_target_pct": 65.7,
    "updated_by": 38,
    "updates": 32,
    "change_type": "TARGET_CHANGED"
@@ -7758,7 +7837,7 @@
    "url": "https://x.com/xapa03/status/2105404255138206114",
    "verifiable": true,
    "resolved_at": "2026-10-01T17:32:34+00:00",
-   "distance_to_target_pct": 79.5,
+   "distance_to_target_pct": 79.8,
    "updated_by": 42,
    "updates": 33,
    "change_type": "TARGET_CHANGED,TIMEFRAME_CHANGED"
@@ -7785,7 +7864,7 @@
    "url": "https://x.com/xapa03/status/2105385190939926892",
    "verifiable": true,
    "resolved_at": "2026-09-30T21:07:45+00:00",
-   "distance_to_target_pct": 71.7,
+   "distance_to_target_pct": 71.9,
    "updated_by": 34,
    "updates": 25,
    "change_type": "CONDITION_CHANGED"
@@ -7812,7 +7891,7 @@
    "url": "https://x.com/xapa03/status/2105385190939926892",
    "verifiable": true,
    "resolved_at": "2026-09-30T21:07:45+00:00",
-   "distance_to_target_pct": 61.4,
+   "distance_to_target_pct": 61.6,
    "updated_by": 35,
    "updates": 26,
    "change_type": "CONDITION_CHANGED"
@@ -7839,7 +7918,7 @@
    "url": "https://x.com/xapa03/status/2105385190939926892",
    "verifiable": true,
    "resolved_at": "2026-09-30T21:07:45+00:00",
-   "distance_to_target_pct": 70.7,
+   "distance_to_target_pct": 70.9,
    "updated_by": 36,
    "updates": 21,
    "change_type": "TARGET_CHANGED,CONDITION_CHANGED"
@@ -7866,7 +7945,7 @@
    "url": "https://x.com/killaxbt/status/2105313570669941147",
    "verifiable": true,
    "resolved_at": "2026-10-01T17:28:03+00:00",
-   "distance_to_target_pct": 0.9,
+   "distance_to_target_pct": 1.0,
    "updated_by": 39,
    "updates": 17,
    "change_type": "DIRECTION_FLIP,TARGET_CHANGED"
@@ -7893,7 +7972,7 @@
    "url": "https://x.com/killaxbt/status/2105313570669941147",
    "verifiable": true,
    "resolved_at": "2026-10-01T17:28:03+00:00",
-   "distance_to_target_pct": 101.7,
+   "distance_to_target_pct": 102.1,
    "updated_by": 40,
    "updates": null,
    "change_type": "TARGET_CHANGED,CONDITION_CHANGED"
@@ -7920,7 +7999,7 @@
    "url": "https://x.com/tedpillows/status/2105239228913488367",
    "verifiable": true,
    "resolved_at": "2026-10-01T08:42:40+00:00",
-   "distance_to_target_pct": 72.5,
+   "distance_to_target_pct": 72.8,
    "updated_by": 37,
    "updates": null,
    "change_type": "TARGET_CHANGED"
@@ -7947,7 +8026,7 @@
    "url": "https://x.com/tedpillows/status/2105226143477514542",
    "verifiable": true,
    "resolved_at": "2026-10-02T05:02:04.823996+00:00",
-   "distance_to_target_pct": 72.5,
+   "distance_to_target_pct": 72.8,
    "updated_by": null,
    "updates": null,
    "change_type": null
@@ -7974,7 +8053,7 @@
    "url": "https://x.com/xapa03/status/2105224884272120167",
    "verifiable": true,
    "resolved_at": "2026-09-30T19:52:00+00:00",
-   "distance_to_target_pct": 55.3,
+   "distance_to_target_pct": 55.6,
    "updated_by": 31,
    "updates": 19,
    "change_type": "TARGET_CHANGED"
@@ -8001,7 +8080,7 @@
    "url": "https://x.com/xapa03/status/2105224884272120167",
    "verifiable": true,
    "resolved_at": "2026-09-30T19:52:00+00:00",
-   "distance_to_target_pct": 48.6,
+   "distance_to_target_pct": 48.8,
    "updated_by": 32,
    "updates": 20,
    "change_type": "TARGET_CHANGED,TIMEFRAME_CHANGED"
@@ -8028,7 +8107,7 @@
    "url": "https://x.com/xapa03/status/2105206747300253876",
    "verifiable": true,
    "resolved_at": "2026-09-30T09:15:00+00:00",
-   "distance_to_target_pct": 70.7,
+   "distance_to_target_pct": 70.9,
    "updated_by": 25,
    "updates": 13,
    "change_type": "TARGET_CHANGED"
@@ -8055,7 +8134,7 @@
    "url": "https://x.com/xapa03/status/2105206747300253876",
    "verifiable": true,
    "resolved_at": "2026-09-30T09:15:00+00:00",
-   "distance_to_target_pct": 67.0,
+   "distance_to_target_pct": 67.3,
    "updated_by": 26,
    "updates": 14,
    "change_type": "TARGET_CHANGED,TIMEFRAME_CHANGED"
@@ -8082,7 +8161,7 @@
    "url": "https://x.com/xapa03/status/2105206747300253876",
    "verifiable": true,
    "resolved_at": "2026-09-30T19:52:00+00:00",
-   "distance_to_target_pct": 60.8,
+   "distance_to_target_pct": 61.0,
    "updated_by": 33,
    "updates": 9,
    "change_type": "TARGET_CHANGED"
@@ -8109,7 +8188,7 @@
    "url": "https://x.com/xapa03/status/2105206747300253876",
    "verifiable": true,
    "resolved_at": "2026-10-07T07:37:22+00:00",
-   "distance_to_target_pct": 59.4,
+   "distance_to_target_pct": 59.6,
    "updated_by": 75,
    "updates": null,
    "change_type": "DIRECTION_FLIP,TARGET_CHANGED,TIMEFRAME_CHANGED,CONDITION_CHANGED"
@@ -8136,7 +8215,7 @@
    "url": "https://x.com/xapa03/status/2105206747300253876",
    "verifiable": true,
    "resolved_at": "2026-10-08T09:52:49+00:00",
-   "distance_to_target_pct": 51.3,
+   "distance_to_target_pct": 51.5,
    "updated_by": 81,
    "updates": null,
    "change_type": "DIRECTION_FLIP,TARGET_CHANGED,TIMEFRAME_CHANGED"
@@ -8163,7 +8242,7 @@
    "url": "https://x.com/xapa03/status/2105206747300253876",
    "verifiable": true,
    "resolved_at": "2026-10-08T09:52:49+00:00",
-   "distance_to_target_pct": 101.7,
+   "distance_to_target_pct": 102.1,
    "updated_by": 82,
    "updates": 10,
    "change_type": "TARGET_CHANGED,TIMEFRAME_CHANGED,CONDITION_CHANGED"
@@ -8216,7 +8295,7 @@
    "url": "https://x.com/killaxbt/status/2105005838540915006",
    "verifiable": true,
    "resolved_at": "2026-09-30T15:07:24+00:00",
-   "distance_to_target_pct": 75.5,
+   "distance_to_target_pct": 75.8,
    "updated_by": 29,
    "updates": 16,
    "change_type": "DIRECTION_FLIP,TARGET_CHANGED,TIMEFRAME_CHANGED"
@@ -8243,7 +8322,7 @@
    "url": "https://x.com/killaxbt/status/2104946217700446260",
    "verifiable": true,
    "resolved_at": "2026-09-29T18:44:35+00:00",
-   "distance_to_target_pct": -49.6,
+   "distance_to_target_pct": -49.5,
    "updated_by": 17,
    "updates": null,
    "change_type": "DIRECTION_FLIP,TARGET_CHANGED,TIMEFRAME_CHANGED"
@@ -8270,7 +8349,7 @@
    "url": "https://x.com/tedpillows/status/2104930892951212154",
    "verifiable": true,
    "resolved_at": "2026-10-02T08:48:13+00:00",
-   "distance_to_target_pct": 69.4,
+   "distance_to_target_pct": 69.7,
    "updated_by": 44,
    "updates": 7,
    "change_type": "TARGET_CHANGED"
@@ -8297,7 +8376,7 @@
    "url": "https://x.com/xapa03/status/2104844094950293997",
    "verifiable": true,
    "resolved_at": "2026-09-30T08:02:56+00:00",
-   "distance_to_target_pct": 60.0,
+   "distance_to_target_pct": 60.2,
    "updated_by": 19,
    "updates": null,
    "change_type": "TARGET_CHANGED"
@@ -8324,7 +8403,7 @@
    "url": "https://x.com/xapa03/status/2104844094950293997",
    "verifiable": true,
    "resolved_at": "2026-09-30T08:02:56+00:00",
-   "distance_to_target_pct": 51.3,
+   "distance_to_target_pct": 51.5,
    "updated_by": 20,
    "updates": 8,
    "change_type": "TARGET_CHANGED,TIMEFRAME_CHANGED,CONDITION_CHANGED"
@@ -8351,7 +8430,7 @@
    "url": "https://x.com/killaxbt/status/2104584345407136029",
    "verifiable": true,
    "resolved_at": "2026-09-28T22:53:04+00:00",
-   "distance_to_target_pct": 101.7,
+   "distance_to_target_pct": 102.1,
    "updated_by": null,
    "updates": null,
    "change_type": null
@@ -8378,7 +8457,7 @@
    "url": "https://x.com/xapa03/status/2104534467310174210",
    "verifiable": true,
    "resolved_at": "2026-09-29T08:01:53+00:00",
-   "distance_to_target_pct": 60.0,
+   "distance_to_target_pct": 60.2,
    "updated_by": 14,
    "updates": 5,
    "change_type": "TARGET_CHANGED,CONDITION_CHANGED"
@@ -8405,7 +8484,7 @@
    "url": "https://x.com/xapa03/status/2104534467310174210",
    "verifiable": true,
    "resolved_at": "2026-09-30T08:02:56+00:00",
-   "distance_to_target_pct": 51.3,
+   "distance_to_target_pct": 51.5,
    "updated_by": 21,
    "updates": 6,
    "change_type": "TARGET_CHANGED,CONDITION_CHANGED"
@@ -8432,7 +8511,7 @@
    "url": "https://x.com/xapa03/status/2104534467310174210",
    "verifiable": true,
    "resolved_at": "2026-09-30T08:02:56+00:00",
-   "distance_to_target_pct": 55.3,
+   "distance_to_target_pct": 55.6,
    "updated_by": 24,
    "updates": null,
    "change_type": "DIRECTION_FLIP,TARGET_CHANGED"
@@ -8459,7 +8538,7 @@
    "url": "https://x.com/xapa03/status/2104534467310174210",
    "verifiable": true,
    "resolved_at": "2026-10-13T00:21:59+00:00",
-   "distance_to_target_pct": 58.3,
+   "distance_to_target_pct": 58.6,
    "updated_by": null,
    "updates": null,
    "change_type": null
@@ -8486,7 +8565,7 @@
    "url": "https://x.com/tedpillows/status/2104490051350786412",
    "verifiable": true,
    "resolved_at": "2026-09-29T13:46:47+00:00",
-   "distance_to_target_pct": 60.4,
+   "distance_to_target_pct": 60.6,
    "updated_by": 15,
    "updates": 1,
    "change_type": "TARGET_CHANGED"
@@ -8513,7 +8592,7 @@
    "url": "https://x.com/xapa03/status/2104457211585909164",
    "verifiable": true,
    "resolved_at": "2026-09-28T11:31:32+00:00",
-   "distance_to_target_pct": 58.3,
+   "distance_to_target_pct": 58.6,
    "updated_by": 8,
    "updates": 3,
    "change_type": "TIMEFRAME_CHANGED"
@@ -8540,7 +8619,7 @@
    "url": "https://x.com/xapa03/status/2104457211585909164",
    "verifiable": true,
    "resolved_at": "2026-09-28T11:31:32+00:00",
-   "distance_to_target_pct": 31.1,
+   "distance_to_target_pct": 31.3,
    "updated_by": 9,
    "updates": 4,
    "change_type": "TARGET_CHANGED,CONDITION_CHANGED"
@@ -8567,7 +8646,7 @@
    "url": "https://x.com/xapa03/status/2104149049431445757",
    "verifiable": true,
    "resolved_at": "2026-09-28T06:24:32+00:00",
-   "distance_to_target_pct": 101.7,
+   "distance_to_target_pct": 102.1,
    "updated_by": 5,
    "updates": null,
    "change_type": "DIRECTION_FLIP,TARGET_CHANGED,TIMEFRAME_CHANGED"
@@ -8594,7 +8673,7 @@
    "url": "https://x.com/xapa03/status/2104149049431445757",
    "verifiable": true,
    "resolved_at": "2026-09-28T06:24:32+00:00",
-   "distance_to_target_pct": 58.3,
+   "distance_to_target_pct": 58.6,
    "updated_by": 6,
    "updates": null,
    "change_type": "TARGET_CHANGED,TIMEFRAME_CHANGED"
@@ -8621,7 +8700,7 @@
    "url": "https://x.com/tedpillows/status/2104134266426974275",
    "verifiable": true,
    "resolved_at": "2026-09-28T08:35:02+00:00",
-   "distance_to_target_pct": 67.4,
+   "distance_to_target_pct": 67.7,
    "updated_by": 7,
    "updates": null,
    "change_type": "TARGET_CHANGED,CONDITION_CHANGED"
@@ -8648,7 +8727,7 @@
    "url": "https://x.com/tedpillows/status/2104134266426974275",
    "verifiable": true,
    "resolved_at": "2026-10-01T06:12:00.942685+00:00",
-   "distance_to_target_pct": 72.1,
+   "distance_to_target_pct": 72.4,
    "updated_by": null,
    "updates": null,
    "change_type": null
