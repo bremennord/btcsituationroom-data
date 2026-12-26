@@ -1,26 +1,26 @@
 {
- "generated_at": "2026-12-26T05:02:20.364993+00:00",
- "btc_price": 49039.2,
+ "generated_at": "2026-12-26T11:15:06.662921+00:00",
+ "btc_price": 49330.1,
  "outlook": {
   "BTC": {
    "horizons": {
     "24h": {
-     "label": "bullisch",
+     "label": "neutral / gemischt",
      "counts": {
-      "pos": 2,
+      "pos": 1,
       "neu": 0,
-      "neg": 0
+      "neg": 1
      },
      "accounts": 2
     },
     "3d": {
-     "label": "neutral / gemischt",
+     "label": "leicht bullisch",
      "counts": {
       "pos": 2,
       "neu": 1,
-      "neg": 2
+      "neg": 1
      },
-     "accounts": 5
+     "accounts": 4
     },
     "7d": {
      "label": "leicht bullisch",
@@ -32,8 +32,8 @@
      "accounts": 6
     }
    },
-   "scenario": "Mehrheit (7 T): leicht bullisch. Wahrscheinlichste Zone laut Quellen: $47k–48k bis $50k–52k; Ausbruch über $50k–52k wäre das nächste Signal.",
-   "risk": "Bruch unter $47k–48k (genannt von @tedpillows, @xapa03)",
+   "scenario": "Mehrheit (7 T): leicht bullisch. Wahrscheinlichste Zone laut Quellen: $47k–49k bis $50k–52k; Ausbruch über $50k–52k wäre das nächste Signal.",
+   "risk": "Bruch unter $47k–49k (genannt von @tedpillows, @xapa03)",
    "consensus": {
     "pos": 4,
     "neu": 0,
@@ -41,10 +41,10 @@
    },
    "confidence": "Mittel",
    "levels": {
-    "support": "$47k–48k",
+    "support": "$47k–49k",
     "resistance": "$50k–52k"
    },
-   "n_posts": 46,
+   "n_posts": 47,
    "sources": [
     {
      "account": "xapa03",
@@ -280,7 +280,7 @@
    "themes": [
     {
      "name": "Nahost",
-     "posts": 48,
+     "posts": 45,
      "impact": [
       "Öl ↑",
       "Gold ↑",
@@ -290,7 +290,7 @@
     },
     {
      "name": "Russland / Ukraine",
-     "posts": 20,
+     "posts": 21,
      "impact": [
       "Energie ↑",
       "Europa-Risiko ↑",
@@ -298,7 +298,7 @@
      ]
     }
    ],
-   "n_posts": 118,
+   "n_posts": 117,
    "sources": [
     {
      "account": "jameslavish",
@@ -336,6 +336,13 @@
      "timestamp": "2026-12-23T21:00:11+00:00"
     },
     {
+     "account": "e_boeminghaus",
+     "tweet_id": "2136769831437205566",
+     "url": "https://x.com/e_boeminghaus/status/2136769831437205566",
+     "summary": "Hacker dringen in mehrere Banken Kambodschas ein und plündern Kundenkonten. Die Zentralbank begrenzt daraufhin landesweit digitale Überweisungen auf 500 US-Dollar. Im Kambodscha…",
+     "timestamp": "2026-12-26T10:23:21+00:00"
+    },
+    {
      "account": "osint613",
      "tweet_id": "2136034122636144752",
      "url": "https://x.com/osint613/status/2136034122636144752",
@@ -348,30 +355,23 @@
      "url": "https://x.com/zerohedge/status/2135726137191854121",
      "summary": "Premarket movers: Mag 7 stocks are mostly higher with Nvidia leading gains as some AI-related stocks edge higher following Tuesday’s selloff (Nvidia (NVDA) +0.4%, Alphabet (GOOGL)…",
      "timestamp": "2026-12-23T13:16:05+00:00"
-    },
-    {
-     "account": "zerohedge",
-     "tweet_id": "2135728424161259930",
-     "url": "https://x.com/zerohedge/status/2135728424161259930",
-     "summary": "Futures Edge Higher As Trump Dithers On Chip Curbs, Oil Slides Ahead Of PCE",
-     "timestamp": "2026-12-23T13:25:10+00:00"
     }
    ],
    "impact_kind": "Typisches Marktmuster (Systemeinschätzung, keine Prognose)"
   }
  },
  "changed": {
-  "since": "2026-12-25T17:05:24.922614+00:00",
+  "since": "2026-12-26T05:02:29.215727+00:00",
   "new": [
    {
-    "account": "jameslavish",
-    "text": "I repeat: corporate and bank cash accounts can be hacked and stolen. The Bitcoin protocol cannot. BREAKING: Coinbase is now hit by a massive cyberattack, with hackers exploiting a…",
-    "url": "https://x.com/jameslavish/status/2136517431208349942"
+    "account": "tedpillows",
+    "text": "$BTC is trying to reclaim $49,000 here. This is the same zone where Bitcoin was trading when ETFs launched. Also, $49K is the level where BTC formed its bottom during the infamous…",
+    "url": "https://x.com/tedpillows/status/2136750108087656694"
    },
    {
     "account": "tedpillows",
-    "text": "Bitcoin swept the liquidity above $50K. Now the biggest cluster is around $44K-$45K. Is a correction next? Media",
-    "url": "https://x.com/tedpillows/status/2136527448603017699"
+    "text": "$BTC got rejected in the $50,000-$52,000 zone. Now, Bitcoin is slowly coming down, and it needs to hold the $48,000-$48,500 level. Losing this means BTC will erase its Santa pump.",
+    "url": "https://x.com/tedpillows/status/2136776152249143633"
    }
   ],
   "changed": [],
@@ -481,7 +481,7 @@
    "deadline": null,
    "time_horizon": null,
    "prediction_date": "2026-12-25T09:52:11+00:00",
-   "distance_pct": 4.0,
+   "distance_pct": 3.4,
    "conditions": null,
    "evidence": "$50,000-$52,000 is the next big resistance zone for Bitcoin and a reclaim could result in another 10%-15% rally."
   },
@@ -492,7 +492,7 @@
    "deadline": null,
    "time_horizon": null,
    "prediction_date": "2026-12-25T10:03:25+00:00",
-   "distance_pct": 4.0,
+   "distance_pct": 3.4,
    "conditions": null,
    "evidence": "Bitcoin should now be able to move toward $51,000, with Ethereum leading the rally."
   },
@@ -503,7 +503,7 @@
    "deadline": null,
    "time_horizon": null,
    "prediction_date": "2026-12-23T19:26:36+00:00",
-   "distance_pct": 512.0,
+   "distance_pct": 508.5,
    "conditions": null,
    "evidence": "🚨 NEW VIDEO 🚨 The Power Law Says Bitcoin Is Still Destined for $300k @moneyordebt on why the power law still holds after a 67% drawdown, how network growth drives bitcoin’s value, and why a return to trend could put bitcoin at $300,000 in early 2029."
   },
@@ -525,7 +525,7 @@
    "deadline": "2026-12-28T15:06:00+00:00",
    "time_horizon": "this week",
    "prediction_date": "2026-12-21T15:06:00+00:00",
-   "distance_pct": -11.3,
+   "distance_pct": -11.8,
    "conditions": "if we are going to see a push towards 48-49K this week",
    "evidence": "Ideally, we want to see $BTC hold the 43-44K region if we are going to see a push towards 48-49K this week."
   }
@@ -534,7 +534,7 @@
   {
    "topic": "BTC",
    "main": "bullish",
-   "main_share": 56,
+   "main_share": 44,
    "account": "zerohedge",
    "stance": "bearish",
    "text": "Anthropic Crashed Bitcoin With What It Wouldn't Say. It Then Sparked A Rally With 222 Notes That Still Don't Say It https://www.zerohedge.com/crypto/anthropic-crashed-bitcoin-what-it-wouldnt-say-it-th",
@@ -543,7 +543,7 @@
   {
    "topic": "BTC",
    "main": "bullish",
-   "main_share": 56,
+   "main_share": 44,
    "account": "jameslavish",
    "stance": "bearish",
    "text": "The Strategic Bitcoin Reserve has bought zero bitcoin.\n\n\n\nThe CLARITY Act failed 49 to 50.\n\n\n\n20+ treasury companies sold bitcoin, stopped buying or wound down. Public miners sold 32,000+ BTC in the f",
@@ -562,16 +562,15 @@
  "consensus_21d": {
   "BTC": {
    "majority": "bullish",
-   "score": 56,
+   "score": 44,
    "n": 9,
    "counts": {
-    "bullish": 5,
-    "neutral": 0,
+    "bullish": 4,
+    "neutral": 1,
     "bearish": 4
    },
    "supporting": [
     "killaxbt",
-    "xapa03",
     "tylerdurden",
     "tedpillows",
     "danheld"
@@ -653,384 +652,126 @@
   "high": 1000000.0
  },
  "daily": {
-  "report_date": "2026-12-25",
-  "generated_at": "2026-12-26T05:01:59.351842+00:00",
+  "report_date": "2026-12-26",
+  "generated_at": "2026-12-26T11:02:01.130498+00:00",
   "written_by": "rules",
   "window": {
-   "from": "2026-12-25T05:01:59.312745+00:00",
-   "to": "2026-12-26T05:01:59.351842+00:00"
+   "from": "2026-12-25T11:02:01.100520+00:00",
+   "to": "2026-12-26T11:02:01.130498+00:00"
   },
   "key_points": [
-   {
-    "text": "@xapa03 ändert Prognose: BTC DOWN $45.500 → BTC DOWN (today)",
-    "ids": [
-     "2136311648000582073"
-    ]
-   },
-   {
-    "text": "@xapa03 ändert Prognose: BTC UP $54.000 → BTC DOWN $45.500",
-    "ids": [
-     "2136310196376854634"
-    ]
-   },
-   {
-    "text": "@osint613 wechselt Fed-These: lockernd → straffend",
-    "ids": [
-     "2135992830904438974"
-    ]
-   },
-   {
-    "text": "Neue BTC-Prognose von @xapa03: BTC RANGE $51.000",
-    "ids": [
-     "2136402427469525459"
-    ]
-   },
    {
     "text": "@jameslavish: I repeat: corporate and bank cash accounts can be hacked and stolen. The Bitcoin protocol cannot. BREAKING: Coinbase is now hit by a massive cyberattack, with hackers exploiting a…",
     "ids": [
      "2136517431208349942"
     ]
+   },
+   {
+    "text": "@tedpillows: $BTC is trying to reclaim $49,000 here. This is the same zone where Bitcoin was trading when ETFs launched. Also, $49K is the level where BTC formed its bottom during the infamous…",
+    "ids": [
+     "2136750108087656694"
+    ]
+   },
+   {
+    "text": "@tedpillows: $BTC got rejected in the $50,000-$52,000 zone. Now, Bitcoin is slowly coming down, and it needs to hold the $48,000-$48,500 level. Losing this means BTC will erase its Santa pump.",
+    "ids": [
+     "2136776152249143633"
+    ]
+   },
+   {
+    "text": "@tedpillows: Bitcoin swept the liquidity above $50K. Now the biggest cluster is around $44K-$45K. Is a correction next? Media",
+    "ids": [
+     "2136527448603017699"
+    ]
+   },
+   {
+    "text": "@killaxbt: Remember, it’s Christmas. Historically, every time, $BTC has retraced before continuing to range. Despite the upside move we’ve seen (23rd-25th), it’s worth observing whether we…",
+    "ids": [
+     "2136506654451458391"
+    ]
    }
   ],
   "sections": {
-   "TOP_DEVELOPMENTS": "@jameslavish: I repeat: corporate and bank cash accounts can be hacked and stolen. The Bitcoin protocol cannot. BREAKING: Coinbase is now hit by a massive cyberattack, with hackers exploiting a… · @xapa03: As i said: \" Many traders have become accustomed to the idea that any pump can be easily shorted. Every pump, no matter how small, is met with short positions, and price targets… · @tedpillows: $BTC is now above $50,000. $50,000-$52,000 is the next big resistance zone for Bitcoin and a reclaim could result in another 10%-15% rally.",
-   "BTC_OUTLOOK": "Stimmung 56 % bullisch (9/12 Accounts mit Meinung). Median offener Kursziele $300.000. @jameslavish: I repeat: corporate and bank cash accounts can be hacked and stolen. The Bitcoin protocol cannot. BREAKING: Coinbase is now hit by a massive cyberattack, with hackers exploiting a… · @xapa03: As i said: \" Many traders have become accustomed to the idea that any pump can be easily shorted. Every pump, no matter how small, is met with short positions, and price targets… · @tedpillows: $BTC is now above $50,000. $50,000-$52,000 is the next big resistance zone for Bitcoin and a reclaim could result in another 10%-15% rally.",
-   "MACRO_OUTLOOK": "@jameslavish: I repeat: corporate and bank cash accounts can be hacked and stolen. The Bitcoin protocol cannot. BREAKING: Coinbase is now hit by a massive cyberattack, with hackers exploiting a… · @tedpillows: Don't forget we are still trading in a range and it's Christmas with a thin orderbook. Stock market performance will decide where we go next weeks with $BTC and altcoins.",
+   "TOP_DEVELOPMENTS": "@jameslavish: I repeat: corporate and bank cash accounts can be hacked and stolen. The Bitcoin protocol cannot. BREAKING: Coinbase is now hit by a massive cyberattack, with hackers exploiting a… · @tedpillows: $BTC is trying to reclaim $49,000 here. This is the same zone where Bitcoin was trading when ETFs launched. Also, $49K is the level where BTC formed its bottom during the infamous… · @killaxbt: Remember, it’s Christmas. Historically, every time, $BTC has retraced before continuing to range. Despite the upside move we’ve seen (23rd-25th), it’s worth observing whether we…",
+   "BTC_OUTLOOK": "Stimmung 44 % bullisch (9/12 Accounts mit Meinung). Median offener Kursziele $300.000. @jameslavish: I repeat: corporate and bank cash accounts can be hacked and stolen. The Bitcoin protocol cannot. BREAKING: Coinbase is now hit by a massive cyberattack, with hackers exploiting a… · @tedpillows: $BTC is trying to reclaim $49,000 here. This is the same zone where Bitcoin was trading when ETFs launched. Also, $49K is the level where BTC formed its bottom during the infamous… · @killaxbt: Remember, it’s Christmas. Historically, every time, $BTC has retraced before continuing to range. Despite the upside move we’ve seen (23rd-25th), it’s worth observing whether we…",
+   "MACRO_OUTLOOK": "@jameslavish: I repeat: corporate and bank cash accounts can be hacked and stolen. The Bitcoin protocol cannot. BREAKING: Coinbase is now hit by a massive cyberattack, with hackers exploiting a… · @e_boeminghaus: Hacker dringen in mehrere Banken Kambodschas ein und plündern Kundenkonten. Die Zentralbank begrenzt daraufhin landesweit digitale Überweisungen auf 500 US-Dollar. Im Kambodscha… · @tedpillows: Don't forget we are still trading in a range and it's Christmas with a thin orderbook. Stock market performance will decide where we go next weeks with $BTC and altcoins.",
    "GLOBAL_LIQUIDITY": "@tedpillows: Bitcoin swept the liquidity above $50K. Now the biggest cluster is around $44K-$45K. Is a correction next? Media · @jameslavish: Bitcoin is the gift that keeps giving. Scarce, durable, and still the hardest asset on the balance sheet. Merry Christmas from Strive!",
    "FED_RATES": "Keine relevanten Aussagen.",
-   "DXY_TREASURIES": "@xapa03: Ride the cycles, or harvest them? Every Bitcoiner eventually faces this question. Here are the numbers. RIDING THE CYCLES $BTC's long-run growth in USD is extraordinary, but it is…",
+   "DXY_TREASURIES": "@e_boeminghaus: Hacker dringen in mehrere Banken Kambodschas ein und plündern Kundenkonten. Die Zentralbank begrenzt daraufhin landesweit digitale Überweisungen auf 500 US-Dollar. Im Kambodscha…",
    "GOLD": "Keine relevanten Aussagen.",
-   "GEOPOLITICS": "@jameslavish: I repeat: corporate and bank cash accounts can be hacked and stolen. The Bitcoin protocol cannot. BREAKING: Coinbase is now hit by a massive cyberattack, with hackers exploiting a… · @osint613: NEW: Iran threatens to shut down Middle East energy production. The IRGC threatens again that renewed airstrikes could halt 25 million barrels of daily oil production and cripple…",
-   "CONSENSUS": "BTC: 56 % bullisch (5/9) · Liquidität: 80 % expandierend (4/5) · Fed: 67 % straffend (6/9) · Geopolitik-Risiko: 100 % erhöht (8/8)",
+   "GEOPOLITICS": "@jameslavish: I repeat: corporate and bank cash accounts can be hacked and stolen. The Bitcoin protocol cannot. BREAKING: Coinbase is now hit by a massive cyberattack, with hackers exploiting a… · @e_boeminghaus: Hacker dringen in mehrere Banken Kambodschas ein und plündern Kundenkonten. Die Zentralbank begrenzt daraufhin landesweit digitale Überweisungen auf 500 US-Dollar. Im Kambodscha… · @zerohedge: Hormuz Paused Germany's Chemical Crisis, 2027 Brings It Back",
+   "CONSENSUS": "BTC: 44 % bullisch (4/9) · Liquidität: 80 % expandierend (4/5) · Fed: 67 % straffend (6/9) · Geopolitik-Risiko: 100 % erhöht (8/8)",
    "CONTRARIAN": "@zerohedge (BTC bärisch): Anthropic Crashed Bitcoin With What It Wouldn't Say. It Then Sparked A Rally With 222 Notes That Still Don't Say It http · @jameslavish (BTC bärisch): The Strategic Bitcoin Reserve has bought zero bitcoin.\n\n\n\nThe CLARITY Act failed 49 to 50.\n\n\n\n20+ treasury companies sol · @zerohedge (Liquidität schrumpfend): WTI Extends Slide After Surprise Crude Build, Cushing Jump; SPR Drained For 10th Straight Week https://www.zerohedge.com · @killaxbt (Fed lockernd): $BTC\n\n\n\nShorting Monday high since 126K has been flawless.\n\n\n\nIt's relatively simple. Observe the market structure, whet"
   },
-  "new_predictions": [
-   {
-    "id": 327,
-    "account": "xapa03",
-    "tweet_id": "2136402427469525459",
-    "prediction_date": "2026-12-25T10:03:25+00:00",
-    "asset_or_metric": "BTC",
-    "prediction_type": "PRICE_TARGET",
-    "direction": "RANGE",
-    "target": 51000.0,
-    "target_low": null,
-    "target_high": null,
-    "deadline": null,
-    "time_horizon": null,
-    "conditions": null,
-    "status": "OPEN",
-    "status_note": null,
-    "btc_price_when_prediction_made": 50400.0,
-    "evidence": "Bitcoin should now be able to move toward $51,000, with Ethereum leading the rally.",
-    "label": "BTC RANGE $51.000",
-    "url": "https://x.com/xapa03/status/2136402427469525459"
-   },
-   {
-    "id": 326,
-    "account": "tedpillows",
-    "tweet_id": "2136399600793813095",
-    "prediction_date": "2026-12-25T09:52:11+00:00",
-    "asset_or_metric": "BTC",
-    "prediction_type": "PRICE_TARGET",
-    "direction": "RANGE",
-    "target": null,
-    "target_low": 50000.0,
-    "target_high": 52000.0,
-    "deadline": null,
-    "time_horizon": null,
-    "conditions": null,
-    "status": "OPEN",
-    "status_note": null,
-    "btc_price_when_prediction_made": 50400.0,
-    "evidence": "$50,000-$52,000 is the next big resistance zone for Bitcoin and a reclaim could result in another 10%-15% rally.",
-    "label": "BTC RANGE $50.000–52.000",
-    "url": "https://x.com/tedpillows/status/2136399600793813095"
-   }
-  ],
-  "updated_predictions": [
-   {
-    "account": "xapa03",
-    "change": "TARGET_CHANGED,TIMEFRAME_CHANGED",
-    "note": "BTC DOWN $45.500 → BTC DOWN (today)",
-    "tweet_id": "2136311648000582073",
-    "url": "https://x.com/xapa03/status/2136311648000582073",
-    "detected_at": "2026-12-25T05:02:04.295835+00:00"
-   },
-   {
-    "account": "xapa03",
-    "change": "DIRECTION_FLIP,TARGET_CHANGED,CONDITION_CHANGED",
-    "note": "BTC UP $54.000 → BTC DOWN $45.500",
-    "tweet_id": "2136310196376854634",
-    "url": "https://x.com/xapa03/status/2136310196376854634",
-    "detected_at": "2026-12-25T05:02:04.293820+00:00"
-   },
-   {
-    "account": "timevalueofbtc",
-    "change": "TIMEFRAME_CHANGED",
-    "note": "FED_FUNDS HIKE (in January) → FED_FUNDS HIKE",
-    "tweet_id": "2136219406598565968",
-    "url": "https://x.com/timevalueofbtc/status/2136219406598565968",
-    "detected_at": "2026-12-25T05:02:04.289787+00:00"
-   }
-  ],
-  "invalidated_predictions": [
-   {
-    "id": 325,
-    "account": "xapa03",
-    "tweet_id": "2136311648000582073",
-    "prediction_date": "2026-12-25T04:02:42+00:00",
-    "asset_or_metric": "BTC",
-    "prediction_type": "DIRECTION",
-    "direction": "DOWN",
-    "target": null,
-    "target_low": null,
-    "target_high": null,
-    "deadline": "2026-12-25T22:02:42+00:00",
-    "time_horizon": "today",
-    "conditions": null,
-    "status": "INVALIDATED",
-    "status_note": "Vom Autor zurückgenommen: https://x.com/xapa03/status/2136402427469525459",
-    "btc_price_when_prediction_made": 49322.0,
-    "evidence": "By today afternoon the next timeframe will join the overheated zone, the last time that happened, Bitcoin dumped from that point.",
-    "label": "BTC DOWN (today)",
-    "url": "https://x.com/xapa03/status/2136311648000582073"
-   }
-  ],
-  "thesis_changes": [
-   {
-    "account": "osint613",
-    "topic": "FED",
-    "from": "easing",
-    "to": "tightening",
-    "tweet_id": "2135992830904438974"
-   }
-  ],
+  "new_predictions": [],
+  "updated_predictions": [],
+  "invalidated_predictions": [],
+  "thesis_changes": [],
   "since_morning": {
-   "since": "2026-12-25T06:00:00+00:00",
-   "relevant_posts": 17,
+   "since": "2026-12-26T06:00:00+00:00",
+   "relevant_posts": 4,
    "consensus_shifts": [],
-   "new_predictions": 2,
+   "new_predictions": 0,
    "posts": [
     {
      "account": "tedpillows",
-     "tweet_id": "2136539269397172670",
-     "timestamp": "2026-12-25T19:07:11+00:00",
-     "relevance": 62,
-     "summary": "$ETH has a few liquidity clusters right now. On the upside, there's one short-side liquidity around $1,650. On the downside, there are two long-side liquidity around $1,550 and…",
-     "categories": [
-      "LIQUIDITY"
-     ],
-     "url": "https://x.com/tedpillows/status/2136539269397172670"
-    },
-    {
-     "account": "tedpillows",
-     "tweet_id": "2136527448603017699",
-     "timestamp": "2026-12-25T18:20:13+00:00",
-     "relevance": 88,
-     "summary": "Bitcoin swept the liquidity above $50K. Now the biggest cluster is around $44K-$45K. Is a correction next? Media",
+     "tweet_id": "2136776152249143633",
+     "timestamp": "2026-12-26T10:48:28+00:00",
+     "relevance": 92,
+     "summary": "$BTC got rejected in the $50,000-$52,000 zone. Now, Bitcoin is slowly coming down, and it needs to hold the $48,000-$48,500 level. Losing this means BTC will erase its Santa pump.",
      "categories": [
       "BITCOIN",
-      "BTC_PRICE",
-      "LIQUIDITY"
+      "BTC_PRICE"
      ],
-     "url": "https://x.com/tedpillows/status/2136527448603017699"
+     "url": "https://x.com/tedpillows/status/2136776152249143633"
     },
     {
-     "account": "jameslavish",
-     "tweet_id": "2136517431208349942",
-     "timestamp": "2026-12-25T17:40:24+00:00",
-     "relevance": 100,
-     "summary": "I repeat: corporate and bank cash accounts can be hacked and stolen. The Bitcoin protocol cannot. BREAKING: Coinbase is now hit by a massive cyberattack, with hackers exploiting a…",
+     "account": "zerohedge",
+     "tweet_id": "2136772804901064752",
+     "timestamp": "2026-12-26T10:35:10+00:00",
+     "relevance": 65,
+     "summary": "Hormuz Paused Germany's Chemical Crisis, 2027 Brings It Back",
      "categories": [
-      "BITCOIN",
+      "ENERGY",
+      "GEOPOLITICS"
+     ],
+     "url": "https://x.com/zerohedge/status/2136772804901064752"
+    },
+    {
+     "account": "e_boeminghaus",
+     "tweet_id": "2136769831437205566",
+     "timestamp": "2026-12-26T10:23:21+00:00",
+     "relevance": 82,
+     "summary": "Hacker dringen in mehrere Banken Kambodschas ein und plündern Kundenkonten. Die Zentralbank begrenzt daraufhin landesweit digitale Überweisungen auf 500 US-Dollar. Im Kambodscha…",
+     "categories": [
+      "DXY",
       "BANKING",
       "WAR"
      ],
-     "url": "https://x.com/jameslavish/status/2136517431208349942"
-    },
-    {
-     "account": "killaxbt",
-     "tweet_id": "2136506654451458391",
-     "timestamp": "2026-12-25T16:57:35+00:00",
-     "relevance": 84,
-     "summary": "Remember, it’s Christmas. Historically, every time, $BTC has retraced before continuing to range. Despite the upside move we’ve seen (23rd-25th), it’s worth observing whether we…",
-     "categories": [
-      "BITCOIN",
-      "BTC_TECHNICAL"
-     ],
-     "url": "https://x.com/killaxbt/status/2136506654451458391"
-    },
-    {
-     "account": "xapa03",
-     "tweet_id": "2136480042255556780",
-     "timestamp": "2026-12-25T15:11:50+00:00",
-     "relevance": 84,
-     "summary": "Good evening, it’s always the same script. This time we perfectly hit the max level of my Fib Scalper, entered the red zone, and started to dump. People are claiming now that it…",
-     "categories": [
-      "BITCOIN",
-      "BTC_TECHNICAL"
-     ],
-     "url": "https://x.com/xapa03/status/2136480042255556780"
-    },
-    {
-     "account": "nolimitgains",
-     "tweet_id": "2136479806350876898",
-     "timestamp": "2026-12-25T15:10:54+00:00",
-     "relevance": 60,
-     "summary": "Last time this happened, Bitcoin was $9,000.",
-     "categories": [
-      "BITCOIN"
-     ],
-     "url": "https://x.com/nolimitgains/status/2136479806350876898"
-    },
-    {
-     "account": "jameslavish",
-     "tweet_id": "2136461973357216246",
-     "timestamp": "2026-12-25T14:00:02+00:00",
-     "relevance": 74,
-     "summary": "Bitcoin is the gift that keeps giving. Scarce, durable, and still the hardest asset on the balance sheet. Merry Christmas from Strive!",
-     "categories": [
-      "BITCOIN",
-      "LIQUIDITY"
-     ],
-     "url": "https://x.com/strive/status/2136461973357216246"
-    },
-    {
-     "account": "killaxbt",
-     "tweet_id": "2136445353922531460",
-     "timestamp": "2026-12-25T12:54:00+00:00",
-     "relevance": 68,
-     "summary": "$BTC 50s. ✅ Next, the range continues. 🔴 $BTC See you soon... 50s.",
-     "categories": [
-      "BITCOIN",
-      "BTC_TECHNICAL"
-     ],
-     "url": "https://x.com/killaxbt/status/2136445353922531460"
+     "url": "https://x.com/e_boeminghaus/status/2136769831437205566"
     },
     {
      "account": "tedpillows",
-     "tweet_id": "2136445188734058734",
-     "timestamp": "2026-12-25T12:53:20+00:00",
-     "relevance": 66,
-     "summary": "If you invested $1,000 last Christmas, today it would be worth: • $BTC: $575 • $ETH: $549 • $BNB: $566 • $XRP: $447 • $SOL: $516 • $DOGE: $410 • $ADA: $388 • $SUI: $438 I hope…",
-     "categories": [
-      "BITCOIN"
-     ],
-     "url": "https://x.com/tedpillows/status/2136445188734058734"
-    },
-    {
-     "account": "tedpillows",
-     "tweet_id": "2136441245622792461",
-     "timestamp": "2026-12-25T12:37:40+00:00",
-     "relevance": 72,
-     "summary": "Don't forget we are still trading in a range and it's Christmas with a thin orderbook. Stock market performance will decide where we go next weeks with $BTC and altcoins.",
-     "categories": [
-      "BITCOIN",
-      "BTC_TECHNICAL",
-      "EQUITIES"
-     ],
-     "url": "https://x.com/tedpillows/status/2136441245622792461"
-    },
-    {
-     "account": "xapa03",
-     "tweet_id": "2136404294085882004",
-     "timestamp": "2026-12-25T10:10:50+00:00",
-     "relevance": 84,
-     "summary": "If Bitcoin stays above 50,400$ and flip that previous resistence to support, you can be very sure, that is a huge bullish sign. DAILY close should be watched very carefully NFA",
-     "categories": [
-      "BITCOIN",
-      "BTC_TECHNICAL"
-     ],
-     "url": "https://x.com/xapa03/status/2136404294085882004"
-    },
-    {
-     "account": "xapa03",
-     "tweet_id": "2136402557576597572",
-     "timestamp": "2026-12-25T10:03:56+00:00",
+     "tweet_id": "2136750108087656694",
+     "timestamp": "2026-12-26T09:04:59+00:00",
      "relevance": 94,
-     "summary": "Ride the cycles, or harvest them? Every Bitcoiner eventually faces this question. Here are the numbers. RIDING THE CYCLES $BTC's long-run growth in USD is extraordinary, but it is…",
-     "categories": [
-      "BITCOIN",
-      "BTC_PRICE",
-      "BTC_TECHNICAL",
-      "DXY"
-     ],
-     "url": "https://x.com/btcanalytica/status/2136402557576597572"
-    },
-    {
-     "account": "xapa03",
-     "tweet_id": "2136402427469525459",
-     "timestamp": "2026-12-25T10:03:25+00:00",
-     "relevance": 100,
-     "summary": "As i said: \" Many traders have become accustomed to the idea that any pump can be easily shorted. Every pump, no matter how small, is met with short positions, and price targets…",
-     "categories": [
-      "BITCOIN",
-      "BTC_PRICE",
-      "BTC_TECHNICAL"
-     ],
-     "url": "https://x.com/xapa03/status/2136402427469525459"
-    },
-    {
-     "account": "osint613",
-     "tweet_id": "2136400305902473551",
-     "timestamp": "2026-12-25T09:54:59+00:00",
-     "relevance": 65,
-     "summary": "Iraq says tanker attacks have caused $700 million in losses. Baghdad says 13 drones targeted Iraqi oil tankers in its territorial waters in recent days.",
-     "categories": [
-      "ENERGY",
-      "WAR"
-     ],
-     "url": "https://x.com/osint613/status/2136400305902473551"
-    },
-    {
-     "account": "osint613",
-     "tweet_id": "2136399976682905638",
-     "timestamp": "2026-12-25T09:53:41+00:00",
-     "relevance": 72,
-     "summary": "NEW: Iran threatens to shut down Middle East energy production. The IRGC threatens again that renewed airstrikes could halt 25 million barrels of daily oil production and cripple…",
-     "categories": [
-      "ENERGY",
-      "GEOPOLITICS",
-      "WAR"
-     ],
-     "url": "https://x.com/osint613/status/2136399976682905638"
-    },
-    {
-     "account": "tedpillows",
-     "tweet_id": "2136399600793813095",
-     "timestamp": "2026-12-25T09:52:11+00:00",
-     "relevance": 100,
-     "summary": "$BTC is now above $50,000. $50,000-$52,000 is the next big resistance zone for Bitcoin and a reclaim could result in another 10%-15% rally.",
-     "categories": [
-      "BITCOIN",
-      "BTC_PRICE",
-      "BTC_TECHNICAL"
-     ],
-     "url": "https://x.com/tedpillows/status/2136399600793813095"
-    },
-    {
-     "account": "tedpillows",
-     "tweet_id": "2136375915655712901",
-     "timestamp": "2026-12-25T08:18:04+00:00",
-     "relevance": 88,
-     "summary": "ETFs bought $281,000,000 in $BTC and $36,400,000 in $ETH yesterday. Institutions are buying again.",
+     "summary": "$BTC is trying to reclaim $49,000 here. This is the same zone where Bitcoin was trading when ETFs launched. Also, $49K is the level where BTC formed its bottom during the infamous…",
      "categories": [
       "BITCOIN",
       "BTC_PRICE",
       "BTC_ETF"
      ],
-     "url": "https://x.com/tedpillows/status/2136375915655712901"
+     "url": "https://x.com/tedpillows/status/2136750108087656694"
     }
    ]
   },
   "stats": {
-   "posts_new": 33,
+   "posts_new": 20,
    "posts_relevant": 4,
    "predictions_new": 0,
    "predictions_updated": 0,
    "invalidated": 0,
-   "posts_analysed": 34,
+   "posts_analysed": 22,
    "evaluated": 0
   }
  }
