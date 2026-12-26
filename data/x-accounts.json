@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-26T11:15:06.662921+00:00",
+ "generated_at": "2026-12-26T17:05:22.183032+00:00",
  "accounts": [
   {
    "handle": "killaxbt",
    "display_name": "Killa",
    "status": {
     "ok": true,
-    "last_ok_at": "2026-12-26T11:02:00.946830+00:00",
+    "last_ok_at": "2026-12-26T17:01:52.809209+00:00",
     "error": null
    },
    "bias": {
@@ -14,10 +14,10 @@
      "stance": "bullish",
      "posts": 48,
      "last": {
-      "tweet_id": "2136214238398189588",
-      "text": "Either we are going to see the quickest bottom formation in history, with $BTC essentially V shape recovering from the lows and pushing up in Q1 next year. \n\n\n\nOR we are going to range at the lows, meaning our bull marke",
-      "url": "https://x.com/killaxbt/status/2136214238398189588",
-      "timestamp": "2026-12-24T21:35:38+00:00"
+      "tweet_id": "2136856644751372668",
+      "text": "$BTC \n\n\n\nWe are following Scenario 3: price manipulates below the lows, reclaims the previous range, establishes acceptance, and then expands higher.\n\n\n\nIn the end on the HTF, this will be where the bottom forms.\n\nInvers",
+      "url": "https://x.com/killaxbt/status/2136856644751372668",
+      "timestamp": "2026-12-26T16:08:19+00:00"
      }
     },
     "FED": {
@@ -69,33 +69,6 @@
     }
    ],
    "open_predictions": [
-    {
-     "id": 307,
-     "account": "killaxbt",
-     "tweet_id": "2135029021574610989",
-     "prediction_date": "2026-12-21T15:06:00+00:00",
-     "asset_or_metric": "BTC",
-     "prediction_type": "PRICE_TARGET",
-     "direction": "DOWN",
-     "target": null,
-     "target_low": 43000.0,
-     "target_high": 44000.0,
-     "deadline": "2026-12-28T15:06:00+00:00",
-     "time_horizon": "this week",
-     "conditions": "if we are going to see a push towards 48-49K this week",
-     "status": "OPEN",
-     "status_note": null,
-     "btc_price_when_prediction_made": 44995.7,
-     "evidence": "Ideally, we want to see $BTC hold the 43-44K region if we are going to see a push towards 48-49K this week.",
-     "label": "BTC DOWN $43.000–44.000 (this week)",
-     "url": "https://x.com/killaxbt/status/2135029021574610989",
-     "verifiable": true,
-     "resolved_at": null,
-     "distance_to_target_pct": -11.8,
-     "updated_by": null,
-     "updates": 279,
-     "change_type": "DIRECTION_FLIP,TARGET_CHANGED,TIMEFRAME_CHANGED,CONDITION_CHANGED"
-    },
     {
      "id": 293,
      "account": "killaxbt",
@@ -150,6 +123,33 @@
     }
    ],
    "previous_predictions": [
+    {
+     "id": 307,
+     "account": "killaxbt",
+     "tweet_id": "2135029021574610989",
+     "prediction_date": "2026-12-21T15:06:00+00:00",
+     "asset_or_metric": "BTC",
+     "prediction_type": "PRICE_TARGET",
+     "direction": "DOWN",
+     "target": null,
+     "target_low": 43000.0,
+     "target_high": 44000.0,
+     "deadline": "2026-12-28T15:06:00+00:00",
+     "time_horizon": "this week",
+     "conditions": "if we are going to see a push towards 48-49K this week",
+     "status": "INVALIDATED",
+     "status_note": "Vom Autor zurückgenommen: https://x.com/killaxbt/status/2136856644751372668",
+     "btc_price_when_prediction_made": 44995.7,
+     "evidence": "Ideally, we want to see $BTC hold the 43-44K region if we are going to see a push towards 48-49K this week.",
+     "label": "BTC DOWN $43.000–44.000 (this week)",
+     "url": "https://x.com/killaxbt/status/2135029021574610989",
+     "verifiable": true,
+     "resolved_at": "2026-12-26T16:08:19+00:00",
+     "distance_to_target_pct": -11.8,
+     "updated_by": null,
+     "updates": 279,
+     "change_type": "DIRECTION_FLIP,TARGET_CHANGED,TIMEFRAME_CHANGED,CONDITION_CHANGED"
+    },
     {
      "id": 297,
      "account": "killaxbt",
@@ -334,7 +334,7 @@
      "url": "https://x.com/killaxbt/status/2132098300404773113",
      "verifiable": true,
      "resolved_at": "2026-12-13T15:25:38+00:00",
-     "distance_to_target_pct": 224.3,
+     "distance_to_target_pct": 224.4,
      "updated_by": 284,
      "updates": 282,
      "change_type": "TARGET_CHANGED,CONDITION_CHANGED"
@@ -392,44 +392,17 @@
      "updated_by": 307,
      "updates": 278,
      "change_type": "DIRECTION_FLIP,TARGET_CHANGED,TIMEFRAME_CHANGED,CONDITION_CHANGED"
-    },
-    {
-     "id": 278,
-     "account": "killaxbt",
-     "tweet_id": "2131095861203435747",
-     "prediction_date": "2026-12-10T18:37:01+00:00",
-     "asset_or_metric": "BTC",
-     "prediction_type": "PRICE_TARGET",
-     "direction": "UP",
-     "target": 50000.0,
-     "target_low": null,
-     "target_high": null,
-     "deadline": null,
-     "time_horizon": null,
-     "conditions": null,
-     "status": "UPDATED",
-     "status_note": "BTC UP $50.000 → BTC UP $48.800",
-     "btc_price_when_prediction_made": 46866.6,
-     "evidence": "Wanna see $BTC give us a retest slightly above $50K.",
-     "label": "BTC UP $50.000",
-     "url": "https://x.com/killaxbt/status/2131095861203435747",
-     "verifiable": true,
-     "resolved_at": "2026-12-11T13:55:04+00:00",
-     "distance_to_target_pct": 1.4,
-     "updated_by": 279,
-     "updates": 277,
-     "change_type": "CONDITION_CHANGED"
     }
    ],
    "track_record": {
     "total": 88,
-    "open": 3,
+    "open": 2,
     "correct": 4,
     "partially_correct": 0,
     "wrong": 0,
     "expired": 0,
     "updated": 63,
-    "invalidated": 18,
+    "invalidated": 19,
     "closed": 4,
     "hit_30d": {
      "rate": null,
@@ -455,13 +428,13 @@
    "display_name": "XAPA",
    "status": {
     "ok": true,
-    "last_ok_at": "2026-12-26T11:02:00.946830+00:00",
+    "last_ok_at": "2026-12-26T17:01:52.809209+00:00",
     "error": null
    },
    "bias": {
     "BTC": {
-     "stance": "neutral",
-     "posts": 34,
+     "stance": "bullish",
+     "posts": 33,
      "last": {
       "tweet_id": "2136480042255556780",
       "text": "Good evening, it’s always the same script.\n\nThis time we perfectly hit the max level of my Fib Scalper, entered the red zone, and started to dump.\n\nPeople are claiming now that it must have happened because of the Coinba",
@@ -868,7 +841,7 @@
    "display_name": "Open Source Intel",
    "status": {
     "ok": true,
-    "last_ok_at": "2026-12-26T11:02:00.946830+00:00",
+    "last_ok_at": "2026-12-26T17:01:52.809209+00:00",
     "error": null
    },
    "bias": {
@@ -948,7 +921,7 @@
    "display_name": "Tuur Demeester",
    "status": {
     "ok": true,
-    "last_ok_at": "2026-12-26T11:02:00.946830+00:00",
+    "last_ok_at": "2026-12-26T17:01:52.809209+00:00",
     "error": null
    },
    "bias": {},
@@ -989,7 +962,7 @@
    "display_name": "Tyler",
    "status": {
     "ok": true,
-    "last_ok_at": "2026-12-26T11:02:00.946830+00:00",
+    "last_ok_at": "2026-12-26T17:01:52.809209+00:00",
     "error": null
    },
    "bias": {
@@ -1094,7 +1067,7 @@
    "display_name": "zerohedge",
    "status": {
     "ok": true,
-    "last_ok_at": "2026-12-26T11:02:00.946830+00:00",
+    "last_ok_at": "2026-12-26T17:01:52.809209+00:00",
     "error": null
    },
    "bias": {
@@ -1109,13 +1082,13 @@
      }
     },
     "LIQUIDITY": {
-     "stance": "contracting",
-     "posts": 4,
+     "stance": "expanding",
+     "posts": 5,
      "last": {
-      "tweet_id": "2135762651175084379",
-      "text": "WTI Extends Slide After Surprise Crude Build, Cushing Jump; SPR Drained For 10th Straight Week https://www.zerohedge.com/energy/wti-extends-slide-after-surprise-crude-build-cushing-jump-spr-drained-10th-straight-week",
-      "url": "https://x.com/zerohedge/status/2135762651175084379",
-      "timestamp": "2026-12-23T15:41:11+00:00"
+      "tweet_id": "2136839495819391321",
+      "text": "You Can't Outrun The Money Printer By Working Harder https://www.zerohedge.com/personal-finance/you-cant-outrun-money-printer-working-harder",
+      "url": "https://x.com/zerohedge/status/2136839495819391321",
+      "timestamp": "2026-12-26T15:00:11+00:00"
      }
     },
     "FED": {
@@ -1130,16 +1103,23 @@
     },
     "GEO": {
      "stance": "elevated",
-     "posts": 57,
+     "posts": 58,
      "last": {
-      "tweet_id": "2136772804901064752",
-      "text": "Hormuz Paused Germany's Chemical Crisis, 2027 Brings It Back https://www.zerohedge.com/energy/hormuz-paused-germanys-chemical-crisis-2027-brings-it-back",
-      "url": "https://x.com/zerohedge/status/2136772804901064752",
-      "timestamp": "2026-12-26T10:35:10+00:00"
+      "tweet_id": "2136816846137389177",
+      "text": "Where's The Value In American Nuclear Energy? https://www.zerohedge.com/energy/wheres-value-american-nuclear-energy",
+      "url": "https://x.com/zerohedge/status/2136816846137389177",
+      "timestamp": "2026-12-26T13:30:10+00:00"
      }
     }
    },
    "thesis_changes": [
+    {
+     "topic": "LIQUIDITY",
+     "stance": "expanding",
+     "previous_stance": "contracting",
+     "since": "2026-12-26T15:00:11+00:00",
+     "tweet_id": "2136839495819391321"
+    },
     {
      "topic": "LIQUIDITY",
      "stance": "contracting",
@@ -1523,13 +1503,13 @@
    "display_name": "Emanuel Böminghaus",
    "status": {
     "ok": true,
-    "last_ok_at": "2026-12-26T11:02:00.946830+00:00",
+    "last_ok_at": "2026-12-26T17:01:52.809209+00:00",
     "error": null
    },
    "bias": {
     "GEO": {
      "stance": "elevated",
-     "posts": 11,
+     "posts": 10,
      "last": {
       "tweet_id": "2136769831437205566",
       "text": "Hacker dringen in mehrere Banken Kambodschas ein und plündern Kundenkonten. Die Zentralbank begrenzt daraufhin landesweit digitale Überweisungen auf 500 US-Dollar.\n\n\n\nIm Kambodscha geht das Licht aus. Mein Video zum Them",
@@ -1575,7 +1555,7 @@
    "display_name": "Ted",
    "status": {
     "ok": true,
-    "last_ok_at": "2026-12-26T11:02:00.946830+00:00",
+    "last_ok_at": "2026-12-26T17:01:52.809209+00:00",
     "error": null
    },
    "bias": {
@@ -1583,10 +1563,10 @@
      "stance": "bullish",
      "posts": 33,
      "last": {
-      "tweet_id": "2136776152249143633",
-      "text": "$BTC got rejected in the $50,000-$52,000 zone.\n\n\n\nNow, Bitcoin is slowly coming down, and it needs to hold the $48,000-$48,500 level.\n\n\n\nLosing this means BTC will erase its Santa pump.",
-      "url": "https://x.com/tedpillows/status/2136776152249143633",
-      "timestamp": "2026-12-26T10:48:28+00:00"
+      "tweet_id": "2136793648998351286",
+      "text": "This whale sold another $40,000,000 in $BTC and bought 22,615 $ETH.\n\n\n\nBullish.\n\nA whale is selling $BTC and buying $ETH. In just 4 weeks, he has sold $209 Million in Bitcoin and bought 142,000 Ethereum.",
+      "url": "https://x.com/tedpillows/status/2136793648998351286",
+      "timestamp": "2026-12-26T11:58:00+00:00"
      }
     },
     "LIQUIDITY": {
@@ -1611,7 +1591,7 @@
     },
     "GEO": {
      "stance": "elevated",
-     "posts": 4,
+     "posts": 3,
      "last": {
       "tweet_id": "2136525483164713246",
       "text": "Russia attacked Finland?",
@@ -2076,7 +2056,7 @@
    "display_name": "James Lavish",
    "status": {
     "ok": true,
-    "last_ok_at": "2026-12-26T11:02:00.946830+00:00",
+    "last_ok_at": "2026-12-26T17:01:52.809209+00:00",
     "error": null
    },
    "bias": {
@@ -2476,13 +2456,13 @@
    "display_name": "Nik Bhatia",
    "status": {
     "ok": true,
-    "last_ok_at": "2026-12-26T11:02:00.946830+00:00",
+    "last_ok_at": "2026-12-26T17:01:52.809209+00:00",
     "error": null
    },
    "bias": {
     "BTC": {
      "stance": "bearish",
-     "posts": 7,
+     "posts": 6,
      "last": {
       "tweet_id": "2133990944475333113",
       "text": "A weekly bitcoin close above $52,000 is bullish. A lot of work to do. I don't make the rules.",
@@ -2614,7 +2594,7 @@
      "url": "https://x.com/timevalueofbtc/status/2135819379510308998",
      "verifiable": true,
      "resolved_at": null,
-     "distance_to_target_pct": 508.1,
+     "distance_to_target_pct": 508.2,
      "updated_by": null,
      "updates": null,
      "change_type": null
@@ -2815,7 +2795,7 @@
    "display_name": "Dan Held",
    "status": {
     "ok": true,
-    "last_ok_at": "2026-12-26T11:02:00.946830+00:00",
+    "last_ok_at": "2026-12-26T17:01:52.809209+00:00",
     "error": null
    },
    "bias": {
@@ -2955,13 +2935,13 @@
    "display_name": "NoLimit",
    "status": {
     "ok": true,
-    "last_ok_at": "2026-12-26T11:02:00.946830+00:00",
+    "last_ok_at": "2026-12-26T17:01:52.809209+00:00",
     "error": null
    },
    "bias": {
     "BTC": {
      "stance": "bearish",
-     "posts": 19,
+     "posts": 16,
      "last": {
       "tweet_id": "2135585244354867549",
       "text": "New crypto prediction is live for subscribers.\n\n\n\nA year ago I told you where Bitcoin and Ethereum were headed. It happened.\n\n\n\nIf you own ANY crypto, read the new one before it's too late…\nBitcoin will go down to $50k -",
@@ -2981,12 +2961,12 @@
     },
     "GEO": {
      "stance": "elevated",
-     "posts": 2,
+     "posts": 3,
      "last": {
-      "tweet_id": "2135681241135333573",
-      "text": "BREAKING: Australia is taking key government portals offline until January 4 to block cyberattacks, per ASIC and the ATO.\n\n\n\nThe corporate regulator ASIC shut its company registers and filing systems at 5pm today. The ta",
-      "url": "https://x.com/nolimitgains/status/2135681241135333573",
-      "timestamp": "2026-12-23T10:17:41+00:00"
+      "tweet_id": "2136788650704646620",
+      "text": "BREAKING: Coinbase was exploited for an estimated $80 million on Christmas Day, per CoinDesk.\n\n\n\nThe attacker found a bug in how the exchange processes deposits and used it to take the company's own money, mostly in USDC",
+      "url": "https://x.com/nolimitgains/status/2136788650704646620",
+      "timestamp": "2026-12-26T11:38:08+00:00"
      }
     }
    },
@@ -3043,7 +3023,7 @@
      "url": "https://x.com/nolimitgains/status/2129145761296236948",
      "verifiable": true,
      "resolved_at": null,
-     "distance_to_target_pct": 508.1,
+     "distance_to_target_pct": 508.2,
      "updated_by": null,
      "updates": null,
      "change_type": null
