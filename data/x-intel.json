@@ -1,23 +1,23 @@
 {
- "generated_at": "2026-12-26T17:05:22.183032+00:00",
- "btc_price": 49328.4,
+ "generated_at": "2026-12-27T05:14:40.720060+00:00",
+ "btc_price": 49168.9,
  "outlook": {
   "BTC": {
    "horizons": {
     "24h": {
-     "label": "bullisch",
+     "label": "leicht bullisch",
      "counts": {
       "pos": 2,
       "neu": 0,
-      "neg": 0
+      "neg": 1
      },
-     "accounts": 2
+     "accounts": 3
     },
     "3d": {
      "label": "bullisch",
      "counts": {
-      "pos": 3,
-      "neu": 0,
+      "pos": 2,
+      "neu": 1,
       "neg": 0
      },
      "accounts": 3
@@ -44,8 +44,15 @@
     "support": "$47k–49k",
     "resistance": "$50k–52k"
    },
-   "n_posts": 48,
+   "n_posts": 47,
    "sources": [
+    {
+     "account": "xapa03",
+     "tweet_id": "2136880765673832513",
+     "url": "https://x.com/xapa03/status/2136880765673832513",
+     "summary": "#Bitcoin What could we expect next? It’s important to understand how the crowd thinks, they keep expecting lower and lower prices. If everyone is waiting for them, will we…",
+     "timestamp": "2026-12-26T17:44:10+00:00"
+    },
     {
      "account": "killaxbt",
      "tweet_id": "2136856644751372668",
@@ -94,13 +101,6 @@
      "url": "https://x.com/nolimitgains/status/2135585244354867549",
      "summary": "New crypto prediction is live for subscribers. A year ago I told you where Bitcoin and Ethereum were headed. It happened. If you own ANY crypto, read the new one before it's too…",
      "timestamp": "2026-12-23T03:56:14+00:00"
-    },
-    {
-     "account": "nolimitgains",
-     "tweet_id": "2135252758060011923",
-     "url": "https://x.com/nolimitgains/status/2135252758060011923",
-     "summary": "People know me as the guy who predicted where Bitcoin would bottom a YEAR in advance, with insane accuracy. How did I do it? I care about sentiment way more than price. Always…",
-     "timestamp": "2026-12-22T05:55:03+00:00"
     }
    ],
    "kind": "system"
@@ -128,11 +128,11 @@
     "7d": {
      "label": "leicht Risk-On",
      "counts": {
-      "pos": 4,
+      "pos": 3,
       "neu": 2,
       "neg": 1
      },
-     "accounts": 7
+     "accounts": 6
     }
    },
    "drivers": [
@@ -142,12 +142,12 @@
    ],
    "risk": "Anstehende Termine in den Posts: PCE (20×), EARNINGS (4×)",
    "consensus": {
-    "pos": 4,
+    "pos": 3,
     "neu": 2,
     "neg": 1
    },
-   "confidence": "Mittel",
-   "n_posts": 15,
+   "confidence": "Niedrig",
+   "n_posts": 14,
    "sources": [
     {
      "account": "timevalueofbtc",
@@ -185,13 +185,6 @@
      "timestamp": "2026-12-21T10:13:44+00:00"
     },
     {
-     "account": "killaxbt",
-     "tweet_id": "2134359537255657961",
-     "url": "https://x.com/killaxbt/status/2134359537255657961",
-     "summary": "$BTC Shorting Monday high since 126K has been flawless. It's relatively simple. Observe the market structure, whether bullish or bearish, and identify if we're pumping into supply…",
-     "timestamp": "2026-12-19T18:45:42+00:00"
-    },
-    {
      "account": "nolimitgains",
      "tweet_id": "2136154457587224901",
      "url": "https://x.com/nolimitgains/status/2136154457587224901",
@@ -204,6 +197,13 @@
      "url": "https://x.com/osint613/status/2135992830904438974",
      "summary": "President Trump ranks the Federal Reserve above China as the biggest problem facing the U.S. His target is the Fed's interest rate hikes.",
      "timestamp": "2026-12-24T06:55:50+00:00"
+    },
+    {
+     "account": "zerohedge",
+     "tweet_id": "2135910877219979748",
+     "url": "https://x.com/zerohedge/status/2135910877219979748",
+     "summary": "\"Accelerating To A Cliff\": TS Lombard Sees One Last Risk-On Year Before The Fed, China And A Worker Shortage Collide With The AI Boom",
+     "timestamp": "2026-12-24T01:30:11+00:00"
     }
    ]
   },
@@ -287,7 +287,7 @@
    "themes": [
     {
      "name": "Nahost",
-     "posts": 35,
+     "posts": 40,
      "impact": [
       "Öl ↑",
       "Gold ↑",
@@ -305,7 +305,7 @@
      ]
     }
    ],
-   "n_posts": 92,
+   "n_posts": 86,
    "sources": [
     {
      "account": "jameslavish",
@@ -320,13 +320,6 @@
      "url": "https://x.com/tedpillows/status/2136092019462402388",
      "summary": "$BTC is now above $48,500. US stock futures are up today, while oil and DXY are down. Pre-market stock trading insights: ▫️Nasdaq futures is up 0.25% 🟠 ▫️S&P futures is up 0.24% 🟠",
      "timestamp": "2026-12-24T13:29:58+00:00"
-    },
-    {
-     "account": "zerohedge",
-     "tweet_id": "2135842931118399586",
-     "url": "https://x.com/zerohedge/status/2135842931118399586",
-     "summary": "Oil Drops, Tech Pops, Yields Chop On Trump Tumult, Macro Mélange As 'Santa Claus Rally' Starts",
-     "timestamp": "2026-12-23T21:00:11+00:00"
     },
     {
      "account": "e_boeminghaus",
@@ -362,51 +355,95 @@
      "url": "https://x.com/osint613/status/2136021370987282626",
      "summary": "Iran's government is drafting its budget for the next fiscal year on the assumption it will earn zero from oil. Monthly energy export revenue stood at $4 billion before the war.…",
      "timestamp": "2026-12-24T08:49:14+00:00"
+    },
+    {
+     "account": "osint613",
+     "tweet_id": "2135992830904438974",
+     "url": "https://x.com/osint613/status/2135992830904438974",
+     "summary": "President Trump ranks the Federal Reserve above China as the biggest problem facing the U.S. His target is the Fed's interest rate hikes.",
+     "timestamp": "2026-12-24T06:55:50+00:00"
     }
    ],
    "impact_kind": "Typisches Marktmuster (Systemeinschätzung, keine Prognose)"
   }
  },
  "changed": {
-  "since": "2026-12-26T11:15:15.428808+00:00",
+  "since": "2026-12-26T17:05:31.164372+00:00",
   "new": [
    {
-    "account": "killaxbt",
-    "text": "$BTC We are following Scenario 3: price manipulates below the lows, reclaims the previous range, establishes acceptance, and then expands higher. In the end on the HTF, this will…",
-    "url": "https://x.com/killaxbt/status/2136856644751372668"
+    "account": "xapa03",
+    "text": "BTC DOWN $47.000 (vor dem nächsten Ziel)",
+    "url": "https://x.com/xapa03/status/2136880765673832513"
+   },
+   {
+    "account": "xapa03",
+    "text": "BTC DOWN $45.000 (vor dem nächsten Ziel)",
+    "url": "https://x.com/xapa03/status/2136880765673832513"
+   },
+   {
+    "account": "xapa03",
+    "text": "BTC RANGE $48.800",
+    "url": "https://x.com/xapa03/status/2136880765673832513"
+   },
+   {
+    "account": "xapa03",
+    "text": "BTC DOWN $44.000",
+    "url": "https://x.com/xapa03/status/2136880765673832513"
+   },
+   {
+    "account": "xapa03",
+    "text": "#Bitcoin What could we expect next? It’s important to understand how the crowd thinks, they keep expecting lower and lower prices. If everyone is waiting for them, will we…",
+    "url": "https://x.com/xapa03/status/2136880765673832513"
    },
    {
     "account": "killaxbt",
-    "text": "$BTC So far, we appear to be following a very similar bottoming structure. We established our first significant high, followed by an initial low that was subsequently broken. This…",
-    "url": "https://x.com/killaxbt/status/2136804517475701128"
-   },
-   {
-    "account": "nolimitgains",
-    "text": "BREAKING: Coinbase was exploited for an estimated $80 million on Christmas Day, per CoinDesk. The attacker found a bug in how the exchange processes deposits and used it to take…",
-    "url": "https://x.com/nolimitgains/status/2136788650704646620"
+    "text": "In 5 days, we enter 2027. Looking at historical $BTC's cycles, roughly 1 year after a cycle high, BTC tends to revisit the 0.618 fib. It also typically takes another 3–6 months…",
+    "url": "https://x.com/killaxbt/status/2136967811377319981"
    }
   ],
   "changed": [
    {
-    "account": "zerohedge",
-    "text": "LIQUIDITY-These: contracting → expanding",
-    "url": "https://x.com/zerohedge/status/2136839495819391321"
+    "account": "xapa03",
+    "text": "BTC-These: bullish → bearish",
+    "url": "https://x.com/xapa03/status/2136909017888985417"
    },
    {
-    "account": "killaxbt",
-    "text": "nimmt zurück: BTC DOWN $43.000–44.000 (this week)",
-    "url": "https://x.com/killaxbt/status/2135029021574610989"
+    "account": "xapa03",
+    "text": "nimmt zurück: BTC RANGE $51.000",
+    "url": "https://x.com/xapa03/status/2136402427469525459"
    }
   ],
-  "new_consensus": [
-   "Bitcoin: leicht bullisch → bullisch"
-  ],
+  "new_consensus": [],
   "no_change": [
+   "Bitcoin bleibt bullisch",
    "Makro bleibt leicht Risk-On",
-   "Liquidität bleibt leicht expandierend"
+   "Liquidität bleibt leicht expandierend",
+   "Geopolitisches Risiko bleibt Hoch"
   ]
  },
  "important_posts": [
+  {
+   "account": "killaxbt",
+   "tweet_id": "2136967811377319981",
+   "url": "https://x.com/killaxbt/status/2136967811377319981",
+   "summary": "In 5 days, we enter 2027. Looking at historical $BTC's cycles, roughly 1 year after a cycle high, BTC tends to revisit the 0.618 fib. It also typically takes another 3–6 months…",
+   "timestamp": "2026-12-26T23:30:03+00:00",
+   "category": "BITCOIN",
+   "relevance": 100,
+   "text": "In 5 days, we enter 2027.\n\n\n\nLooking at historical $BTC's cycles, roughly 1 year after a cycle high, BTC tends to revisit the 0.618 fib. It also typically takes another 3–6 months before price breaks through to establish a new ATH.\n\n\n\nBased on the 126K high and 40K low, the 0.618 retracement sits around 82K-84K. This suggests that, realistically speaking, we should see BTC trading in the high 80Ks at some point next ",
+   "why": "Gegenposition zum aktuellen X-Konsens"
+  },
+  {
+   "account": "xapa03",
+   "tweet_id": "2136880765673832513",
+   "url": "https://x.com/xapa03/status/2136880765673832513",
+   "summary": "#Bitcoin What could we expect next? It’s important to understand how the crowd thinks, they keep expecting lower and lower prices. If everyone is waiting for them, will we…",
+   "timestamp": "2026-12-26T17:44:10+00:00",
+   "category": "BITCOIN",
+   "relevance": 100,
+   "text": "#Bitcoin \n\n\n\nWhat could we expect next?\n\n\n\nIt’s important to understand how the crowd thinks, they keep expecting lower and lower prices.\n\nIf everyone is waiting for them, will we actually see those deeper levels?\n\nI strongly doubt it, but we can not rule it out.\n\nThe reason is the balanced price!\n\nI’ve already pointed out that the breakout has happened every single time after Bitcoin touched the green vertical line.",
+   "why": "Konkrete Prognose: BTC DOWN $44.000"
+  },
   {
    "account": "killaxbt",
    "tweet_id": "2136856644751372668",
@@ -416,7 +453,7 @@
    "category": "BITCOIN",
    "relevance": 100,
    "text": "$BTC \n\n\n\nWe are following Scenario 3: price manipulates below the lows, reclaims the previous range, establishes acceptance, and then expands higher.\n\n\n\nIn the end on the HTF, this will be where the bottom forms.\n\nInverse H&S looks like it's close to being invalidated. Which leaves scenario 2 & 3. Either we form a 3 drive of the lows, or $BTC breaks significantly below 57K and moves into a new lower range. If scenari",
-   "why": "Neue Makro- oder Marktdaten"
+   "why": "Gegenposition zum aktuellen X-Konsens"
   },
   {
    "account": "jameslavish",
@@ -449,18 +486,7 @@
    "category": "BITCOIN",
    "relevance": 100,
    "text": "$BTC is now above $50,000.\n\n\n\n$50,000-$52,000 is the next big resistance zone for Bitcoin and a reclaim could result in another 10%-15% rally.",
-   "why": "Konkrete Prognose: BTC RANGE $50.000–52.000"
-  },
-  {
-   "account": "xapa03",
-   "tweet_id": "2136310196376854634",
-   "url": "https://x.com/xapa03/status/2136310196376854634",
-   "summary": "As you already know, I posted this before the breakout and pointed out that historically there has never been a single exception. Whenever the level was hit (green vertical line),…",
-   "timestamp": "2026-12-25T03:56:56+00:00",
-   "category": "BITCOIN",
-   "relevance": 100,
-   "text": "As you already know, I posted this before the breakout and pointed out that historically there has never been a single exception.\n\nWhenever the level was hit (green vertical line), it always led to a relentless pump.\n\nI just discovered something interesting on one timeframe.\n\nIt’s the first time , since the beginning of November,  Bitcoin has closed inside the orange box, which suggests strong momentum.\n\nI’m watching",
-   "why": "Ändert eine frühere Prognose dieses Accounts"
+   "why": "Gegenposition zum aktuellen X-Konsens"
   },
   {
    "account": "timevalueofbtc",
@@ -474,26 +500,15 @@
    "why": "Ändert eine frühere Prognose dieses Accounts"
   },
   {
-   "account": "killaxbt",
-   "tweet_id": "2135865254219530574",
-   "url": "https://x.com/killaxbt/status/2135865254219530574",
-   "summary": "Unironically, $BTC is going to bottom almost precisely at the level where the IBIT ETF launched. Retail bought the entire move up, only for BlackRock to buy it all back -70%…",
-   "timestamp": "2026-12-23T22:28:53+00:00",
+   "account": "tedpillows",
+   "tweet_id": "2136750108087656694",
+   "url": "https://x.com/tedpillows/status/2136750108087656694",
+   "summary": "$BTC is trying to reclaim $49,000 here. This is the same zone where Bitcoin was trading when ETFs launched. Also, $49K is the level where BTC formed its bottom during the infamous…",
+   "timestamp": "2026-12-26T09:04:59+00:00",
    "category": "BITCOIN",
-   "relevance": 100,
-   "text": "Unironically, $BTC is going to bottom almost precisely at the level where the IBIT ETF launched. \n\n\n\nRetail bought the entire move up, only for BlackRock to buy it all back -70% lower. 😂",
-   "why": "Neue Makro- oder Marktdaten"
-  },
-  {
-   "account": "timevalueofbtc",
-   "tweet_id": "2135819379510308998",
-   "url": "https://x.com/timevalueofbtc/status/2135819379510308998",
-   "summary": "I like math, and I like the coin. An excellent visit with my friend and astrophysicist @moneyordebt to discuss bitcoin's power law, from the absolute basics to whether it was…",
-   "timestamp": "2026-12-23T19:26:36+00:00",
-   "category": "BITCOIN",
-   "relevance": 100,
-   "text": "I like math, and I like the coin.\n\n\n\nAn excellent visit with my friend and astrophysicist @moneyordebt to discuss bitcoin's power law, from the absolute basics to whether it was invalidated this year.\n🚨 NEW VIDEO 🚨 The Power Law Says Bitcoin Is Still Destined for $300k @moneyordebt on why the power law still holds after a 67% drawdown, how network growth drives bitcoin’s value, and why a return to trend could put bit",
-   "why": "Konkrete Prognose: BTC UP $300.000"
+   "relevance": 94,
+   "text": "$BTC is trying to reclaim $49,000 here.\n\n\n\nThis is the same zone where Bitcoin was trading when ETFs launched.\n\n\n\nAlso, $49K is the level where BTC formed its bottom during the infamous 2024 Japan crash.\n\n\n\nA reclaim of this level will be the first sign of strength, but a bottom confirmation would need weekly and monthly close above $60,000.",
+   "why": "Gegenposition zum aktuellen X-Konsens"
   }
  ],
  "top_predictions": [
@@ -504,20 +519,42 @@
    "deadline": null,
    "time_horizon": null,
    "prediction_date": "2026-12-25T09:52:11+00:00",
-   "distance_pct": 3.4,
+   "distance_pct": 3.7,
    "conditions": null,
    "evidence": "$50,000-$52,000 is the next big resistance zone for Bitcoin and a reclaim could result in another 10%-15% rally."
   },
   {
    "account": "xapa03",
-   "label": "BTC RANGE $51.000",
-   "url": "https://x.com/xapa03/status/2136402427469525459",
+   "label": "BTC DOWN $47.000 (vor dem nächsten Ziel)",
+   "url": "https://x.com/xapa03/status/2136880765673832513",
+   "deadline": null,
+   "time_horizon": "vor dem nächsten Ziel",
+   "prediction_date": "2026-12-26T17:44:10+00:00",
+   "distance_pct": -4.4,
+   "conditions": null,
+   "evidence": "My target zone is between $47,000 and $45,000, after Bitcoin already hit the first target of $48,800."
+  },
+  {
+   "account": "xapa03",
+   "label": "BTC DOWN $45.000 (vor dem nächsten Ziel)",
+   "url": "https://x.com/xapa03/status/2136880765673832513",
+   "deadline": null,
+   "time_horizon": "vor dem nächsten Ziel",
+   "prediction_date": "2026-12-26T17:44:10+00:00",
+   "distance_pct": -8.5,
+   "conditions": null,
+   "evidence": "My target zone is between $47,000 and $45,000, after Bitcoin already hit the first target of $48,800."
+  },
+  {
+   "account": "xapa03",
+   "label": "BTC DOWN $44.000",
+   "url": "https://x.com/xapa03/status/2136880765673832513",
    "deadline": null,
    "time_horizon": null,
-   "prediction_date": "2026-12-25T10:03:25+00:00",
-   "distance_pct": 3.4,
+   "prediction_date": "2026-12-26T17:44:10+00:00",
+   "distance_pct": -10.5,
    "conditions": null,
-   "evidence": "Bitcoin should now be able to move toward $51,000, with Ethereum leading the rally."
+   "evidence": "Bitcoin did not broke below $44,000 (the maximum downside target I mentioned) and pumped straight from there to $50,000."
   },
   {
    "account": "timevalueofbtc",
@@ -526,51 +563,29 @@
    "deadline": null,
    "time_horizon": null,
    "prediction_date": "2026-12-23T19:26:36+00:00",
-   "distance_pct": 508.2,
+   "distance_pct": 510.1,
    "conditions": null,
    "evidence": "🚨 NEW VIDEO 🚨 The Power Law Says Bitcoin Is Still Destined for $300k @moneyordebt on why the power law still holds after a 67% drawdown, how network growth drives bitcoin’s value, and why a return to trend could put bitcoin at $300,000 in early 2029."
-  },
-  {
-   "account": "zerohedge",
-   "label": "BTC UP (next year)",
-   "url": "https://x.com/zerohedge/status/2135115209752600748",
-   "deadline": "2026-12-31T23:59:59+00:00",
-   "time_horizon": "next year",
-   "prediction_date": "2026-12-21T20:48:29+00:00",
-   "distance_pct": null,
-   "conditions": null,
-   "evidence": "Adam Back’s weekend post has sparked a surge in odds Satoshi will move his coins\nBREAKING: The odds of Satoshi Nakamoto moving any of his BTC by the end of next year surge to 25%."
-  },
-  {
-   "account": "nolimitgains",
-   "label": "BTC UP $300.000",
-   "url": "https://x.com/nolimitgains/status/2129145761296236948",
-   "deadline": null,
-   "time_horizon": null,
-   "prediction_date": "2026-12-05T09:28:01+00:00",
-   "distance_pct": 508.2,
-   "conditions": null,
-   "evidence": "\"Crypto cycles are over.\" \"Bitcoin is going to $300,000.\""
   }
  ],
  "contrarian": [
   {
    "topic": "BTC",
-   "main": "bullish",
+   "main": "bearish",
    "main_share": 56,
-   "account": "zerohedge",
-   "stance": "bearish",
-   "text": "Anthropic Crashed Bitcoin With What It Wouldn't Say. It Then Sparked A Rally With 222 Notes That Still Don't Say It https://www.zerohedge.com/crypto/anthropic-crashed-bitcoin-what-it-wouldnt-say-it-th",
-   "url": "https://x.com/zerohedge/status/2135751075047039474"
+   "account": "killaxbt",
+   "stance": "bullish",
+   "text": "$BTC \n\n\n\nWe are following Scenario 3: price manipulates below the lows, reclaims the previous range, establishes acceptance, and then expands higher.\n\n\n\nIn the end on the HTF, this will be where the b",
+   "url": "https://x.com/killaxbt/status/2136856644751372668"
   },
   {
    "topic": "BTC",
-   "main": "bullish",
+   "main": "bearish",
    "main_share": 56,
-   "account": "jameslavish",
-   "stance": "bearish",
-   "text": "The Strategic Bitcoin Reserve has bought zero bitcoin.\n\n\n\nThe CLARITY Act failed 49 to 50.\n\n\n\n20+ treasury companies sold bitcoin, stopped buying or wound down. Public miners sold 32,000+ BTC in the f",
-   "url": "https://x.com/mtanguma/status/2133729947696963835"
+   "account": "tylerdurden",
+   "stance": "bullish",
+   "text": "This sounded mental until Ai started hacking your bank accounts.\n\n\n\nBuy Bitcoin.\nOnly keep in dollars what you can afford to lose.",
+   "url": "https://x.com/tylerdurden/status/2135650954519478321"
   },
   {
    "topic": "FED",
@@ -584,40 +599,39 @@
  ],
  "consensus_21d": {
   "BTC": {
-   "majority": "bullish",
+   "majority": "bearish",
    "score": 56,
    "n": 9,
    "counts": {
-    "bullish": 5,
+    "bullish": 4,
     "neutral": 0,
-    "bearish": 4
+    "bearish": 5
    },
    "supporting": [
-    "killaxbt",
     "xapa03",
-    "tylerdurden",
-    "tedpillows",
-    "danheld"
-   ],
-   "contrarians": [
     "zerohedge",
     "jameslavish",
     "timevalueofbtc",
     "nolimitgains"
+   ],
+   "contrarians": [
+    "killaxbt",
+    "tylerdurden",
+    "tedpillows",
+    "danheld"
    ]
   },
   "LIQUIDITY": {
    "majority": "expanding",
-   "score": 100,
+   "score": 80,
    "n": 5,
    "counts": {
-    "expanding": 5,
-    "neutral": 0,
+    "expanding": 4,
+    "neutral": 1,
     "contracting": 0
    },
    "supporting": [
     "osint613",
-    "zerohedge",
     "tedpillows",
     "jameslavish",
     "timevalueofbtc"
@@ -669,24 +683,36 @@
   }
  },
  "btc_targets": {
-  "count": 5,
-  "median": 300000.0,
-  "low": 51000.0,
+  "count": 7,
+  "median": 51000.0,
+  "low": 44000.0,
   "high": 1000000.0
  },
  "daily": {
   "report_date": "2026-12-26",
-  "generated_at": "2026-12-26T17:01:53.011136+00:00",
+  "generated_at": "2026-12-27T05:01:59.663394+00:00",
   "written_by": "rules",
   "window": {
-   "from": "2026-12-25T17:01:52.970075+00:00",
-   "to": "2026-12-26T17:01:53.011136+00:00"
+   "from": "2026-12-26T05:01:59.618768+00:00",
+   "to": "2026-12-27T05:01:59.663394+00:00"
   },
   "key_points": [
    {
-    "text": "@zerohedge wechselt Liquidität-These: schrumpfend → expandierend",
+    "text": "@xapa03 wechselt BTC-These: bullisch → bärisch",
     "ids": [
-     "2136839495819391321"
+     "2136909017888985417"
+    ]
+   },
+   {
+    "text": "Neue BTC-Prognose von @xapa03: BTC DOWN $47.000 (vor dem nächsten Ziel)",
+    "ids": [
+     "2136880765673832513"
+    ]
+   },
+   {
+    "text": "@killaxbt: In 5 days, we enter 2027. Looking at historical $BTC's cycles, roughly 1 year after a cycle high, BTC tends to revisit the 0.618 fib. It also typically takes another 3–6 months…",
+    "ids": [
+     "2136967811377319981"
     ]
    },
    {
@@ -696,37 +722,110 @@
     ]
    },
    {
-    "text": "@jameslavish: I repeat: corporate and bank cash accounts can be hacked and stolen. The Bitcoin protocol cannot. BREAKING: Coinbase is now hit by a massive cyberattack, with hackers exploiting a…",
-    "ids": [
-     "2136517431208349942"
-    ]
-   },
-   {
     "text": "@killaxbt: $BTC So far, we appear to be following a very similar bottoming structure. We established our first significant high, followed by an initial low that was subsequently broken. This…",
     "ids": [
      "2136804517475701128"
     ]
-   },
-   {
-    "text": "@tedpillows: $BTC is trying to reclaim $49,000 here. This is the same zone where Bitcoin was trading when ETFs launched. Also, $49K is the level where BTC formed its bottom during the infamous…",
-    "ids": [
-     "2136750108087656694"
-    ]
    }
   ],
   "sections": {
-   "TOP_DEVELOPMENTS": "@killaxbt: $BTC We are following Scenario 3: price manipulates below the lows, reclaims the previous range, establishes acceptance, and then expands higher. In the end on the HTF, this will… · @jameslavish: I repeat: corporate and bank cash accounts can be hacked and stolen. The Bitcoin protocol cannot. BREAKING: Coinbase is now hit by a massive cyberattack, with hackers exploiting a… · @tedpillows: $BTC is trying to reclaim $49,000 here. This is the same zone where Bitcoin was trading when ETFs launched. Also, $49K is the level where BTC formed its bottom during the infamous…",
-   "BTC_OUTLOOK": "Stimmung 56 % bullisch (9/12 Accounts mit Meinung). Median offener Kursziele $300.000. @killaxbt: $BTC We are following Scenario 3: price manipulates below the lows, reclaims the previous range, establishes acceptance, and then expands higher. In the end on the HTF, this will… · @jameslavish: I repeat: corporate and bank cash accounts can be hacked and stolen. The Bitcoin protocol cannot. BREAKING: Coinbase is now hit by a massive cyberattack, with hackers exploiting a… · @tedpillows: $BTC is trying to reclaim $49,000 here. This is the same zone where Bitcoin was trading when ETFs launched. Also, $49K is the level where BTC formed its bottom during the infamous…",
-   "MACRO_OUTLOOK": "@jameslavish: I repeat: corporate and bank cash accounts can be hacked and stolen. The Bitcoin protocol cannot. BREAKING: Coinbase is now hit by a massive cyberattack, with hackers exploiting a… · @nolimitgains: BREAKING: Coinbase was exploited for an estimated $80 million on Christmas Day, per CoinDesk. The attacker found a bug in how the exchange processes deposits and used it to take… · @e_boeminghaus: Hacker dringen in mehrere Banken Kambodschas ein und plündern Kundenkonten. Die Zentralbank begrenzt daraufhin landesweit digitale Überweisungen auf 500 US-Dollar. Im Kambodscha…",
-   "GLOBAL_LIQUIDITY": "@tedpillows: Bitcoin swept the liquidity above $50K. Now the biggest cluster is around $44K-$45K. Is a correction next? Media",
-   "FED_RATES": "Keine relevanten Aussagen.",
-   "DXY_TREASURIES": "@e_boeminghaus: Hacker dringen in mehrere Banken Kambodschas ein und plündern Kundenkonten. Die Zentralbank begrenzt daraufhin landesweit digitale Überweisungen auf 500 US-Dollar. Im Kambodscha…",
+   "TOP_DEVELOPMENTS": "@killaxbt: In 5 days, we enter 2027. Looking at historical $BTC's cycles, roughly 1 year after a cycle high, BTC tends to revisit the 0.618 fib. It also typically takes another 3–6 months… · @xapa03: #Bitcoin What could we expect next? It’s important to understand how the crowd thinks, they keep expecting lower and lower prices. If everyone is waiting for them, will we… · @tedpillows: $BTC is trying to reclaim $49,000 here. This is the same zone where Bitcoin was trading when ETFs launched. Also, $49K is the level where BTC formed its bottom during the infamous…",
+   "BTC_OUTLOOK": "Stimmung 56 % bärisch (9/12 Accounts mit Meinung). Median offener Kursziele $51.000. @killaxbt: In 5 days, we enter 2027. Looking at historical $BTC's cycles, roughly 1 year after a cycle high, BTC tends to revisit the 0.618 fib. It also typically takes another 3–6 months… · @xapa03: #Bitcoin What could we expect next? It’s important to understand how the crowd thinks, they keep expecting lower and lower prices. If everyone is waiting for them, will we… · @tedpillows: $BTC is trying to reclaim $49,000 here. This is the same zone where Bitcoin was trading when ETFs launched. Also, $49K is the level where BTC formed its bottom during the infamous…",
+   "MACRO_OUTLOOK": "@nolimitgains: BREAKING: Coinbase was exploited for an estimated $80 million on Christmas Day, per CoinDesk. The attacker found a bug in how the exchange processes deposits and used it to take… · @zerohedge: Everyone spent the last month panicking that AI is going to break Bitcoin Look what AI is actually breaking right now: - Cyber incidents reported to the ECB doubled this year (45… · @e_boeminghaus: Hacker dringen in mehrere Banken Kambodschas ein und plündern Kundenkonten. Die Zentralbank begrenzt daraufhin landesweit digitale Überweisungen auf 500 US-Dollar. Im Kambodscha…",
+   "GLOBAL_LIQUIDITY": "Keine relevanten Aussagen.",
+   "FED_RATES": "@zerohedge: Everyone spent the last month panicking that AI is going to break Bitcoin Look what AI is actually breaking right now: - Cyber incidents reported to the ECB doubled this year (45…",
+   "DXY_TREASURIES": "@e_boeminghaus: Hacker dringen in mehrere Banken Kambodschas ein und plündern Kundenkonten. Die Zentralbank begrenzt daraufhin landesweit digitale Überweisungen auf 500 US-Dollar. Im Kambodscha… · @osint613: The EU will fully ban Russian LNG imports on January 1, 2027, replacing them with U.S. supplies, Treasury Secretary Scott Bessent says.",
    "GOLD": "Keine relevanten Aussagen.",
-   "GEOPOLITICS": "@jameslavish: I repeat: corporate and bank cash accounts can be hacked and stolen. The Bitcoin protocol cannot. BREAKING: Coinbase is now hit by a massive cyberattack, with hackers exploiting a… · @nolimitgains: BREAKING: Coinbase was exploited for an estimated $80 million on Christmas Day, per CoinDesk. The attacker found a bug in how the exchange processes deposits and used it to take… · @e_boeminghaus: Hacker dringen in mehrere Banken Kambodschas ein und plündern Kundenkonten. Die Zentralbank begrenzt daraufhin landesweit digitale Überweisungen auf 500 US-Dollar. Im Kambodscha…",
-   "CONSENSUS": "BTC: 56 % bullisch (5/9) · Liquidität: 100 % expandierend (5/5) · Fed: 67 % straffend (6/9) · Geopolitik-Risiko: 100 % erhöht (8/8)",
-   "CONTRARIAN": "@zerohedge (BTC bärisch): Anthropic Crashed Bitcoin With What It Wouldn't Say. It Then Sparked A Rally With 222 Notes That Still Don't Say It http · @jameslavish (BTC bärisch): The Strategic Bitcoin Reserve has bought zero bitcoin.\n\n\n\nThe CLARITY Act failed 49 to 50.\n\n\n\n20+ treasury companies sol · @killaxbt (Fed lockernd): $BTC\n\n\n\nShorting Monday high since 126K has been flawless.\n\n\n\nIt's relatively simple. Observe the market structure, whet · @tylerdurden (Fed lockernd): If you're in Pokémon, pivot to Bitcoin."
+   "GEOPOLITICS": "@nolimitgains: BREAKING: Coinbase was exploited for an estimated $80 million on Christmas Day, per CoinDesk. The attacker found a bug in how the exchange processes deposits and used it to take… · @zerohedge: Everyone spent the last month panicking that AI is going to break Bitcoin Look what AI is actually breaking right now: - Cyber incidents reported to the ECB doubled this year (45… · @e_boeminghaus: Hacker dringen in mehrere Banken Kambodschas ein und plündern Kundenkonten. Die Zentralbank begrenzt daraufhin landesweit digitale Überweisungen auf 500 US-Dollar. Im Kambodscha…",
+   "CONSENSUS": "BTC: 56 % bärisch (5/9) · Liquidität: 80 % expandierend (4/5) · Fed: 67 % straffend (6/9) · Geopolitik-Risiko: 100 % erhöht (8/8)",
+   "CONTRARIAN": "@killaxbt (BTC bullisch): $BTC \n\n\n\nWe are following Scenario 3: price manipulates below the lows, reclaims the previous range, establishes accepta · @tylerdurden (BTC bullisch): This sounded mental until Ai started hacking your bank accounts.\n\n\n\nBuy Bitcoin.\nOnly keep in dollars what you can affor · @killaxbt (Fed lockernd): $BTC\n\n\n\nShorting Monday high since 126K has been flawless.\n\n\n\nIt's relatively simple. Observe the market structure, whet · @tylerdurden (Fed lockernd): If you're in Pokémon, pivot to Bitcoin."
   },
-  "new_predictions": [],
+  "new_predictions": [
+   {
+    "id": 328,
+    "account": "xapa03",
+    "tweet_id": "2136880765673832513",
+    "prediction_date": "2026-12-26T17:44:10+00:00",
+    "asset_or_metric": "BTC",
+    "prediction_type": "PRICE_TARGET",
+    "direction": "DOWN",
+    "target": 47000.0,
+    "target_low": null,
+    "target_high": null,
+    "deadline": null,
+    "time_horizon": "vor dem nächsten Ziel",
+    "conditions": null,
+    "status": "OPEN",
+    "status_note": null,
+    "btc_price_when_prediction_made": 49298.1,
+    "evidence": "My target zone is between $47,000 and $45,000, after Bitcoin already hit the first target of $48,800.",
+    "label": "BTC DOWN $47.000 (vor dem nächsten Ziel)",
+    "url": "https://x.com/xapa03/status/2136880765673832513"
+   },
+   {
+    "id": 329,
+    "account": "xapa03",
+    "tweet_id": "2136880765673832513",
+    "prediction_date": "2026-12-26T17:44:10+00:00",
+    "asset_or_metric": "BTC",
+    "prediction_type": "PRICE_TARGET",
+    "direction": "DOWN",
+    "target": 45000.0,
+    "target_low": null,
+    "target_high": null,
+    "deadline": null,
+    "time_horizon": "vor dem nächsten Ziel",
+    "conditions": null,
+    "status": "OPEN",
+    "status_note": null,
+    "btc_price_when_prediction_made": 49298.1,
+    "evidence": "My target zone is between $47,000 and $45,000, after Bitcoin already hit the first target of $48,800.",
+    "label": "BTC DOWN $45.000 (vor dem nächsten Ziel)",
+    "url": "https://x.com/xapa03/status/2136880765673832513"
+   },
+   {
+    "id": 330,
+    "account": "xapa03",
+    "tweet_id": "2136880765673832513",
+    "prediction_date": "2026-12-26T17:44:10+00:00",
+    "asset_or_metric": "BTC",
+    "prediction_type": "PRICE_TARGET",
+    "direction": "RANGE",
+    "target": 48800.0,
+    "target_low": null,
+    "target_high": null,
+    "deadline": null,
+    "time_horizon": null,
+    "conditions": null,
+    "status": "CORRECT",
+    "status_note": "Ziel $48.800 erreicht",
+    "btc_price_when_prediction_made": 49298.1,
+    "evidence": "My target zone is between $47,000 and $45,000, after Bitcoin already hit the first target of $48,800.",
+    "label": "BTC RANGE $48.800",
+    "url": "https://x.com/xapa03/status/2136880765673832513"
+   },
+   {
+    "id": 331,
+    "account": "xapa03",
+    "tweet_id": "2136880765673832513",
+    "prediction_date": "2026-12-26T17:44:10+00:00",
+    "asset_or_metric": "BTC",
+    "prediction_type": "PRICE_TARGET",
+    "direction": "DOWN",
+    "target": 44000.0,
+    "target_low": null,
+    "target_high": null,
+    "deadline": null,
+    "time_horizon": null,
+    "conditions": null,
+    "status": "OPEN",
+    "status_note": null,
+    "btc_price_when_prediction_made": 49298.1,
+    "evidence": "Bitcoin did not broke below $44,000 (the maximum downside target I mentioned) and pumped straight from there to $50,000.",
+    "label": "BTC DOWN $44.000",
+    "url": "https://x.com/xapa03/status/2136880765673832513"
+   }
+  ],
   "updated_predictions": [],
   "invalidated_predictions": [
    {
@@ -749,9 +848,37 @@
     "evidence": "Ideally, we want to see $BTC hold the 43-44K region if we are going to see a push towards 48-49K this week.",
     "label": "BTC DOWN $43.000–44.000 (this week)",
     "url": "https://x.com/killaxbt/status/2135029021574610989"
+   },
+   {
+    "id": 327,
+    "account": "xapa03",
+    "tweet_id": "2136402427469525459",
+    "prediction_date": "2026-12-25T10:03:25+00:00",
+    "asset_or_metric": "BTC",
+    "prediction_type": "PRICE_TARGET",
+    "direction": "RANGE",
+    "target": 51000.0,
+    "target_low": null,
+    "target_high": null,
+    "deadline": null,
+    "time_horizon": null,
+    "conditions": null,
+    "status": "INVALIDATED",
+    "status_note": "Vom Autor zurückgenommen: https://x.com/xapa03/status/2136880765673832513",
+    "btc_price_when_prediction_made": 50400.0,
+    "evidence": "Bitcoin should now be able to move toward $51,000, with Ethereum leading the rally.",
+    "label": "BTC RANGE $51.000",
+    "url": "https://x.com/xapa03/status/2136402427469525459"
    }
   ],
   "thesis_changes": [
+   {
+    "account": "xapa03",
+    "topic": "BTC",
+    "from": "bullish",
+    "to": "bearish",
+    "tweet_id": "2136909017888985417"
+   },
    {
     "account": "zerohedge",
     "topic": "LIQUIDITY",
@@ -762,24 +889,102 @@
   ],
   "since_morning": {
    "since": "2026-12-26T06:00:00+00:00",
-   "relevant_posts": 10,
+   "relevant_posts": 16,
    "consensus_shifts": [
     {
-     "topic": "LIQUIDITY",
+     "topic": "BTC",
      "from": {
-      "majority": "expanding",
-      "score": 80,
-      "n": 5
+      "majority": "bullish",
+      "score": 44,
+      "n": 9
      },
      "to": {
-      "majority": "expanding",
-      "score": 100,
-      "n": 5
+      "majority": "bearish",
+      "score": 56,
+      "n": 9
      }
     }
    ],
-   "new_predictions": 0,
+   "new_predictions": 4,
    "posts": [
+    {
+     "account": "zerohedge",
+     "tweet_id": "2136989230412783917",
+     "timestamp": "2026-12-27T00:55:10+00:00",
+     "relevance": 61,
+     "summary": "As US Warship Sails Close To Cuba, Is Havana Sitting On Stockpile Pile Of Russian & Iranian Drones?",
+     "categories": [
+      "FED",
+      "GEOPOLITICS",
+      "WAR"
+     ],
+     "url": "https://x.com/zerohedge/status/2136989230412783917"
+    },
+    {
+     "account": "killaxbt",
+     "tweet_id": "2136967811377319981",
+     "timestamp": "2026-12-26T23:30:03+00:00",
+     "relevance": 100,
+     "summary": "In 5 days, we enter 2027. Looking at historical $BTC's cycles, roughly 1 year after a cycle high, BTC tends to revisit the 0.618 fib. It also typically takes another 3–6 months…",
+     "categories": [
+      "BITCOIN",
+      "BTC_PRICE",
+      "BTC_TECHNICAL"
+     ],
+     "url": "https://x.com/killaxbt/status/2136967811377319981"
+    },
+    {
+     "account": "xapa03",
+     "tweet_id": "2136909017888985417",
+     "timestamp": "2026-12-26T19:36:26+00:00",
+     "relevance": 92,
+     "summary": "🚨Sheriff's Weekend Wrap Up - Episode 4 (12/26/2026)🚨 \"Velocity is key. Those who brake will lose.\" Merry Christmas from my family to yours! I hope you have been enjoying the…",
+     "categories": [
+      "BITCOIN",
+      "BTC_TECHNICAL"
+     ],
+     "url": "https://x.com/thebtcfrontierx/status/2136909017888985417"
+    },
+    {
+     "account": "osint613",
+     "tweet_id": "2136882510848238043",
+     "timestamp": "2026-12-26T17:51:06+00:00",
+     "relevance": 61,
+     "summary": "The EU will fully ban Russian LNG imports on January 1, 2027, replacing them with U.S. supplies, Treasury Secretary Scott Bessent says.",
+     "categories": [
+      "US_TREASURIES",
+      "ENERGY",
+      "GEOPOLITICS"
+     ],
+     "url": "https://x.com/osint613/status/2136882510848238043"
+    },
+    {
+     "account": "xapa03",
+     "tweet_id": "2136880765673832513",
+     "timestamp": "2026-12-26T17:44:10+00:00",
+     "relevance": 100,
+     "summary": "#Bitcoin What could we expect next? It’s important to understand how the crowd thinks, they keep expecting lower and lower prices. If everyone is waiting for them, will we…",
+     "categories": [
+      "BITCOIN",
+      "BTC_PRICE",
+      "BTC_TECHNICAL"
+     ],
+     "url": "https://x.com/xapa03/status/2136880765673832513"
+    },
+    {
+     "account": "zerohedge",
+     "tweet_id": "2136872749419172108",
+     "timestamp": "2026-12-26T17:12:19+00:00",
+     "relevance": 85,
+     "summary": "Everyone spent the last month panicking that AI is going to break Bitcoin Look what AI is actually breaking right now: - Cyber incidents reported to the ECB doubled this year (45…",
+     "categories": [
+      "BITCOIN",
+      "ECB",
+      "BANKING",
+      "WAR"
+     ],
+     "url": "https://x.com/dario_nakamoto/status/2136872749419172108"
+    },
     {
      "account": "killaxbt",
      "tweet_id": "2136856644751372668",
@@ -907,13 +1112,13 @@
    ]
   },
   "stats": {
-   "posts_new": 29,
+   "posts_new": 79,
    "posts_relevant": 6,
-   "predictions_new": 0,
+   "predictions_new": 4,
    "predictions_updated": 0,
    "invalidated": 1,
-   "posts_analysed": 31,
-   "evaluated": 0
+   "posts_analysed": 81,
+   "evaluated": 1
   }
  }
 }
