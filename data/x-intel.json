@@ -1,26 +1,26 @@
 {
- "generated_at": "2026-12-27T11:06:13.580353+00:00",
- "btc_price": 49857.6,
+ "generated_at": "2026-12-27T17:09:09.587605+00:00",
+ "btc_price": 49901.0,
  "outlook": {
   "BTC": {
    "horizons": {
     "24h": {
-     "label": "bullisch",
+     "label": "neutral / gemischt",
      "counts": {
-      "pos": 2,
+      "pos": 1,
       "neu": 1,
-      "neg": 0
+      "neg": 1
      },
      "accounts": 3
     },
     "3d": {
-     "label": "bullisch",
+     "label": "leicht bullisch",
      "counts": {
-      "pos": 3,
-      "neu": 0,
+      "pos": 2,
+      "neu": 2,
       "neg": 0
      },
-     "accounts": 3
+     "accounts": 4
     },
     "7d": {
      "label": "bullisch",
@@ -44,7 +44,7 @@
     "support": "$47k–49k",
     "resistance": "$50k–52k"
    },
-   "n_posts": 47,
+   "n_posts": 43,
    "sources": [
     {
      "account": "xapa03",
@@ -119,35 +119,35 @@
     "3d": {
      "label": "Risk-On",
      "counts": {
-      "pos": 3,
+      "pos": 4,
       "neu": 0,
       "neg": 0
      },
-     "accounts": 3
+     "accounts": 4
     },
     "7d": {
      "label": "leicht Risk-On",
      "counts": {
-      "pos": 3,
+      "pos": 4,
       "neu": 2,
       "neg": 1
      },
-     "accounts": 6
+     "accounts": 7
     }
    },
    "drivers": [
     "Fed restriktiv (5)",
     "wachsende Liquidität (3)",
-    "Risk-On-Stimmung (2)"
+    "Fed-Lockerung (2)"
    ],
    "risk": "Anstehende Termine in den Posts: PCE (20×), EARNINGS (1×)",
    "consensus": {
-    "pos": 3,
+    "pos": 4,
     "neu": 2,
     "neg": 1
    },
-   "confidence": "Niedrig",
-   "n_posts": 14,
+   "confidence": "Mittel",
+   "n_posts": 15,
    "sources": [
     {
      "account": "timevalueofbtc",
@@ -185,6 +185,13 @@
      "timestamp": "2026-12-21T10:13:44+00:00"
     },
     {
+     "account": "killaxbt",
+     "tweet_id": "2137179193158819842",
+     "url": "https://x.com/killaxbt/status/2137179193158819842",
+     "summary": "Pay close attention to January 1st. Over the past 6 months, 5 have delivered an inverse narrative move of at least 5% to the upside. With that in mind, if $BTC starts dumping into…",
+     "timestamp": "2026-12-27T13:30:01+00:00"
+    },
+    {
      "account": "nolimitgains",
      "tweet_id": "2136154457587224901",
      "url": "https://x.com/nolimitgains/status/2136154457587224901",
@@ -197,13 +204,6 @@
      "url": "https://x.com/osint613/status/2135992830904438974",
      "summary": "President Trump ranks the Federal Reserve above China as the biggest problem facing the U.S. His target is the Fed's interest rate hikes.",
      "timestamp": "2026-12-24T06:55:50+00:00"
-    },
-    {
-     "account": "zerohedge",
-     "tweet_id": "2135910877219979748",
-     "url": "https://x.com/zerohedge/status/2135910877219979748",
-     "summary": "\"Accelerating To A Cliff\": TS Lombard Sees One Last Risk-On Year Before The Fed, China And A Worker Shortage Collide With The AI Boom",
-     "timestamp": "2026-12-24T01:30:11+00:00"
     }
    ]
   },
@@ -212,11 +212,11 @@
     "24h": {
      "label": "zu wenige Aussagen",
      "counts": {
-      "pos": 1,
+      "pos": 0,
       "neu": 0,
       "neg": 0
      },
-     "accounts": 1
+     "accounts": 0
     },
     "3d": {
      "label": "expandierend",
@@ -287,7 +287,7 @@
    "themes": [
     {
      "name": "Nahost",
-     "posts": 35,
+     "posts": 47,
      "impact": [
       "Öl ↑",
       "Gold ↑",
@@ -297,7 +297,7 @@
     },
     {
      "name": "Russland / Ukraine",
-     "posts": 13,
+     "posts": 11,
      "impact": [
       "Energie ↑",
       "Europa-Risiko ↑",
@@ -305,7 +305,7 @@
      ]
     }
    ],
-   "n_posts": 76,
+   "n_posts": 86,
    "sources": [
     {
      "account": "jameslavish",
@@ -313,13 +313,6 @@
      "url": "https://x.com/jameslavish/status/2136517431208349942",
      "summary": "I repeat: corporate and bank cash accounts can be hacked and stolen. The Bitcoin protocol cannot. BREAKING: Coinbase is now hit by a massive cyberattack, with hackers exploiting a…",
      "timestamp": "2026-12-25T17:40:24+00:00"
-    },
-    {
-     "account": "tedpillows",
-     "tweet_id": "2136092019462402388",
-     "url": "https://x.com/tedpillows/status/2136092019462402388",
-     "summary": "$BTC is now above $48,500. US stock futures are up today, while oil and DXY are down. Pre-market stock trading insights: ▫️Nasdaq futures is up 0.25% 🟠 ▫️S&P futures is up 0.24% 🟠",
-     "timestamp": "2026-12-24T13:29:58+00:00"
     },
     {
      "account": "e_boeminghaus",
@@ -357,32 +350,33 @@
      "timestamp": "2026-12-25T09:54:59+00:00"
     },
     {
-     "account": "zerohedge",
-     "tweet_id": "2136061875808862589",
-     "url": "https://x.com/zerohedge/status/2136061875808862589",
-     "summary": "The Biggest Oil Shock In History... And Brent Is Back In The $80s: Goldman Maps The Hormuz Hangover",
-     "timestamp": "2026-12-24T11:30:11+00:00"
+     "account": "tedpillows",
+     "tweet_id": "2137220180581470528",
+     "url": "https://x.com/tedpillows/status/2137220180581470528",
+     "summary": "Iran says it will continue nuclear activities stronger than before. They also have no plans to transfer enriched uranium abroad or allow international inspections. Another…",
+     "timestamp": "2026-12-27T16:12:53+00:00"
+    },
+    {
+     "account": "e_boeminghaus",
+     "tweet_id": "2137093586025923052",
+     "url": "https://x.com/e_boeminghaus/status/2137093586025923052",
+     "summary": "Deutschlands Schiffbau gerät zunehmend unter Druck. Deutsche Reeder bestellen bereits mehr als 98 Prozent ihrer Neubautonnage in China. \\#Schiffbau #VSM #Industrie #Deutschland…",
+     "timestamp": "2026-12-27T07:49:50+00:00"
     }
    ],
    "impact_kind": "Typisches Marktmuster (Systemeinschätzung, keine Prognose)"
   }
  },
  "changed": {
-  "since": "2026-12-27T05:14:49.931810+00:00",
+  "since": "2026-12-27T11:06:24.786581+00:00",
   "new": [
    {
     "account": "tedpillows",
-    "text": "$BTC is still consolidating between $49,000 and $50,000. For a strong upside, Bitcoin needs to reclaim $52,000. And to avoid any sharp dump, Bitcoin must hold above $48,000.",
-    "url": "https://x.com/tedpillows/status/2137133880247476676"
+    "text": "$BTC is closely correlated with global liquidity again. Even a little spike in global liquidity is pumping BTC. If we see DXY drop next year, a surge in global liquidity and…",
+    "url": "https://x.com/tedpillows/status/2137209702568362091"
    }
   ],
-  "changed": [
-   {
-    "account": "xapa03",
-    "text": "nimmt zurück: BTC DOWN $47.000 (vor dem nächsten Ziel)",
-    "url": "https://x.com/xapa03/status/2136880765673832513"
-   }
-  ],
+  "changed": [],
   "new_consensus": [],
   "no_change": [
    "Bitcoin bleibt bullisch",
@@ -489,7 +483,7 @@
    "deadline": null,
    "time_horizon": null,
    "prediction_date": "2026-12-25T09:52:11+00:00",
-   "distance_pct": 2.6,
+   "distance_pct": 2.3,
    "conditions": null,
    "evidence": "$50,000-$52,000 is the next big resistance zone for Bitcoin and a reclaim could result in another 10%-15% rally."
   },
@@ -500,7 +494,7 @@
    "deadline": null,
    "time_horizon": "vor dem nächsten Ziel",
    "prediction_date": "2026-12-26T17:44:10+00:00",
-   "distance_pct": -9.5,
+   "distance_pct": -9.8,
    "conditions": null,
    "evidence": "My target zone is between $47,000 and $45,000, after Bitcoin already hit the first target of $48,800."
   },
@@ -511,7 +505,7 @@
    "deadline": null,
    "time_horizon": null,
    "prediction_date": "2026-12-26T17:44:10+00:00",
-   "distance_pct": -11.5,
+   "distance_pct": -11.8,
    "conditions": null,
    "evidence": "Bitcoin did not broke below $44,000 (the maximum downside target I mentioned) and pumped straight from there to $50,000."
   },
@@ -522,7 +516,7 @@
    "deadline": null,
    "time_horizon": null,
    "prediction_date": "2026-12-23T19:26:36+00:00",
-   "distance_pct": 503.3,
+   "distance_pct": 501.6,
    "conditions": null,
    "evidence": "🚨 NEW VIDEO 🚨 The Power Law Says Bitcoin Is Still Destined for $300k @moneyordebt on why the power law still holds after a 67% drawdown, how network growth drives bitcoin’s value, and why a return to trend could put bitcoin at $300,000 in early 2029."
   },
@@ -545,8 +539,8 @@
    "main_share": 56,
    "account": "killaxbt",
    "stance": "bullish",
-   "text": "$BTC \n\n\n\nWe are following Scenario 3: price manipulates below the lows, reclaims the previous range, establishes acceptance, and then expands higher.\n\n\n\nIn the end on the HTF, this will be where the b",
-   "url": "https://x.com/killaxbt/status/2136856644751372668"
+   "text": "Pay close attention to January 1st.\n\n\n\nOver the past 6 months, 5 have delivered an inverse narrative move of at least 5% to the upside.\n\n\n\nWith that in mind, if $BTC starts dumping into the monthly op",
+   "url": "https://x.com/killaxbt/status/2137179193158819842"
   },
   {
    "topic": "BTC",
@@ -563,8 +557,8 @@
    "main_share": 67,
    "account": "killaxbt",
    "stance": "easing",
-   "text": "$BTC\n\n\n\nShorting Monday high since 126K has been flawless.\n\n\n\nIt's relatively simple. Observe the market structure, whether bullish or bearish, and identify if we're pumping into supply or forming a b",
-   "url": "https://x.com/killaxbt/status/2134359537255657961"
+   "text": "Pay close attention to January 1st.\n\n\n\nOver the past 6 months, 5 have delivered an inverse narrative move of at least 5% to the upside.\n\n\n\nWith that in mind, if $BTC starts dumping into the monthly op",
+   "url": "https://x.com/killaxbt/status/2137179193158819842"
   }
  ],
  "consensus_21d": {
@@ -593,15 +587,14 @@
   },
   "LIQUIDITY": {
    "majority": "expanding",
-   "score": 80,
+   "score": 60,
    "n": 5,
    "counts": {
-    "expanding": 4,
-    "neutral": 1,
+    "expanding": 3,
+    "neutral": 2,
     "contracting": 0
    },
    "supporting": [
-    "osint613",
     "tedpillows",
     "jameslavish",
     "timevalueofbtc"
@@ -660,11 +653,11 @@
  },
  "daily": {
   "report_date": "2026-12-27",
-  "generated_at": "2026-12-27T11:02:03.959189+00:00",
+  "generated_at": "2026-12-27T17:02:07.444982+00:00",
   "written_by": "rules",
   "window": {
-   "from": "2026-12-26T11:02:03.919564+00:00",
-   "to": "2026-12-27T11:02:03.959189+00:00"
+   "from": "2026-12-26T17:02:07.410560+00:00",
+   "to": "2026-12-27T17:02:07.444982+00:00"
   },
   "key_points": [
    {
@@ -686,29 +679,29 @@
     ]
    },
    {
-    "text": "@killaxbt: $BTC We are following Scenario 3: price manipulates below the lows, reclaims the previous range, establishes acceptance, and then expands higher. In the end on the HTF, this will…",
+    "text": "@tedpillows: $BTC is still consolidating between $49,000 and $50,000. For a strong upside, Bitcoin needs to reclaim $52,000. And to avoid any sharp dump, Bitcoin must hold above $48,000.",
     "ids": [
-     "2136856644751372668"
+     "2137133880247476676"
     ]
    },
    {
-    "text": "@killaxbt: $BTC So far, we appear to be following a very similar bottoming structure. We established our first significant high, followed by an initial low that was subsequently broken. This…",
+    "text": "@tedpillows: $BTC is closely correlated with global liquidity again. Even a little spike in global liquidity is pumping BTC. If we see DXY drop next year, a surge in global liquidity and…",
     "ids": [
-     "2136804517475701128"
+     "2137209702568362091"
     ]
    }
   ],
   "sections": {
    "TOP_DEVELOPMENTS": "@killaxbt: In 5 days, we enter 2027. Looking at historical $BTC's cycles, roughly 1 year after a cycle high, BTC tends to revisit the 0.618 fib. It also typically takes another 3–6 months… · @xapa03: #Bitcoin What could we expect next? It’s important to understand how the crowd thinks, they keep expecting lower and lower prices. If everyone is waiting for them, will we… · @tedpillows: $BTC is still consolidating between $49,000 and $50,000. For a strong upside, Bitcoin needs to reclaim $52,000. And to avoid any sharp dump, Bitcoin must hold above $48,000.",
    "BTC_OUTLOOK": "Stimmung 56 % bärisch (9/12 Accounts mit Meinung). Median offener Kursziele $300.000. @killaxbt: In 5 days, we enter 2027. Looking at historical $BTC's cycles, roughly 1 year after a cycle high, BTC tends to revisit the 0.618 fib. It also typically takes another 3–6 months… · @xapa03: #Bitcoin What could we expect next? It’s important to understand how the crowd thinks, they keep expecting lower and lower prices. If everyone is waiting for them, will we… · @tedpillows: $BTC is still consolidating between $49,000 and $50,000. For a strong upside, Bitcoin needs to reclaim $52,000. And to avoid any sharp dump, Bitcoin must hold above $48,000.",
-   "MACRO_OUTLOOK": "@nolimitgains: BREAKING: Coinbase was exploited for an estimated $80 million on Christmas Day, per CoinDesk. The attacker found a bug in how the exchange processes deposits and used it to take… · @zerohedge: Everyone spent the last month panicking that AI is going to break Bitcoin Look what AI is actually breaking right now: - Cyber incidents reported to the ECB doubled this year (45…",
-   "GLOBAL_LIQUIDITY": "Keine relevanten Aussagen.",
+   "MACRO_OUTLOOK": "@zerohedge: Everyone spent the last month panicking that AI is going to break Bitcoin Look what AI is actually breaking right now: - Cyber incidents reported to the ECB doubled this year (45… · @danheld: We wouldn't need Bitcoin: - If we could trust banks - If we could trust people - If we could trust the government But we can't. That's why we need Plan ₿",
+   "GLOBAL_LIQUIDITY": "@tedpillows: $BTC is closely correlated with global liquidity again. Even a little spike in global liquidity is pumping BTC. If we see DXY drop next year, a surge in global liquidity and…",
    "FED_RATES": "@zerohedge: Everyone spent the last month panicking that AI is going to break Bitcoin Look what AI is actually breaking right now: - Cyber incidents reported to the ECB doubled this year (45…",
-   "DXY_TREASURIES": "@e_boeminghaus: Deutschlands Schiffbau gerät zunehmend unter Druck. Deutsche Reeder bestellen bereits mehr als 98 Prozent ihrer Neubautonnage in China. \\#Schiffbau #VSM #Industrie #Deutschland… · @osint613: The EU will fully ban Russian LNG imports on January 1, 2027, replacing them with U.S. supplies, Treasury Secretary Scott Bessent says.",
+   "DXY_TREASURIES": "@tedpillows: $BTC is closely correlated with global liquidity again. Even a little spike in global liquidity is pumping BTC. If we see DXY drop next year, a surge in global liquidity and… · @e_boeminghaus: Deutschlands Schiffbau gerät zunehmend unter Druck. Deutsche Reeder bestellen bereits mehr als 98 Prozent ihrer Neubautonnage in China. \\#Schiffbau #VSM #Industrie #Deutschland… · @osint613: The EU will fully ban Russian LNG imports on January 1, 2027, replacing them with U.S. supplies, Treasury Secretary Scott Bessent says.",
    "GOLD": "Keine relevanten Aussagen.",
-   "GEOPOLITICS": "@nolimitgains: BREAKING: Coinbase was exploited for an estimated $80 million on Christmas Day, per CoinDesk. The attacker found a bug in how the exchange processes deposits and used it to take… · @zerohedge: Everyone spent the last month panicking that AI is going to break Bitcoin Look what AI is actually breaking right now: - Cyber incidents reported to the ECB doubled this year (45… · @e_boeminghaus: Deutschlands Schiffbau gerät zunehmend unter Druck. Deutsche Reeder bestellen bereits mehr als 98 Prozent ihrer Neubautonnage in China. \\#Schiffbau #VSM #Industrie #Deutschland…",
-   "CONSENSUS": "BTC: 56 % bärisch (5/9) · Liquidität: 80 % expandierend (4/5) · Fed: 67 % straffend (6/9) · Geopolitik-Risiko: 100 % erhöht (8/8)",
-   "CONTRARIAN": "@killaxbt (BTC bullisch): $BTC \n\n\n\nWe are following Scenario 3: price manipulates below the lows, reclaims the previous range, establishes accepta · @tylerdurden (BTC bullisch): This sounded mental until Ai started hacking your bank accounts.\n\n\n\nBuy Bitcoin.\nOnly keep in dollars what you can affor · @killaxbt (Fed lockernd): $BTC\n\n\n\nShorting Monday high since 126K has been flawless.\n\n\n\nIt's relatively simple. Observe the market structure, whet · @tylerdurden (Fed lockernd): If you're in Pokémon, pivot to Bitcoin."
+   "GEOPOLITICS": "@zerohedge: Everyone spent the last month panicking that AI is going to break Bitcoin Look what AI is actually breaking right now: - Cyber incidents reported to the ECB doubled this year (45… · @tedpillows: Iran says it will continue nuclear activities stronger than before. They also have no plans to transfer enriched uranium abroad or allow international inspections. Another… · @e_boeminghaus: Deutschlands Schiffbau gerät zunehmend unter Druck. Deutsche Reeder bestellen bereits mehr als 98 Prozent ihrer Neubautonnage in China. \\#Schiffbau #VSM #Industrie #Deutschland…",
+   "CONSENSUS": "BTC: 56 % bärisch (5/9) · Liquidität: 60 % expandierend (3/5) · Fed: 67 % straffend (6/9) · Geopolitik-Risiko: 100 % erhöht (8/8)",
+   "CONTRARIAN": "@killaxbt (BTC bullisch): Pay close attention to January 1st.\n\n\n\nOver the past 6 months, 5 have delivered an inverse narrative move of at least 5% · @tylerdurden (BTC bullisch): This sounded mental until Ai started hacking your bank accounts.\n\n\n\nBuy Bitcoin.\nOnly keep in dollars what you can affor · @killaxbt (Fed lockernd): Pay close attention to January 1st.\n\n\n\nOver the past 6 months, 5 have delivered an inverse narrative move of at least 5% · @tylerdurden (Fed lockernd): If you're in Pokémon, pivot to Bitcoin."
   },
   "new_predictions": [
    {
@@ -799,27 +792,6 @@
   "updated_predictions": [],
   "invalidated_predictions": [
    {
-    "id": 307,
-    "account": "killaxbt",
-    "tweet_id": "2135029021574610989",
-    "prediction_date": "2026-12-21T15:06:00+00:00",
-    "asset_or_metric": "BTC",
-    "prediction_type": "PRICE_TARGET",
-    "direction": "DOWN",
-    "target": null,
-    "target_low": 43000.0,
-    "target_high": 44000.0,
-    "deadline": "2026-12-28T15:06:00+00:00",
-    "time_horizon": "this week",
-    "conditions": "if we are going to see a push towards 48-49K this week",
-    "status": "INVALIDATED",
-    "status_note": "Vom Autor zurückgenommen: https://x.com/killaxbt/status/2136856644751372668",
-    "btc_price_when_prediction_made": 44995.7,
-    "evidence": "Ideally, we want to see $BTC hold the 43-44K region if we are going to see a push towards 48-49K this week.",
-    "label": "BTC DOWN $43.000–44.000 (this week)",
-    "url": "https://x.com/killaxbt/status/2135029021574610989"
-   },
-   {
     "id": 327,
     "account": "xapa03",
     "tweet_id": "2136402427469525459",
@@ -880,10 +852,73 @@
   ],
   "since_morning": {
    "since": "2026-12-27T06:00:00+00:00",
-   "relevant_posts": 5,
-   "consensus_shifts": [],
+   "relevant_posts": 9,
+   "consensus_shifts": [
+    {
+     "topic": "LIQUIDITY",
+     "from": {
+      "majority": "expanding",
+      "score": 80,
+      "n": 5
+     },
+     "to": {
+      "majority": "expanding",
+      "score": 60,
+      "n": 5
+     }
+    }
+   ],
    "new_predictions": 0,
    "posts": [
+    {
+     "account": "danheld",
+     "tweet_id": "2137226848795087021",
+     "timestamp": "2026-12-27T16:39:23+00:00",
+     "relevance": 66,
+     "summary": "We wouldn't need Bitcoin: - If we could trust banks - If we could trust people - If we could trust the government But we can't. That's why we need Plan ₿",
+     "categories": [
+      "BITCOIN",
+      "BANKING"
+     ],
+     "url": "https://x.com/danheld/status/2137226848795087021"
+    },
+    {
+     "account": "tedpillows",
+     "tweet_id": "2137220180581470528",
+     "timestamp": "2026-12-27T16:12:53+00:00",
+     "relevance": 64,
+     "summary": "Iran says it will continue nuclear activities stronger than before. They also have no plans to transfer enriched uranium abroad or allow international inspections. Another…",
+     "categories": [
+      "GEOPOLITICS",
+      "WAR"
+     ],
+     "url": "https://x.com/tedpillows/status/2137220180581470528"
+    },
+    {
+     "account": "tedpillows",
+     "tweet_id": "2137209702568362091",
+     "timestamp": "2026-12-27T15:31:15+00:00",
+     "relevance": 86,
+     "summary": "$BTC is closely correlated with global liquidity again. Even a little spike in global liquidity is pumping BTC. If we see DXY drop next year, a surge in global liquidity and…",
+     "categories": [
+      "BITCOIN",
+      "LIQUIDITY",
+      "DXY",
+      "M2"
+     ],
+     "url": "https://x.com/tedpillows/status/2137209702568362091"
+    },
+    {
+     "account": "killaxbt",
+     "tweet_id": "2137179193158819842",
+     "timestamp": "2026-12-27T13:30:01+00:00",
+     "relevance": 84,
+     "summary": "Pay close attention to January 1st. Over the past 6 months, 5 have delivered an inverse narrative move of at least 5% to the upside. With that in mind, if $BTC starts dumping into…",
+     "categories": [
+      "BITCOIN"
+     ],
+     "url": "https://x.com/killaxbt/status/2137179193158819842"
+    },
     {
      "account": "killaxbt",
      "tweet_id": "2137137665963429943",
@@ -945,12 +980,12 @@
    ]
   },
   "stats": {
-   "posts_new": 37,
-   "posts_relevant": 5,
+   "posts_new": 72,
+   "posts_relevant": 4,
    "predictions_new": 0,
    "predictions_updated": 0,
-   "invalidated": 1,
-   "posts_analysed": 40,
+   "invalidated": 0,
+   "posts_analysed": 74,
    "evaluated": 0
   }
  }
