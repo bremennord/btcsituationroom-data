@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-28T17:07:30.608815+00:00",
- "btc_price": 48546.8,
+ "generated_at": "2026-12-29T05:11:07.600979+00:00",
+ "btc_price": 49168.2,
  "outlook": {
   "BTC": {
    "horizons": {
     "24h": {
-     "label": "zu wenige Aussagen",
+     "label": "neutral / gemischt",
      "counts": {
-      "pos": 0,
+      "pos": 1,
       "neu": 0,
       "neg": 1
      },
-     "accounts": 1
+     "accounts": 2
     },
     "3d": {
      "label": "bullisch",
@@ -23,29 +23,36 @@
      "accounts": 4
     },
     "7d": {
-     "label": "leicht bullisch",
+     "label": "bullisch",
      "counts": {
-      "pos": 4,
+      "pos": 5,
       "neu": 0,
-      "neg": 2
+      "neg": 1
      },
      "accounts": 6
     }
    },
-   "scenario": "Mehrheit (7 T): leicht bullisch. Wahrscheinlichste Zone laut Quellen: $43k–48k bis $49k–52k; Ausbruch über $49k–52k wäre das nächste Signal.",
-   "risk": "Bruch unter $43k–48k (genannt von @killaxbt, @tedpillows, @xapa03)",
+   "scenario": "Mehrheit (7 T): bullisch. Wahrscheinlichste Zone laut Quellen: $44k–49k bis $50k–52k; Ausbruch über $50k–52k wäre das nächste Signal.",
+   "risk": "Bruch unter $44k–49k (genannt von @killaxbt, @tedpillows, @xapa03)",
    "consensus": {
-    "pos": 4,
+    "pos": 5,
     "neu": 0,
-    "neg": 2
+    "neg": 1
    },
-   "confidence": "Mittel",
+   "confidence": "Hoch",
    "levels": {
-    "support": "$43k–48k",
-    "resistance": "$49k–52k"
+    "support": "$44k–49k",
+    "resistance": "$50k–52k"
    },
-   "n_posts": 40,
+   "n_posts": 36,
    "sources": [
+    {
+     "account": "killaxbt",
+     "tweet_id": "2137656561157714383",
+     "url": "https://x.com/killaxbt/status/2137656561157714383",
+     "summary": "I know we are in a boring period, so this is my advice... Diversify your assets into 4 different portfolios. 1. HTF Swing Portfolio Your first portfolio should be primarily…",
+     "timestamp": "2026-12-28T21:06:54+00:00"
+    },
     {
      "account": "tedpillows",
      "tweet_id": "2137478216486895636",
@@ -94,13 +101,6 @@
      "url": "https://x.com/killaxbt/status/2135865254219530574",
      "summary": "Unironically, $BTC is going to bottom almost precisely at the level where the IBIT ETF launched. Retail bought the entire move up, only for BlackRock to buy it all back -70%…",
      "timestamp": "2026-12-23T22:28:53+00:00"
-    },
-    {
-     "account": "killaxbt",
-     "tweet_id": "2135717810273980561",
-     "url": "https://x.com/killaxbt/status/2135717810273980561",
-     "summary": "$BTC 50% of the wick has now been filled, which was anticipated given the imbalance left by last week's wick. We saw a nice push to the upside, followed by a test of the POI I had…",
-     "timestamp": "2026-12-23T12:43:00+00:00"
     }
    ],
    "kind": "system"
@@ -108,11 +108,11 @@
   "MACRO": {
    "horizons": {
     "24h": {
-     "label": "Risk-On",
+     "label": "leicht Risk-On",
      "counts": {
-      "pos": 4,
+      "pos": 3,
       "neu": 0,
-      "neg": 0
+      "neg": 1
      },
      "accounts": 4
     },
@@ -121,34 +121,41 @@
      "counts": {
       "pos": 4,
       "neu": 0,
-      "neg": 0
+      "neg": 1
      },
-     "accounts": 4
+     "accounts": 5
     },
     "7d": {
      "label": "Risk-On",
      "counts": {
-      "pos": 6,
-      "neu": 0,
+      "pos": 5,
+      "neu": 1,
       "neg": 1
      },
      "accounts": 7
     }
    },
    "drivers": [
+    "Fed-Lockerung (6)",
     "wachsende Liquidität (5)",
-    "Fed restriktiv (4)",
-    "Fed-Lockerung (3)"
+    "Fed restriktiv (4)"
    ],
    "risk": "Anstehende Termine in den Posts: PCE (18×), BOJ (2×), EARNINGS (1×)",
    "consensus": {
-    "pos": 6,
-    "neu": 0,
+    "pos": 5,
+    "neu": 1,
     "neg": 1
    },
    "confidence": "Hoch",
-   "n_posts": 17,
+   "n_posts": 21,
    "sources": [
+    {
+     "account": "killaxbt",
+     "tweet_id": "2137656561157714383",
+     "url": "https://x.com/killaxbt/status/2137656561157714383",
+     "summary": "I know we are in a boring period, so this is my advice... Diversify your assets into 4 different portfolios. 1. HTF Swing Portfolio Your first portfolio should be primarily…",
+     "timestamp": "2026-12-28T21:06:54+00:00"
+    },
     {
      "account": "jameslavish",
      "tweet_id": "2137580855845654713",
@@ -197,26 +204,19 @@
      "url": "https://x.com/killaxbt/status/2137179193158819842",
      "summary": "Pay close attention to January 1st. Over the past 6 months, 5 have delivered an inverse narrative move of at least 5% to the upside. With that in mind, if $BTC starts dumping into…",
      "timestamp": "2026-12-27T13:30:01+00:00"
-    },
-    {
-     "account": "zerohedge",
-     "tweet_id": "2137586918263075047",
-     "url": "https://x.com/zerohedge/status/2137586918263075047",
-     "summary": "Key Events This Holiday-Shortened Week: Fed Minutes, China PMIs And $183 Billion In Treasury Supply",
-     "timestamp": "2026-12-28T16:30:10+00:00"
     }
    ]
   },
   "LIQUIDITY": {
    "horizons": {
     "24h": {
-     "label": "expandierend",
+     "label": "zu wenige Aussagen",
      "counts": {
-      "pos": 2,
+      "pos": 1,
       "neu": 0,
       "neg": 0
      },
-     "accounts": 2
+     "accounts": 1
     },
     "3d": {
      "label": "expandierend",
@@ -301,7 +301,7 @@
    "themes": [
     {
      "name": "Nahost",
-     "posts": 74,
+     "posts": 80,
      "impact": [
       "Öl ↑",
       "Gold ↑",
@@ -311,7 +311,7 @@
     },
     {
      "name": "China / Taiwan",
-     "posts": 25,
+     "posts": 32,
      "impact": [
       "Risiko-Assets ↓",
       "Chips ↓",
@@ -319,7 +319,7 @@
      ]
     }
    ],
-   "n_posts": 157,
+   "n_posts": 174,
    "sources": [
     {
      "account": "zerohedge",
@@ -327,13 +327,6 @@
      "url": "https://x.com/zerohedge/status/2137536152223482199",
      "summary": "Top Overnight News President Trump said US forces carried out predawn strikes on Cuba aimed at “eliminating drone and missile programs,” hitting facilities the administration says…",
      "timestamp": "2026-12-28T13:08:26+00:00"
-    },
-    {
-     "account": "jameslavish",
-     "tweet_id": "2136517431208349942",
-     "url": "https://x.com/jameslavish/status/2136517431208349942",
-     "summary": "I repeat: corporate and bank cash accounts can be hacked and stolen. The Bitcoin protocol cannot. BREAKING: Coinbase is now hit by a massive cyberattack, with hackers exploiting a…",
-     "timestamp": "2026-12-25T17:40:24+00:00"
     },
     {
      "account": "tedpillows",
@@ -355,6 +348,13 @@
      "url": "https://x.com/zerohedge/status/2137364207968412089",
      "summary": "Donroe, Hormuz, Warsh, & The AI Reckoning: Goldman's 2026 In Charts",
      "timestamp": "2026-12-28T01:45:12+00:00"
+    },
+    {
+     "account": "zerohedge",
+     "tweet_id": "2137599495286481148",
+     "url": "https://x.com/zerohedge/status/2137599495286481148",
+     "summary": "Key events this week tearsheet Key Events This Holiday-Shortened Week: Fed Minutes, China PMIs And $183 Billion In Treasury Supply",
+     "timestamp": "2026-12-28T17:20:09+00:00"
     },
     {
      "account": "zerohedge",
@@ -382,44 +382,35 @@
   }
  },
  "changed": {
-  "since": "2026-12-28T11:14:39.878499+00:00",
+  "since": "2026-12-28T17:07:41.864990+00:00",
   "new": [
    {
     "account": "killaxbt",
-    "text": "BTC UP $50.000",
-    "url": "https://x.com/killaxbt/status/2137592930345095676"
-   },
-   {
-    "account": "tylerdurden",
-    "text": "BTC UP $100.000",
-    "url": "https://x.com/tylerdurden/status/2137566271139139699"
-   },
-   {
-    "account": "zerohedge",
-    "text": "Top Overnight News President Trump said US forces carried out predawn strikes on Cuba aimed at “eliminating drone and missile programs,” hitting facilities the administration says…",
-    "url": "https://x.com/zerohedge/status/2137536152223482199"
-   },
-   {
-    "account": "jameslavish",
-    "text": "This may appear to be a positive chart, but it is ultimately not desirable in the current fiat system. Why? Because when you are a wage earner and unable to leverage liabilities…",
-    "url": "https://x.com/jameslavish/status/2137580855845654713"
-   },
-   {
-    "account": "killaxbt",
-    "text": "$BTC So far, so good. We took the 50s as anticipated. Now, we are in the process of continuing the range. The🔴will come next as long as BTC remains below 50K. $BTC 50s. ✅ Next,…",
-    "url": "https://x.com/killaxbt/status/2137592930345095676"
+    "text": "I know we are in a boring period, so this is my advice... Diversify your assets into 4 different portfolios. 1. HTF Swing Portfolio Your first portfolio should be primarily…",
+    "url": "https://x.com/killaxbt/status/2137656561157714383"
    }
   ],
   "changed": [],
-  "new_consensus": [],
+  "new_consensus": [
+   "Bitcoin: leicht bullisch → bullisch"
+  ],
   "no_change": [
-   "Bitcoin bleibt leicht bullisch",
    "Makro bleibt Risk-On",
-   "Liquidität bleibt leicht expandierend",
-   "Geopolitisches Risiko bleibt Hoch"
+   "Liquidität bleibt leicht expandierend"
   ]
  },
  "important_posts": [
+  {
+   "account": "killaxbt",
+   "tweet_id": "2137656561157714383",
+   "url": "https://x.com/killaxbt/status/2137656561157714383",
+   "summary": "I know we are in a boring period, so this is my advice... Diversify your assets into 4 different portfolios. 1. HTF Swing Portfolio Your first portfolio should be primarily…",
+   "timestamp": "2026-12-28T21:06:54+00:00",
+   "category": "BITCOIN",
+   "relevance": 100,
+   "text": "I know we are in a boring period, so this is my advice...\n\n\n\nDiversify your assets into 4 different portfolios.\n\n\n\n1. HTF Swing Portfolio\n\n\n\nYour first portfolio should be primarily focused on capturing bigger swings, specifically designed for HTF compounding while maintaining low leverage at all times. This is where you look to hold trades for multiple months, even years. \n\n\n\n2. Spot Portfolio\n\n\n\nYour second portfol",
+   "why": "Neue Makro- oder Marktdaten"
+  },
   {
    "account": "killaxbt",
    "tweet_id": "2137592930345095676",
@@ -465,17 +456,6 @@
    "why": "Konkrete Prognose: BTC DOWN $46.000"
   },
   {
-   "account": "killaxbt",
-   "tweet_id": "2136967811377319981",
-   "url": "https://x.com/killaxbt/status/2136967811377319981",
-   "summary": "In 5 days, we enter 2027. Looking at historical $BTC's cycles, roughly 1 year after a cycle high, BTC tends to revisit the 0.618 fib. It also typically takes another 3–6 months…",
-   "timestamp": "2026-12-26T23:30:03+00:00",
-   "category": "BITCOIN",
-   "relevance": 100,
-   "text": "In 5 days, we enter 2027.\n\n\n\nLooking at historical $BTC's cycles, roughly 1 year after a cycle high, BTC tends to revisit the 0.618 fib. It also typically takes another 3–6 months before price breaks through to establish a new ATH.\n\n\n\nBased on the 126K high and 40K low, the 0.618 retracement sits around 82K-84K. This suggests that, realistically speaking, we should see BTC trading in the high 80Ks at some point next ",
-   "why": "Neue Makro- oder Marktdaten"
-  },
-  {
    "account": "xapa03",
    "tweet_id": "2136880765673832513",
    "url": "https://x.com/xapa03/status/2136880765673832513",
@@ -484,18 +464,7 @@
    "category": "BITCOIN",
    "relevance": 100,
    "text": "#Bitcoin \n\n\n\nWhat could we expect next?\n\n\n\nIt’s important to understand how the crowd thinks, they keep expecting lower and lower prices.\n\nIf everyone is waiting for them, will we actually see those deeper levels?\n\nI strongly doubt it, but we can not rule it out.\n\nThe reason is the balanced price!\n\nI’ve already pointed out that the breakout has happened every single time after Bitcoin touched the green vertical line.",
-   "why": "Gegenposition zum aktuellen X-Konsens"
-  },
-  {
-   "account": "jameslavish",
-   "tweet_id": "2136517431208349942",
-   "url": "https://x.com/jameslavish/status/2136517431208349942",
-   "summary": "I repeat: corporate and bank cash accounts can be hacked and stolen. The Bitcoin protocol cannot. BREAKING: Coinbase is now hit by a massive cyberattack, with hackers exploiting a…",
-   "timestamp": "2026-12-25T17:40:24+00:00",
-   "category": "BITCOIN",
-   "relevance": 100,
-   "text": "I repeat: corporate and bank cash accounts can be hacked and stolen. The Bitcoin protocol cannot.\nBREAKING: Coinbase is now hit by a massive cyberattack, with hackers exploiting a software bug to steal a portion of the cryptocurrency giant’s corporate cash, following suspicious withdrawals exceeding $80 million from its wallets on Christmas Day. Millions of dollars have alre…",
-   "why": "geopolitisches Risiko steigt"
+   "why": "Konkrete Prognose: BTC DOWN $44.000"
   },
   {
    "account": "xapa03",
@@ -507,6 +476,17 @@
    "relevance": 99,
    "text": "I am still expecting a breakout for this week, even when bitcoin goes below 49,000$.\n\nThe invalidation is clear, I’ll update the view soon, to understand more. ⏳",
    "why": "Ändert eine frühere Prognose dieses Accounts"
+  },
+  {
+   "account": "tedpillows",
+   "tweet_id": "2137504836148974053",
+   "url": "https://x.com/tedpillows/status/2137504836148974053",
+   "summary": "Bitcoin rallied 31% after the US-Iran war. Will history repeat? Media",
+   "timestamp": "2026-12-28T11:04:00+00:00",
+   "category": "BITCOIN",
+   "relevance": 94,
+   "text": "Bitcoin rallied 31% after the US-Iran war.\n\n\n\nWill history repeat?\nMedia",
+   "why": "Neue Makro- oder Marktdaten"
   }
  ],
  "top_predictions": [
@@ -517,20 +497,9 @@
    "deadline": null,
    "time_horizon": null,
    "prediction_date": "2026-12-28T09:18:13+00:00",
-   "distance_pct": -5.3,
+   "distance_pct": -6.3,
    "conditions": null,
    "evidence": "Now, Bitcoin needs to hold the $46K zone, or the dump could get worse."
-  },
-  {
-   "account": "xapa03",
-   "label": "BTC RANGE $49.000 (this week)",
-   "url": "https://x.com/xapa03/status/2137409673435451888",
-   "deadline": "2027-01-04T04:45:51+00:00",
-   "time_horizon": "this week",
-   "prediction_date": "2026-12-28T04:45:51+00:00",
-   "distance_pct": 0.9,
-   "conditions": null,
-   "evidence": "I am still expecting a breakout for this week, even when bitcoin goes below 49,000$."
   },
   {
    "account": "killaxbt",
@@ -539,7 +508,7 @@
    "deadline": null,
    "time_horizon": null,
    "prediction_date": "2026-12-28T16:54:03+00:00",
-   "distance_pct": 3.0,
+   "distance_pct": 1.8,
    "conditions": "as long as BTC remains below 50K",
    "evidence": "The🔴will come next as long as BTC remains below 50K."
   },
@@ -550,7 +519,7 @@
    "deadline": null,
    "time_horizon": null,
    "prediction_date": "2026-12-28T15:08:07+00:00",
-   "distance_pct": 105.9,
+   "distance_pct": 103.7,
    "conditions": null,
    "evidence": "I wanna lump it all on Bitcoin to hit $100k in 2027, need Rainbet to get prediction markets."
   },
@@ -561,21 +530,23 @@
    "deadline": null,
    "time_horizon": null,
    "prediction_date": "2026-12-23T19:26:36+00:00",
-   "distance_pct": 517.7,
+   "distance_pct": 511.0,
    "conditions": null,
    "evidence": "🚨 NEW VIDEO 🚨 The Power Law Says Bitcoin Is Still Destined for $300k @moneyordebt on why the power law still holds after a 67% drawdown, how network growth drives bitcoin’s value, and why a return to trend could put bitcoin at $300,000 in early 2029."
+  },
+  {
+   "account": "zerohedge",
+   "label": "BTC UP (next year)",
+   "url": "https://x.com/zerohedge/status/2135115209752600748",
+   "deadline": "2026-12-31T23:59:59+00:00",
+   "time_horizon": "next year",
+   "prediction_date": "2026-12-21T20:48:29+00:00",
+   "distance_pct": null,
+   "conditions": null,
+   "evidence": "Adam Back’s weekend post has sparked a surge in odds Satoshi will move his coins\nBREAKING: The odds of Satoshi Nakamoto moving any of his BTC by the end of next year surge to 25%."
   }
  ],
  "contrarian": [
-  {
-   "topic": "BTC",
-   "main": "bullish",
-   "main_share": 44,
-   "account": "xapa03",
-   "stance": "bearish",
-   "text": "If this thesis is going to be validated, bitcoin could pump to 51.000$ by today, dump only back to the cluster of 49.000$, before the massive breakout happens next week.\n\n\n\nInvalidation: bitcoin below",
-   "url": "https://x.com/xapa03/status/2137119165752426531"
-  },
   {
    "topic": "BTC",
    "main": "bullish",
@@ -586,13 +557,22 @@
    "url": "https://x.com/mtanguma/status/2133729947696963835"
   },
   {
+   "topic": "BTC",
+   "main": "bullish",
+   "main_share": 44,
+   "account": "timevalueofbtc",
+   "stance": "bearish",
+   "text": "A weekly bitcoin close above $52,000 is bullish. A lot of work to do. I don't make the rules.",
+   "url": "https://x.com/timevalueofbtc/status/2133990944475333113"
+  },
+  {
    "topic": "FED",
    "main": "tightening",
    "main_share": 67,
    "account": "killaxbt",
    "stance": "easing",
-   "text": "$BTC\n\n\n\nDon’t say I didn’t warn you. \n\n\n\nMy monday pivot, yet again retracing. 💥\n$BTC - weekends have been pretty shit. Over the past few weeks, we've consistently formed a LTF high before reversing a",
-   "url": "https://x.com/killaxbt/status/2137565045345415634"
+   "text": "I know we are in a boring period, so this is my advice...\n\n\n\nDiversify your assets into 4 different portfolios.\n\n\n\n1. HTF Swing Portfolio\n\n\n\nYour first portfolio should be primarily focused on capturi",
+   "url": "https://x.com/killaxbt/status/2137656561157714383"
   }
  ],
  "consensus_21d": {
@@ -602,8 +582,8 @@
    "n": 9,
    "counts": {
     "bullish": 4,
-    "neutral": 1,
-    "bearish": 4
+    "neutral": 2,
+    "bearish": 3
    },
    "supporting": [
     "killaxbt",
@@ -612,7 +592,6 @@
     "danheld"
    ],
    "contrarians": [
-    "xapa03",
     "jameslavish",
     "timevalueofbtc",
     "nolimitgains"
@@ -681,18 +660,18 @@
   }
  },
  "btc_targets": {
-  "count": 7,
-  "median": 100000.0,
+  "count": 6,
+  "median": 300000.0,
   "low": 46000.0,
   "high": 1000000.0
  },
  "daily": {
   "report_date": "2026-12-28",
-  "generated_at": "2026-12-28T17:02:09.833843+00:00",
+  "generated_at": "2026-12-29T05:01:55.750569+00:00",
   "written_by": "rules",
   "window": {
-   "from": "2026-12-27T17:02:09.786893+00:00",
-   "to": "2026-12-28T17:02:09.833843+00:00"
+   "from": "2026-12-28T05:01:55.726914+00:00",
+   "to": "2026-12-29T05:01:55.750569+00:00"
   },
   "key_points": [
    {
@@ -702,15 +681,15 @@
     ]
    },
    {
-    "text": "@xapa03 wechselt BTC-These: bullisch → bärisch",
-    "ids": [
-     "2136909017888985417"
-    ]
-   },
-   {
     "text": "Neue BTC-Prognose von @killaxbt: BTC UP $50.000",
     "ids": [
      "2137592930345095676"
+    ]
+   },
+   {
+    "text": "@killaxbt: I know we are in a boring period, so this is my advice... Diversify your assets into 4 different portfolios. 1. HTF Swing Portfolio Your first portfolio should be primarily…",
+    "ids": [
+     "2137656561157714383"
     ]
    },
    {
@@ -727,16 +706,16 @@
    }
   ],
   "sections": {
-   "TOP_DEVELOPMENTS": "@killaxbt: $BTC So far, so good. We took the 50s as anticipated. Now, we are in the process of continuing the range. The🔴will come next as long as BTC remains below 50K. $BTC 50s. ✅ Next,… · @jameslavish: This may appear to be a positive chart, but it is ultimately not desirable in the current fiat system. Why? Because when you are a wage earner and unable to leverage liabilities… · @zerohedge: Top Overnight News President Trump said US forces carried out predawn strikes on Cuba aimed at “eliminating drone and missile programs,” hitting facilities the administration says…",
-   "BTC_OUTLOOK": "Stimmung 44 % bullisch (9/12 Accounts mit Meinung). Median offener Kursziele $100.000. @killaxbt: $BTC So far, so good. We took the 50s as anticipated. Now, we are in the process of continuing the range. The🔴will come next as long as BTC remains below 50K. $BTC 50s. ✅ Next,… · @jameslavish: This may appear to be a positive chart, but it is ultimately not desirable in the current fiat system. Why? Because when you are a wage earner and unable to leverage liabilities… · @zerohedge: Top Overnight News President Trump said US forces carried out predawn strikes on Cuba aimed at “eliminating drone and missile programs,” hitting facilities the administration says…",
+   "TOP_DEVELOPMENTS": "@killaxbt: I know we are in a boring period, so this is my advice... Diversify your assets into 4 different portfolios. 1. HTF Swing Portfolio Your first portfolio should be primarily… · @jameslavish: This may appear to be a positive chart, but it is ultimately not desirable in the current fiat system. Why? Because when you are a wage earner and unable to leverage liabilities… · @zerohedge: Top Overnight News President Trump said US forces carried out predawn strikes on Cuba aimed at “eliminating drone and missile programs,” hitting facilities the administration says…",
+   "BTC_OUTLOOK": "Stimmung 44 % bullisch (9/12 Accounts mit Meinung). Median offener Kursziele $300.000. @killaxbt: I know we are in a boring period, so this is my advice... Diversify your assets into 4 different portfolios. 1. HTF Swing Portfolio Your first portfolio should be primarily… · @jameslavish: This may appear to be a positive chart, but it is ultimately not desirable in the current fiat system. Why? Because when you are a wage earner and unable to leverage liabilities… · @zerohedge: Top Overnight News President Trump said US forces carried out predawn strikes on Cuba aimed at “eliminating drone and missile programs,” hitting facilities the administration says…",
    "MACRO_OUTLOOK": "@jameslavish: This may appear to be a positive chart, but it is ultimately not desirable in the current fiat system. Why? Because when you are a wage earner and unable to leverage liabilities… · @zerohedge: Top Overnight News President Trump said US forces carried out predawn strikes on Cuba aimed at “eliminating drone and missile programs,” hitting facilities the administration says… · @tedpillows: $BTC is hovering around the $48,000 level. US stock futures are down along with Gold and Silver. Pre-market stock trading insights: ▫️Nasdaq futures is down 1.11% 🔴 ▫️S&P futures…",
-   "GLOBAL_LIQUIDITY": "@jameslavish: This may appear to be a positive chart, but it is ultimately not desirable in the current fiat system. Why? Because when you are a wage earner and unable to leverage liabilities…",
+   "GLOBAL_LIQUIDITY": "@killaxbt: I know we are in a boring period, so this is my advice... Diversify your assets into 4 different portfolios. 1. HTF Swing Portfolio Your first portfolio should be primarily… · @jameslavish: This may appear to be a positive chart, but it is ultimately not desirable in the current fiat system. Why? Because when you are a wage earner and unable to leverage liabilities…",
    "FED_RATES": "@zerohedge: Top Overnight News President Trump said US forces carried out predawn strikes on Cuba aimed at “eliminating drone and missile programs,” hitting facilities the administration says…",
-   "DXY_TREASURIES": "@zerohedge: Top Overnight News President Trump said US forces carried out predawn strikes on Cuba aimed at “eliminating drone and missile programs,” hitting facilities the administration says… · @osint613: Israeli Channel 12: U.S. Vice President JD Vance and Treasury Secretary Scott Bessent sent a secret letter to Iran around two weeks ago proposing direct negotiations “within days”…",
-   "GOLD": "@tedpillows: $BTC is hovering around the $48,000 level. US stock futures are down along with Gold and Silver. Pre-market stock trading insights: ▫️Nasdaq futures is down 1.11% 🔴 ▫️S&P futures… · @zerohedge: Last December Goldman forecast US debt held by the public would be $52 trillion in ten years. Today, Goldman forecasts $59 trillion in 2036 debt. $7 trillion increase in 1 year.…",
-   "GEOPOLITICS": "@zerohedge: Top Overnight News President Trump said US forces carried out predawn strikes on Cuba aimed at “eliminating drone and missile programs,” hitting facilities the administration says… · @tedpillows: Bitcoin rallied 31% after the US-Iran war. Will history repeat? Media · @osint613: Israeli Channel 12: U.S. Vice President JD Vance and Treasury Secretary Scott Bessent sent a secret letter to Iran around two weeks ago proposing direct negotiations “within days”…",
+   "DXY_TREASURIES": "@zerohedge: Top Overnight News President Trump said US forces carried out predawn strikes on Cuba aimed at “eliminating drone and missile programs,” hitting facilities the administration says…",
+   "GOLD": "@tedpillows: $BTC is hovering around the $48,000 level. US stock futures are down along with Gold and Silver. Pre-market stock trading insights: ▫️Nasdaq futures is down 1.11% 🔴 ▫️S&P futures…",
+   "GEOPOLITICS": "@zerohedge: Top Overnight News President Trump said US forces carried out predawn strikes on Cuba aimed at “eliminating drone and missile programs,” hitting facilities the administration says… · @tedpillows: Bitcoin rallied 31% after the US-Iran war. Will history repeat? Media",
    "CONSENSUS": "BTC: 44 % bullisch (4/9) · Liquidität: 80 % expandierend (4/5) · Fed: 67 % straffend (6/9) · Geopolitik-Risiko: 100 % erhöht (8/8)",
-   "CONTRARIAN": "@xapa03 (BTC bärisch): If this thesis is going to be validated, bitcoin could pump to 51.000$ by today, dump only back to the cluster of 49.000 · @jameslavish (BTC bärisch): The Strategic Bitcoin Reserve has bought zero bitcoin.\n\n\n\nThe CLARITY Act failed 49 to 50.\n\n\n\n20+ treasury companies sol · @killaxbt (Fed lockernd): $BTC\n\n\n\nDon’t say I didn’t warn you. \n\n\n\nMy monday pivot, yet again retracing. 💥\n$BTC - weekends have been pretty shit.  · @tylerdurden (Fed lockernd): If you're in Pokémon, pivot to Bitcoin."
+   "CONTRARIAN": "@jameslavish (BTC bärisch): The Strategic Bitcoin Reserve has bought zero bitcoin.\n\n\n\nThe CLARITY Act failed 49 to 50.\n\n\n\n20+ treasury companies sol · @timevalueofbtc (BTC bärisch): A weekly bitcoin close above $52,000 is bullish. A lot of work to do. I don't make the rules. · @killaxbt (Fed lockernd): I know we are in a boring period, so this is my advice...\n\n\n\nDiversify your assets into 4 different portfolios.\n\n\n\n1. HT · @tylerdurden (Fed lockernd): If you're in Pokémon, pivot to Bitcoin."
   },
   "new_predictions": [
    {
@@ -801,27 +780,6 @@
     "evidence": "Now, Bitcoin needs to hold the $46K zone, or the dump could get worse.",
     "label": "BTC DOWN $46.000",
     "url": "https://x.com/tedpillows/status/2137478216486895636"
-   },
-   {
-    "id": 332,
-    "account": "xapa03",
-    "tweet_id": "2137409673435451888",
-    "prediction_date": "2026-12-28T04:45:51+00:00",
-    "asset_or_metric": "BTC",
-    "prediction_type": "PRICE_TARGET",
-    "direction": "RANGE",
-    "target": 49000.0,
-    "target_low": null,
-    "target_high": null,
-    "deadline": "2027-01-04T04:45:51+00:00",
-    "time_horizon": "this week",
-    "conditions": null,
-    "status": "OPEN",
-    "status_note": null,
-    "btc_price_when_prediction_made": 48306.0,
-    "evidence": "I am still expecting a breakout for this week, even when bitcoin goes below 49,000$.",
-    "label": "BTC RANGE $49.000 (this week)",
-    "url": "https://x.com/xapa03/status/2137409673435451888"
    }
   ],
   "updated_predictions": [
@@ -834,41 +792,11 @@
     "detected_at": "2026-12-28T05:02:22.374405+00:00"
    }
   ],
-  "invalidated_predictions": [
-   {
-    "id": 329,
-    "account": "xapa03",
-    "tweet_id": "2136880765673832513",
-    "prediction_date": "2026-12-26T17:44:10+00:00",
-    "asset_or_metric": "BTC",
-    "prediction_type": "PRICE_TARGET",
-    "direction": "DOWN",
-    "target": 45000.0,
-    "target_low": null,
-    "target_high": null,
-    "deadline": null,
-    "time_horizon": "vor dem nächsten Ziel",
-    "conditions": null,
-    "status": "INVALIDATED",
-    "status_note": "Vom Autor zurückgenommen: https://x.com/xapa03/status/2137409673435451888",
-    "btc_price_when_prediction_made": 49298.1,
-    "evidence": "My target zone is between $47,000 and $45,000, after Bitcoin already hit the first target of $48,800.",
-    "label": "BTC DOWN $45.000 (vor dem nächsten Ziel)",
-    "url": "https://x.com/xapa03/status/2136880765673832513"
-   }
-  ],
-  "thesis_changes": [
-   {
-    "account": "xapa03",
-    "topic": "BTC",
-    "from": "bullish",
-    "to": "bearish",
-    "tweet_id": "2136909017888985417"
-   }
-  ],
+  "invalidated_predictions": [],
+  "thesis_changes": [],
   "since_morning": {
    "since": "2026-12-28T06:00:00+00:00",
-   "relevant_posts": 16,
+   "relevant_posts": 19,
    "consensus_shifts": [
     {
      "topic": "BTC",
@@ -886,6 +814,45 @@
    ],
    "new_predictions": 3,
    "posts": [
+    {
+     "account": "killaxbt",
+     "tweet_id": "2137656561157714383",
+     "timestamp": "2026-12-28T21:06:54+00:00",
+     "relevance": 100,
+     "summary": "I know we are in a boring period, so this is my advice... Diversify your assets into 4 different portfolios. 1. HTF Swing Portfolio Your first portfolio should be primarily…",
+     "categories": [
+      "BITCOIN",
+      "BTC_TECHNICAL",
+      "LIQUIDITY"
+     ],
+     "url": "https://x.com/killaxbt/status/2137656561157714383"
+    },
+    {
+     "account": "zerohedge",
+     "tweet_id": "2137635992022429700",
+     "timestamp": "2026-12-28T19:45:10+00:00",
+     "relevance": 63,
+     "summary": "From $75 To $140: Bank Maps Every Oil Scenario For The Iran Standoff",
+     "categories": [
+      "BANKING",
+      "ENERGY",
+      "GEOPOLITICS"
+     ],
+     "url": "https://x.com/zerohedge/status/2137635992022429700"
+    },
+    {
+     "account": "zerohedge",
+     "tweet_id": "2137599495286481148",
+     "timestamp": "2026-12-28T17:20:09+00:00",
+     "relevance": 83,
+     "summary": "Key events this week tearsheet Key Events This Holiday-Shortened Week: Fed Minutes, China PMIs And $183 Billion In Treasury Supply",
+     "categories": [
+      "FED",
+      "US_TREASURIES",
+      "GEOPOLITICS"
+     ],
+     "url": "https://x.com/zerohedge/status/2137599495286481148"
+    },
     {
      "account": "killaxbt",
      "tweet_id": "2137592930345095676",
@@ -1092,13 +1059,13 @@
    ]
   },
   "stats": {
-   "posts_new": 160,
-   "posts_relevant": 13,
-   "predictions_new": 2,
+   "posts_new": 123,
+   "posts_relevant": 3,
+   "predictions_new": 0,
    "predictions_updated": 0,
    "invalidated": 0,
-   "posts_analysed": 162,
-   "evaluated": 0
+   "posts_analysed": 125,
+   "evaluated": 1
   }
  }
 }
