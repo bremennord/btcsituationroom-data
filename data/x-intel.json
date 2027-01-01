@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-31T17:09:46.843123+00:00",
- "btc_price": 49033.3,
+ "generated_at": "2027-01-01T05:24:26.042418+00:00",
+ "btc_price": 49087.7,
  "outlook": {
   "BTC": {
    "horizons": {
@@ -44,8 +44,15 @@
     "support": "$44k–49k",
     "resistance": "$50k–52k"
    },
-   "n_posts": 41,
+   "n_posts": 40,
    "sources": [
+    {
+     "account": "killaxbt",
+     "tweet_id": "2138770969955017031",
+     "url": "https://x.com/killaxbt/status/2138770969955017031",
+     "summary": "$BTC - Weekly We swept the external highs into supply ahead of the monthly open pivot, hunting liquidity into the yearly, quarterly & monthly close. Not a region to get bullish…",
+     "timestamp": "2026-12-31T22:55:10+00:00"
+    },
     {
      "account": "zerohedge",
      "tweet_id": "2138627033198395520",
@@ -94,13 +101,6 @@
      "url": "https://x.com/xapa03/status/2136880765673832513",
      "summary": "#Bitcoin What could we expect next? It’s important to understand how the crowd thinks, they keep expecting lower and lower prices. If everyone is waiting for them, will we…",
      "timestamp": "2026-12-26T17:44:10+00:00"
-    },
-    {
-     "account": "killaxbt",
-     "tweet_id": "2136856644751372668",
-     "url": "https://x.com/killaxbt/status/2136856644751372668",
-     "summary": "$BTC We are following Scenario 3: price manipulates below the lows, reclaims the previous range, establishes acceptance, and then expands higher. In the end on the HTF, this will…",
-     "timestamp": "2026-12-26T16:08:19+00:00"
     }
    ],
    "kind": "system"
@@ -108,11 +108,11 @@
   "MACRO": {
    "horizons": {
     "24h": {
-     "label": "Risk-Off",
+     "label": "leicht Risk-Off",
      "counts": {
-      "pos": 0,
+      "pos": 1,
       "neu": 0,
-      "neg": 3
+      "neg": 2
      },
      "accounts": 3
     },
@@ -121,34 +121,48 @@
      "counts": {
       "pos": 2,
       "neu": 0,
+      "neg": 3
+     },
+     "accounts": 5
+    },
+    "7d": {
+     "label": "leicht Risk-Off",
+     "counts": {
+      "pos": 2,
+      "neu": 0,
       "neg": 4
      },
      "accounts": 6
-    },
-    "7d": {
-     "label": "neutral / gemischt",
-     "counts": {
-      "pos": 3,
-      "neu": 1,
-      "neg": 3
-     },
-     "accounts": 7
     }
    },
    "drivers": [
-    "Fed-Lockerung (10)",
-    "Fed restriktiv (7)",
+    "Fed-Lockerung (11)",
+    "Fed restriktiv (9)",
     "steigende Renditen (5)"
    ],
    "risk": "Anstehende Termine in den Posts: FOMC (7×), BOJ (2×)",
    "consensus": {
-    "pos": 3,
-    "neu": 1,
-    "neg": 3
+    "pos": 2,
+    "neu": 0,
+    "neg": 4
    },
-   "confidence": "Niedrig",
-   "n_posts": 32,
+   "confidence": "Mittel",
+   "n_posts": 33,
    "sources": [
+    {
+     "account": "killaxbt",
+     "tweet_id": "2138770969955017031",
+     "url": "https://x.com/killaxbt/status/2138770969955017031",
+     "summary": "$BTC - Weekly We swept the external highs into supply ahead of the monthly open pivot, hunting liquidity into the yearly, quarterly & monthly close. Not a region to get bullish…",
+     "timestamp": "2026-12-31T22:55:10+00:00"
+    },
+    {
+     "account": "zerohedge",
+     "tweet_id": "2138743040969748990",
+     "url": "https://x.com/zerohedge/status/2138743040969748990",
+     "summary": "Hormuz Havoc, Huang's Hiccup, & The Hawkish Fed's High-Yield Horror: 2026's Markets, Month By Month",
+     "timestamp": "2026-12-31T21:04:11+00:00"
+    },
     {
      "account": "jameslavish",
      "tweet_id": "2138354956684124292",
@@ -178,13 +192,6 @@
      "timestamp": "2026-12-28T16:06:05+00:00"
     },
     {
-     "account": "timevalueofbtc",
-     "tweet_id": "2136219406598565968",
-     "url": "https://x.com/timevalueofbtc/status/2136219406598565968",
-     "summary": "In 2027, I expect the Fed to ultimately pivot. I'll be watching: -Corporate bond spreads -Repo spreads -Mortgage bonds -Housing -Unemployment -Dollar wrecking ball One or more…",
-     "timestamp": "2026-12-24T21:56:10+00:00"
-    },
-    {
      "account": "tedpillows",
      "tweet_id": "2138338620981359014",
      "url": "https://x.com/tedpillows/status/2138338620981359014",
@@ -197,13 +204,6 @@
      "url": "https://x.com/osint613/status/2137250456741241256",
      "summary": "Israeli Channel 12: U.S. Vice President JD Vance and Treasury Secretary Scott Bessent sent a secret letter to Iran around two weeks ago proposing direct negotiations “within days”…",
      "timestamp": "2026-12-27T18:13:11+00:00"
-    },
-    {
-     "account": "zerohedge",
-     "tweet_id": "2138352581931843883",
-     "url": "https://x.com/zerohedge/status/2138352581931843883",
-     "summary": "FOMC Minutes analysis The December minutes score +15.4 on the ZH Hawk-Dove Meter, up from +10.7 in October. That is the third most hawkish of the 40 releases since January 2022,…",
-     "timestamp": "2026-12-30T19:12:38+00:00"
     }
    ]
   },
@@ -228,22 +228,22 @@
      "accounts": 2
     },
     "7d": {
-     "label": "expandierend",
+     "label": "leicht expandierend",
      "counts": {
-      "pos": 4,
+      "pos": 3,
       "neu": 0,
       "neg": 1
      },
-     "accounts": 5
+     "accounts": 4
     }
    },
    "consensus": {
-    "pos": 4,
+    "pos": 3,
     "neu": 0,
     "neg": 1
    },
-   "confidence": "Hoch",
-   "n_posts": 6,
+   "confidence": "Mittel",
+   "n_posts": 5,
    "sources": [
     {
      "account": "jameslavish",
@@ -251,13 +251,6 @@
      "url": "https://x.com/jameslavish/status/2137580855845654713",
      "summary": "This may appear to be a positive chart, but it is ultimately not desirable in the current fiat system. Why? Because when you are a wage earner and unable to leverage liabilities…",
      "timestamp": "2026-12-28T16:06:05+00:00"
-    },
-    {
-     "account": "timevalueofbtc",
-     "tweet_id": "2136219406598565968",
-     "url": "https://x.com/timevalueofbtc/status/2136219406598565968",
-     "summary": "In 2027, I expect the Fed to ultimately pivot. I'll be watching: -Corporate bond spreads -Repo spreads -Mortgage bonds -Housing -Unemployment -Dollar wrecking ball One or more…",
-     "timestamp": "2026-12-24T21:56:10+00:00"
     },
     {
      "account": "osint613",
@@ -294,7 +287,7 @@
    "themes": [
     {
      "name": "Nahost",
-     "posts": 72,
+     "posts": 85,
      "impact": [
       "Öl ↑",
       "Gold ↑",
@@ -304,7 +297,7 @@
     },
     {
      "name": "Russland / Ukraine",
-     "posts": 36,
+     "posts": 31,
      "impact": [
       "Energie ↑",
       "Europa-Risiko ↑",
@@ -312,8 +305,15 @@
      ]
     }
    ],
-   "n_posts": 153,
+   "n_posts": 158,
    "sources": [
+    {
+     "account": "zerohedge",
+     "tweet_id": "2138743040969748990",
+     "url": "https://x.com/zerohedge/status/2138743040969748990",
+     "summary": "Hormuz Havoc, Huang's Hiccup, & The Hawkish Fed's High-Yield Horror: 2026's Markets, Month By Month",
+     "timestamp": "2026-12-31T21:04:11+00:00"
+    },
     {
      "account": "zerohedge",
      "tweet_id": "2138627033198395520",
@@ -357,13 +357,6 @@
      "timestamp": "2026-12-31T06:27:30+00:00"
     },
     {
-     "account": "zerohedge",
-     "tweet_id": "2137599495286481148",
-     "url": "https://x.com/zerohedge/status/2137599495286481148",
-     "summary": "Key events this week tearsheet Key Events This Holiday-Shortened Week: Fed Minutes, China PMIs And $183 Billion In Treasury Supply",
-     "timestamp": "2026-12-28T17:20:09+00:00"
-    },
-    {
      "account": "osint613",
      "tweet_id": "2138352905719525592",
      "url": "https://x.com/osint613/status/2138352905719525592",
@@ -375,50 +368,79 @@
   }
  },
  "changed": {
-  "since": "2026-12-31T11:06:50.357002+00:00",
+  "since": "2026-12-31T17:09:56.609175+00:00",
   "new": [
    {
-    "account": "tedpillows",
-    "text": "BTC UP (soon)",
-    "url": "https://x.com/tedpillows/status/2138664967511691724"
+    "account": "killaxbt",
+    "text": "BTC UP $87.000 (next year)",
+    "url": "https://x.com/killaxbt/status/2138726635679457442"
    },
    {
-    "account": "tedpillows",
-    "text": "BTC UP (soon)",
-    "url": "https://x.com/tedpillows/status/2138626058685415920"
+    "account": "killaxbt",
+    "text": "Next year, $BTC should revisit the bear market yearly open, which sits at 87K. Approximately 75-80% higher from here.",
+    "url": "https://x.com/killaxbt/status/2138726635679457442"
    },
    {
     "account": "zerohedge",
-    "text": "Premarket movers Mag 7 stocks are all lower: (Apple (AAPL) -0.4%, Tesla (TSLA) -0.4%, Microsoft (MSFT) -0.5%, Meta Platforms (META) -0.8%, Amazon (AMZN) -0.8%, Nvidia (NVDA)…",
-    "url": "https://x.com/zerohedge/status/2138627033198395520"
+    "text": "Hormuz Havoc, Huang's Hiccup, & The Hawkish Fed's High-Yield Horror: 2026's Markets, Month By Month",
+    "url": "https://x.com/zerohedge/status/2138743040969748990"
    },
    {
-    "account": "tedpillows",
-    "text": "$BTC late longs are trapped now. Bitcoin has been going sideways, and if a pump doesn't happen soon, these longs will close, pushing the price lower.",
-    "url": "https://x.com/tedpillows/status/2138626058685415920"
-   },
-   {
-    "account": "tedpillows",
-    "text": "Late $BTC longs are getting wiped out. I warned you guys. $BTC late longs are trapped now. Bitcoin has been going sideways, and if a pump doesn't happen soon, these longs will…",
-    "url": "https://x.com/tedpillows/status/2138664967511691724"
+    "account": "killaxbt",
+    "text": "$BTC - Weekly We swept the external highs into supply ahead of the monthly open pivot, hunting liquidity into the yearly, quarterly & monthly close. Not a region to get bullish…",
+    "url": "https://x.com/killaxbt/status/2138770969955017031"
    }
   ],
   "changed": [
    {
-    "account": "tedpillows",
-    "text": "vorher BTC UP $1.000.000, jetzt BTC UP (soon)",
-    "url": "https://x.com/tedpillows/status/2138626058685415920"
+    "account": "zerohedge",
+    "text": "FED-These: easing → tightening",
+    "url": "https://x.com/zerohedge/status/2138744302155239518"
    }
   ],
   "new_consensus": [
-   "Makro: leicht Risk-On → neutral / gemischt"
+   "Makro: neutral / gemischt → leicht Risk-Off",
+   "Liquidität: expandierend → leicht expandierend"
   ],
   "no_change": [
    "Bitcoin bleibt bullisch",
-   "Liquidität bleibt expandierend"
+   "Geopolitisches Risiko bleibt Hoch"
   ]
  },
  "important_posts": [
+  {
+   "account": "killaxbt",
+   "tweet_id": "2138770969955017031",
+   "url": "https://x.com/killaxbt/status/2138770969955017031",
+   "summary": "$BTC - Weekly We swept the external highs into supply ahead of the monthly open pivot, hunting liquidity into the yearly, quarterly & monthly close. Not a region to get bullish…",
+   "timestamp": "2026-12-31T22:55:10+00:00",
+   "category": "BITCOIN",
+   "relevance": 100,
+   "text": "$BTC - Weekly\n\n\n\nWe swept the external highs into supply ahead of the monthly open pivot, hunting liquidity into the yearly, quarterly & monthly close.\n\n\n\nNot a region to get bullish around, given we're still trading within the established range.\n\n\n\nIt seems BTC has developed a bullish narrative heading into the monthly close, so we could see a temporary push higher before reversing following the monthly open pivot, ",
+   "why": "Neue Makro- oder Marktdaten"
+  },
+  {
+   "account": "zerohedge",
+   "tweet_id": "2138743040969748990",
+   "url": "https://x.com/zerohedge/status/2138743040969748990",
+   "summary": "Hormuz Havoc, Huang's Hiccup, & The Hawkish Fed's High-Yield Horror: 2026's Markets, Month By Month",
+   "timestamp": "2026-12-31T21:04:11+00:00",
+   "category": "FED",
+   "relevance": 100,
+   "text": "Hormuz Havoc, Huang's Hiccup, & The Hawkish Fed's High-Yield Horror: 2026's Markets, Month By Month https://www.zerohedge.com/markets/hormuz-havoc-huangs-hiccup-hawkish-feds-high-yield-horror-2026s-markets-month-month?img=1243969",
+   "why": "Mögliche Wirkung auf Öl, Gold, Risiko-Assets"
+  },
+  {
+   "account": "killaxbt",
+   "tweet_id": "2138726635679457442",
+   "url": "https://x.com/killaxbt/status/2138726635679457442",
+   "summary": "Next year, $BTC should revisit the bear market yearly open, which sits at 87K. Approximately 75-80% higher from here.",
+   "timestamp": "2026-12-31T19:59:00+00:00",
+   "category": "BITCOIN",
+   "relevance": 100,
+   "text": "Next year, $BTC should revisit the bear market yearly open, which sits at 87K.\n\n\n\nApproximately 75-80% higher from here.",
+   "why": "Konkrete Prognose: BTC UP $87.000 (next year)"
+  },
   {
    "account": "zerohedge",
    "tweet_id": "2138627033198395520",
@@ -453,17 +475,6 @@
    "why": "geopolitisches Risiko steigt"
   },
   {
-   "account": "zerohedge",
-   "tweet_id": "2138265846791151702",
-   "url": "https://x.com/zerohedge/status/2138265846791151702",
-   "summary": "Top Overnight News Trump said the US was investigating where Cuba obtained the purported “powerful” new weaponry he has cited as justification for the strikes on the island, and…",
-   "timestamp": "2026-12-30T13:27:59+00:00",
-   "category": "FED",
-   "relevance": 100,
-   "text": "Top Overnight News\n\n\n\nTrump said the US was investigating where Cuba obtained the purported “powerful” new weaponry he has cited as justification for the strikes on the island, and suggested Iran was a potential source: BBG\n\n\n\nTrump saw Israeli intelligence suggesting a Cuba threat before ordering the strikes, sources say: Reuters\n\n\n\nPope Leo XIV called for urgent talks between the US and Cuba following the US milita",
-   "why": "Mögliche Wirkung auf Öl, Gold, Risiko-Assets"
-  },
-  {
    "account": "tedpillows",
    "tweet_id": "2138197837443674538",
    "url": "https://x.com/tedpillows/status/2138197837443674538",
@@ -484,31 +495,20 @@
    "relevance": 100,
    "text": "Whales holding 1K-10K $BTC have bought $15,200,000,000 in Bitcoin this month.\n\n\n\nHuge Accumulation.",
    "why": "Ändert eine frühere Prognose dieses Accounts"
-  },
-  {
-   "account": "xapa03",
-   "tweet_id": "2137859377629463014",
-   "url": "https://x.com/xapa03/status/2137859377629463014",
-   "summary": "#Bitcoin Pure coincidence, or is Bitcoin following the previous cycle after the 2018 view got invalidated? What gave me the confidence to say Bitcoin could see a breakout this…",
-   "timestamp": "2026-12-29T10:32:49+00:00",
-   "category": "BITCOIN",
-   "relevance": 100,
-   "text": "#Bitcoin\n\n\n\nPure coincidence, or is Bitcoin following the previous cycle after the 2018 view got invalidated?\n\n\n\nWhat gave me the confidence to say Bitcoin could see a breakout this week is the following pattern you see on the chart.\n\nFrom the green vertical line to the local top, exactly 12 days and 8 hours passedm, both in the previous cycle and in this one.\n\nAfter that local top, in the previous cycle Bitcoin went",
-   "why": "Konkrete Prognose: BTC UP $60.000 (in Q1)"
-  },
-  {
-   "account": "killaxbt",
-   "tweet_id": "2137656561157714383",
-   "url": "https://x.com/killaxbt/status/2137656561157714383",
-   "summary": "I know we are in a boring period, so this is my advice... Diversify your assets into 4 different portfolios. 1. HTF Swing Portfolio Your first portfolio should be primarily…",
-   "timestamp": "2026-12-28T21:06:54+00:00",
-   "category": "BITCOIN",
-   "relevance": 100,
-   "text": "I know we are in a boring period, so this is my advice...\n\n\n\nDiversify your assets into 4 different portfolios.\n\n\n\n1. HTF Swing Portfolio\n\n\n\nYour first portfolio should be primarily focused on capturing bigger swings, specifically designed for HTF compounding while maintaining low leverage at all times. This is where you look to hold trades for multiple months, even years. \n\n\n\n2. Spot Portfolio\n\n\n\nYour second portfol",
-   "why": "Neue Makro- oder Marktdaten"
   }
  ],
  "top_predictions": [
+  {
+   "account": "killaxbt",
+   "label": "BTC UP $87.000 (next year)",
+   "url": "https://x.com/killaxbt/status/2138726635679457442",
+   "deadline": "2026-12-31T23:59:59+00:00",
+   "time_horizon": "next year",
+   "prediction_date": "2026-12-31T19:59:00+00:00",
+   "distance_pct": 77.2,
+   "conditions": null,
+   "evidence": "Next year, $BTC should revisit the bear market yearly open, which sits at 87K."
+  },
   {
    "account": "tedpillows",
    "label": "BTC UP (soon)",
@@ -538,7 +538,7 @@
    "deadline": null,
    "time_horizon": null,
    "prediction_date": "2026-12-28T15:08:07+00:00",
-   "distance_pct": 103.6,
+   "distance_pct": 103.7,
    "conditions": null,
    "evidence": "I wanna lump it all on Bitcoin to hit $100k in 2027, need Rainbet to get prediction markets."
   },
@@ -549,20 +549,9 @@
    "deadline": null,
    "time_horizon": null,
    "prediction_date": "2026-12-23T19:26:36+00:00",
-   "distance_pct": 510.7,
+   "distance_pct": 511.1,
    "conditions": null,
    "evidence": "🚨 NEW VIDEO 🚨 The Power Law Says Bitcoin Is Still Destined for $300k @moneyordebt on why the power law still holds after a 67% drawdown, how network growth drives bitcoin’s value, and why a return to trend could put bitcoin at $300,000 in early 2029."
-  },
-  {
-   "account": "zerohedge",
-   "label": "BTC UP (next year)",
-   "url": "https://x.com/zerohedge/status/2135115209752600748",
-   "deadline": "2026-12-31T23:59:59+00:00",
-   "time_horizon": "next year",
-   "prediction_date": "2026-12-21T20:48:29+00:00",
-   "distance_pct": null,
-   "conditions": null,
-   "evidence": "Adam Back’s weekend post has sparked a surge in odds Satoshi will move his coins\nBREAKING: The odds of Satoshi Nakamoto moving any of his BTC by the end of next year surge to 25%."
   }
  ],
  "contrarian": [
@@ -637,16 +626,17 @@
   },
   "FED": {
    "majority": "tightening",
-   "score": 67,
+   "score": 78,
    "n": 9,
    "counts": {
-    "easing": 3,
+    "easing": 2,
     "neutral": 0,
-    "tightening": 6
+    "tightening": 7
    },
    "supporting": [
     "xapa03",
     "osint613",
+    "zerohedge",
     "tedpillows",
     "jameslavish",
     "timevalueofbtc",
@@ -654,8 +644,7 @@
    ],
    "contrarians": [
     "killaxbt",
-    "tylerdurden",
-    "zerohedge"
+    "tylerdurden"
    ]
   },
   "GEO": {
@@ -681,18 +670,18 @@
   }
  },
  "btc_targets": {
-  "count": 4,
+  "count": 5,
   "median": 300000.0,
-  "low": 100000.0,
+  "low": 87000.0,
   "high": 1000000.0
  },
  "daily": {
   "report_date": "2026-12-31",
-  "generated_at": "2026-12-31T17:02:09.964884+00:00",
+  "generated_at": "2027-01-01T05:01:50.868395+00:00",
   "written_by": "rules",
   "window": {
-   "from": "2026-12-30T17:02:09.172506+00:00",
-   "to": "2026-12-31T17:02:09.964884+00:00"
+   "from": "2026-12-31T05:01:50.822996+00:00",
+   "to": "2027-01-01T05:01:50.868395+00:00"
   },
   "key_points": [
    {
@@ -702,43 +691,64 @@
     ]
    },
    {
-    "text": "@jameslavish wechselt Fed-These: lockernd → straffend",
+    "text": "@zerohedge wechselt Fed-These: lockernd → straffend",
     "ids": [
-     "2138354956684124292"
+     "2138744302155239518"
     ]
    },
    {
-    "text": "Neue BTC-Prognose von @tedpillows: BTC UP (soon)",
+    "text": "Neue BTC-Prognose von @killaxbt: BTC UP $87.000 (next year)",
     "ids": [
-     "2138664967511691724"
+     "2138726635679457442"
     ]
    },
    {
-    "text": "@zerohedge: Premarket movers Mag 7 stocks are all lower: (Apple (AAPL) -0.4%, Tesla (TSLA) -0.4%, Microsoft (MSFT) -0.5%, Meta Platforms (META) -0.8%, Amazon (AMZN) -0.8%, Nvidia (NVDA)…",
+    "text": "@killaxbt: $BTC - Weekly We swept the external highs into supply ahead of the monthly open pivot, hunting liquidity into the yearly, quarterly & monthly close. Not a region to get bullish…",
     "ids": [
-     "2138627033198395520"
+     "2138770969955017031"
     ]
    },
    {
-    "text": "@killaxbt: We've had some nice bullish news, but it's important to understand where $BTC currently sits. We are still in a range until proven otherwise. It's also worth noting that BTC has…",
+    "text": "@zerohedge: Hormuz Havoc, Huang's Hiccup, & The Hawkish Fed's High-Yield Horror: 2026's Markets, Month By Month",
     "ids": [
-     "2138443321236471974"
+     "2138743040969748990"
     ]
    }
   ],
   "sections": {
-   "TOP_DEVELOPMENTS": "@zerohedge: Premarket movers Mag 7 stocks are all lower: (Apple (AAPL) -0.4%, Tesla (TSLA) -0.4%, Microsoft (MSFT) -0.5%, Meta Platforms (META) -0.8%, Amazon (AMZN) -0.8%, Nvidia (NVDA)… · @jameslavish: Fed minutes from the December meeting are in, and they show Fed officials are super hawkish. This was widely expected, though, as Fed futures have changed little and are still… · @killaxbt: We've had some nice bullish news, but it's important to understand where $BTC currently sits. We are still in a range until proven otherwise. It's also worth noting that BTC has…",
-   "BTC_OUTLOOK": "Stimmung 67 % bullisch (9/12 Accounts mit Meinung). Median offener Kursziele $300.000. @zerohedge: Premarket movers Mag 7 stocks are all lower: (Apple (AAPL) -0.4%, Tesla (TSLA) -0.4%, Microsoft (MSFT) -0.5%, Meta Platforms (META) -0.8%, Amazon (AMZN) -0.8%, Nvidia (NVDA)… · @killaxbt: We've had some nice bullish news, but it's important to understand where $BTC currently sits. We are still in a range until proven otherwise. It's also worth noting that BTC has… · @tedpillows: $BTC correlation with the global liquidity is getting stronger. Even a small up/down move in global liquidity is being closely followed by Bitcoin. Right now, DXY is in an…",
-   "MACRO_OUTLOOK": "@zerohedge: Premarket movers Mag 7 stocks are all lower: (Apple (AAPL) -0.4%, Tesla (TSLA) -0.4%, Microsoft (MSFT) -0.5%, Meta Platforms (META) -0.8%, Amazon (AMZN) -0.8%, Nvidia (NVDA)… · @tedpillows: $BTC correlation with the global liquidity is getting stronger. Even a small up/down move in global liquidity is being closely followed by Bitcoin. Right now, DXY is in an… · @osint613: NYT: Three options are on the table for Trump on Iran: large-scale strikes, limited strikes, or holding off. He met senior advisers at Mar-a-Lago on December 30. No decision has…",
-   "GLOBAL_LIQUIDITY": "@killaxbt: We've had some nice bullish news, but it's important to understand where $BTC currently sits. We are still in a range until proven otherwise. It's also worth noting that BTC has… · @tedpillows: $BTC correlation with the global liquidity is getting stronger. Even a small up/down move in global liquidity is being closely followed by Bitcoin. Right now, DXY is in an…",
-   "FED_RATES": "@jameslavish: Fed minutes from the December meeting are in, and they show Fed officials are super hawkish. This was widely expected, though, as Fed futures have changed little and are still… · @tedpillows: $BTC correlation with the global liquidity is getting stronger. Even a small up/down move in global liquidity is being closely followed by Bitcoin. Right now, DXY is in an… · @zerohedge: FOMC Minutes analysis The December minutes score +15.4 on the ZH Hawk-Dove Meter, up from +10.7 in October. That is the third most hawkish of the 40 releases since January 2022,…",
-   "DXY_TREASURIES": "@tedpillows: $BTC correlation with the global liquidity is getting stronger. Even a small up/down move in global liquidity is being closely followed by Bitcoin. Right now, DXY is in an… · @zerohedge: FOMC Minutes analysis The December minutes score +15.4 on the ZH Hawk-Dove Meter, up from +10.7 in October. That is the third most hawkish of the 40 releases since January 2022,… · @osint613: NYT: Three options are on the table for Trump on Iran: large-scale strikes, limited strikes, or holding off. He met senior advisers at Mar-a-Lago on December 30. No decision has…",
+   "TOP_DEVELOPMENTS": "@killaxbt: $BTC - Weekly We swept the external highs into supply ahead of the monthly open pivot, hunting liquidity into the yearly, quarterly & monthly close. Not a region to get bullish… · @zerohedge: Hormuz Havoc, Huang's Hiccup, & The Hawkish Fed's High-Yield Horror: 2026's Markets, Month By Month · @tedpillows: Late $BTC longs are getting wiped out. I warned you guys. $BTC late longs are trapped now. Bitcoin has been going sideways, and if a pump doesn't happen soon, these longs will…",
+   "BTC_OUTLOOK": "Stimmung 67 % bullisch (9/12 Accounts mit Meinung). Median offener Kursziele $300.000. @killaxbt: $BTC - Weekly We swept the external highs into supply ahead of the monthly open pivot, hunting liquidity into the yearly, quarterly & monthly close. Not a region to get bullish… · @zerohedge: Premarket movers Mag 7 stocks are all lower: (Apple (AAPL) -0.4%, Tesla (TSLA) -0.4%, Microsoft (MSFT) -0.5%, Meta Platforms (META) -0.8%, Amazon (AMZN) -0.8%, Nvidia (NVDA)… · @tedpillows: Late $BTC longs are getting wiped out. I warned you guys. $BTC late longs are trapped now. Bitcoin has been going sideways, and if a pump doesn't happen soon, these longs will…",
+   "MACRO_OUTLOOK": "@zerohedge: Premarket movers Mag 7 stocks are all lower: (Apple (AAPL) -0.4%, Tesla (TSLA) -0.4%, Microsoft (MSFT) -0.5%, Meta Platforms (META) -0.8%, Amazon (AMZN) -0.8%, Nvidia (NVDA)… · @osint613: NYT: Three options are on the table for Trump on Iran: large-scale strikes, limited strikes, or holding off. He met senior advisers at Mar-a-Lago on December 30. No decision has…",
+   "GLOBAL_LIQUIDITY": "@killaxbt: $BTC - Weekly We swept the external highs into supply ahead of the monthly open pivot, hunting liquidity into the yearly, quarterly & monthly close. Not a region to get bullish… · @tedpillows: Fed pumped $20,500,000,000 today via overnight repos. Liquidity Crunch.",
+   "FED_RATES": "@zerohedge: Hormuz Havoc, Huang's Hiccup, & The Hawkish Fed's High-Yield Horror: 2026's Markets, Month By Month · @tedpillows: Fed pumped $20,500,000,000 today via overnight repos. Liquidity Crunch.",
+   "DXY_TREASURIES": "@zerohedge: Hormuz Havoc, Huang's Hiccup, & The Hawkish Fed's High-Yield Horror: 2026's Markets, Month By Month · @osint613: NYT: Three options are on the table for Trump on Iran: large-scale strikes, limited strikes, or holding off. He met senior advisers at Mar-a-Lago on December 30. No decision has… · @tedpillows: Dollar Index rises to its highest level since March 2025. Hawkish Fed is sending dollar higher.",
    "GOLD": "Keine relevanten Aussagen.",
-   "GEOPOLITICS": "@zerohedge: Premarket movers Mag 7 stocks are all lower: (Apple (AAPL) -0.4%, Tesla (TSLA) -0.4%, Microsoft (MSFT) -0.5%, Meta Platforms (META) -0.8%, Amazon (AMZN) -0.8%, Nvidia (NVDA)… · @jameslavish: Big day for Bitcoin, and most people will miss it. Two groups of developers have been debating how to strengthen Bitcoin's cryptography. One plan is called Waystone, the other… · @osint613: NYT: Three options are on the table for Trump on Iran: large-scale strikes, limited strikes, or holding off. He met senior advisers at Mar-a-Lago on December 30. No decision has…",
-   "CONSENSUS": "BTC: 67 % bullisch (6/9) · Liquidität: 60 % expandierend (3/5) · Fed: 67 % straffend (6/9) · Geopolitik-Risiko: 100 % erhöht (8/8)",
-   "CONTRARIAN": "@jameslavish (BTC bärisch): The Strategic Bitcoin Reserve has bought zero bitcoin.\n\n\n\nThe CLARITY Act failed 49 to 50.\n\n\n\n20+ treasury companies sol · @nolimitgains (BTC bärisch): If you're short Bitcoin, I'm sorry.\n\n\n\nDevelopers just showed how $BTC can survive quantum computers without freezing an · @tedpillows (Liquidität schrumpfend): Fed pumped $20,500,000,000 today via overnight repos.\n\n\n\nLiquidity Crunch. · @killaxbt (Fed lockernd): $BTC is soon approaching the 1st.\n\n\n\nMy pivots have been working consistently throughout this entire drop, as I've share"
+   "GEOPOLITICS": "@zerohedge: Hormuz Havoc, Huang's Hiccup, & The Hawkish Fed's High-Yield Horror: 2026's Markets, Month By Month · @osint613: NYT: Three options are on the table for Trump on Iran: large-scale strikes, limited strikes, or holding off. He met senior advisers at Mar-a-Lago on December 30. No decision has… · @tedpillows: Trump is considering a new round of strikes against Iran. Oil is almost at $81 after this news.",
+   "CONSENSUS": "BTC: 67 % bullisch (6/9) · Liquidität: 60 % expandierend (3/5) · Fed: 78 % straffend (7/9) · Geopolitik-Risiko: 100 % erhöht (8/8)",
+   "CONTRARIAN": "@jameslavish (BTC bärisch): The Strategic Bitcoin Reserve has bought zero bitcoin.\n\n\n\nThe CLARITY Act failed 49 to 50.\n\n\n\n20+ treasury companies sol · @nolimitgains (BTC bärisch): If you're short Bitcoin, I'm sorry.\n\n\n\nDevelopers just showed how $BTC can survive quantum computers without freezing an · @tedpillows (Liquidität schrumpfend): Fed pumped $20,500,000,000 today via overnight repos.\n\n\n\nLiquidity Crunch. · @killaxbt (Fed lockernd): $BTC - Weekly\n\n\n\nWe swept the external highs into supply ahead of the monthly open pivot, hunting liquidity into the yea"
   },
   "new_predictions": [
+   {
+    "id": 341,
+    "account": "killaxbt",
+    "tweet_id": "2138726635679457442",
+    "prediction_date": "2026-12-31T19:59:00+00:00",
+    "asset_or_metric": "BTC",
+    "prediction_type": "PRICE_TARGET",
+    "direction": "UP",
+    "target": 87000.0,
+    "target_low": null,
+    "target_high": null,
+    "deadline": "2026-12-31T23:59:59+00:00",
+    "time_horizon": "next year",
+    "conditions": null,
+    "status": "OPEN",
+    "status_note": null,
+    "btc_price_when_prediction_made": 49331.0,
+    "evidence": "Next year, $BTC should revisit the bear market yearly open, which sits at 87K.",
+    "label": "BTC UP $87.000 (next year)",
+    "url": "https://x.com/killaxbt/status/2138726635679457442"
+   },
    {
     "id": 340,
     "account": "tedpillows",
@@ -792,30 +802,15 @@
     "detected_at": "2026-12-31T17:02:08.976760+00:00"
    }
   ],
-  "invalidated_predictions": [
-   {
-    "id": 336,
-    "account": "xapa03",
-    "tweet_id": "2137859377629463014",
-    "prediction_date": "2026-12-29T10:32:49+00:00",
-    "asset_or_metric": "BTC",
-    "prediction_type": "PRICE_TARGET",
-    "direction": "UP",
-    "target": 60000.0,
-    "target_low": null,
-    "target_high": null,
-    "deadline": "2027-03-31T23:59:59+00:00",
-    "time_horizon": "in Q1",
-    "conditions": null,
-    "status": "INVALIDATED",
-    "status_note": "Vom Autor zurückgenommen: https://x.com/xapa03/status/2138442410006896909",
-    "btc_price_when_prediction_made": 48275.8,
-    "evidence": "I’m firmly convinced that in Q1 Bitcoin will see a trend reversal, a breakout will take place, and Bitcoin will be back at $60,000.",
-    "label": "BTC UP $60.000 (in Q1)",
-    "url": "https://x.com/xapa03/status/2137859377629463014"
-   }
-  ],
+  "invalidated_predictions": [],
   "thesis_changes": [
+   {
+    "account": "zerohedge",
+    "topic": "FED",
+    "from": "easing",
+    "to": "tightening",
+    "tweet_id": "2138744302155239518"
+   },
    {
     "account": "jameslavish",
     "topic": "FED",
@@ -826,7 +821,7 @@
   ],
   "since_morning": {
    "since": "2026-12-31T06:00:00+00:00",
-   "relevant_posts": 21,
+   "relevant_posts": 28,
    "consensus_shifts": [
     {
      "topic": "LIQUIDITY",
@@ -842,8 +837,80 @@
      }
     }
    ],
-   "new_predictions": 2,
+   "new_predictions": 3,
    "posts": [
+    {
+     "account": "jameslavish",
+     "tweet_id": "2138781295077703877",
+     "timestamp": "2026-12-31T23:36:12+00:00",
+     "relevance": 62,
+     "summary": "Happy New Year, everyone. May your prime rib be warm, your champagne chilled, and your Bitcoin as cold as ice.",
+     "categories": [
+      "BITCOIN"
+     ],
+     "url": "https://x.com/jameslavish/status/2138781295077703877"
+    },
+    {
+     "account": "killaxbt",
+     "tweet_id": "2138770969955017031",
+     "timestamp": "2026-12-31T22:55:10+00:00",
+     "relevance": 100,
+     "summary": "$BTC - Weekly We swept the external highs into supply ahead of the monthly open pivot, hunting liquidity into the yearly, quarterly & monthly close. Not a region to get bullish…",
+     "categories": [
+      "BITCOIN",
+      "BTC_TECHNICAL",
+      "LIQUIDITY"
+     ],
+     "url": "https://x.com/killaxbt/status/2138770969955017031"
+    },
+    {
+     "account": "zerohedge",
+     "tweet_id": "2138759652833640777",
+     "timestamp": "2026-12-31T22:10:12+00:00",
+     "relevance": 65,
+     "summary": "26 Minutes To Decide: Pentagon Says China Is Getting Closer To \"Launch On Warning\" Nuclear Posture",
+     "categories": [
+      "GEOPOLITICS",
+      "WAR"
+     ],
+     "url": "https://x.com/zerohedge/status/2138759652833640777"
+    },
+    {
+     "account": "zerohedge",
+     "tweet_id": "2138744302155239518",
+     "timestamp": "2026-12-31T21:09:12+00:00",
+     "relevance": 76,
+     "summary": "Surge in yields on last day of 2026 sends March rate hike odds sharply higher to 70%, the highest for the contract",
+     "categories": [
+      "INTEREST_RATES",
+      "US_TREASURIES"
+     ],
+     "url": "https://x.com/zerohedge/status/2138744302155239518"
+    },
+    {
+     "account": "zerohedge",
+     "tweet_id": "2138743040969748990",
+     "timestamp": "2026-12-31T21:04:11+00:00",
+     "relevance": 100,
+     "summary": "Hormuz Havoc, Huang's Hiccup, & The Hawkish Fed's High-Yield Horror: 2026's Markets, Month By Month",
+     "categories": [
+      "FED",
+      "US_TREASURIES",
+      "GEOPOLITICS"
+     ],
+     "url": "https://x.com/zerohedge/status/2138743040969748990"
+    },
+    {
+     "account": "killaxbt",
+     "tweet_id": "2138726635679457442",
+     "timestamp": "2026-12-31T19:59:00+00:00",
+     "relevance": 100,
+     "summary": "Next year, $BTC should revisit the bear market yearly open, which sits at 87K. Approximately 75-80% higher from here.",
+     "categories": [
+      "BITCOIN"
+     ],
+     "url": "https://x.com/killaxbt/status/2138726635679457442"
+    },
     {
      "account": "tedpillows",
      "tweet_id": "2138681732413153584",
@@ -855,6 +922,17 @@
       "BTC_PRICE"
      ],
      "url": "https://x.com/tedpillows/status/2138681732413153584"
+    },
+    {
+     "account": "killaxbt",
+     "tweet_id": "2138679800017420701",
+     "timestamp": "2026-12-31T16:52:53+00:00",
+     "relevance": 60,
+     "summary": "A new cycle begins $BTC w/ @KillaXBT",
+     "categories": [
+      "BITCOIN"
+     ],
+     "url": "https://x.com/killaxbt/status/2138679800017420701"
     },
     {
      "account": "osint613",
@@ -1065,54 +1143,17 @@
       "BITCOIN"
      ],
      "url": "https://x.com/tedpillows/status/2138563009614118951"
-    },
-    {
-     "account": "tedpillows",
-     "tweet_id": "2138557394183725229",
-     "timestamp": "2026-12-31T08:46:29+00:00",
-     "relevance": 76,
-     "summary": "Dollar Index rises to its highest level since March 2025. Hawkish Fed is sending dollar higher.",
-     "categories": [
-      "FED",
-      "DXY"
-     ],
-     "url": "https://x.com/tedpillows/status/2138557394183725229"
-    },
-    {
-     "account": "osint613",
-     "tweet_id": "2138522414086558034",
-     "timestamp": "2026-12-31T06:27:30+00:00",
-     "relevance": 85,
-     "summary": "NYT: Three options are on the table for Trump on Iran: large-scale strikes, limited strikes, or holding off. He met senior advisers at Mar-a-Lago on December 30. No decision has…",
-     "categories": [
-      "INFLATION",
-      "US_TREASURIES",
-      "GEOPOLITICS",
-      "WAR"
-     ],
-     "url": "https://x.com/osint613/status/2138522414086558034"
-    },
-    {
-     "account": "nolimitgains",
-     "tweet_id": "2138518112093749648",
-     "timestamp": "2026-12-31T06:10:24+00:00",
-     "relevance": 76,
-     "summary": "If you're short Bitcoin, I'm sorry. Developers just showed how $BTC can survive quantum computers without freezing anyone's coins. $349 MILLION in shorts got wiped out in 24 hours.",
-     "categories": [
-      "BITCOIN"
-     ],
-     "url": "https://x.com/nolimitgains/status/2138518112093749648"
     }
    ]
   },
   "stats": {
-   "posts_new": 84,
-   "posts_relevant": 15,
-   "predictions_new": 2,
-   "predictions_updated": 1,
+   "posts_new": 98,
+   "posts_relevant": 7,
+   "predictions_new": 1,
+   "predictions_updated": 0,
    "invalidated": 0,
-   "posts_analysed": 87,
-   "evaluated": 0
+   "posts_analysed": 100,
+   "evaluated": 1
   }
  }
 }
