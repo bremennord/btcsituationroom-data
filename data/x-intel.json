@@ -1,32 +1,32 @@
 {
- "generated_at": "2027-01-01T05:24:26.042418+00:00",
- "btc_price": 49087.7,
+ "generated_at": "2027-01-01T11:07:07.600135+00:00",
+ "btc_price": 49528.5,
  "outlook": {
   "BTC": {
    "horizons": {
     "24h": {
-     "label": "leicht bullisch",
+     "label": "bullisch",
      "counts": {
-      "pos": 2,
-      "neu": 1,
-      "neg": 1
+      "pos": 3,
+      "neu": 0,
+      "neg": 0
      },
-     "accounts": 4
+     "accounts": 3
     },
     "3d": {
      "label": "bullisch",
      "counts": {
-      "pos": 6,
+      "pos": 5,
       "neu": 0,
       "neg": 1
      },
-     "accounts": 7
+     "accounts": 6
     },
     "7d": {
      "label": "bullisch",
      "counts": {
-      "pos": 6,
-      "neu": 0,
+      "pos": 5,
+      "neu": 1,
       "neg": 1
      },
      "accounts": 7
@@ -35,8 +35,8 @@
    "scenario": "Mehrheit (7 T): bullisch. Wahrscheinlichste Zone laut Quellen: $44k–49k bis $50k–52k; Ausbruch über $50k–52k wäre das nächste Signal.",
    "risk": "Bruch unter $44k–49k (genannt von @killaxbt, @tedpillows, @xapa03)",
    "consensus": {
-    "pos": 6,
-    "neu": 0,
+    "pos": 5,
+    "neu": 1,
     "neg": 1
    },
    "confidence": "Hoch",
@@ -44,8 +44,15 @@
     "support": "$44k–49k",
     "resistance": "$50k–52k"
    },
-   "n_posts": 40,
+   "n_posts": 38,
    "sources": [
+    {
+     "account": "tedpillows",
+     "tweet_id": "2138939968492122398",
+     "url": "https://x.com/tedpillows/status/2138939968492122398",
+     "summary": "$BTC got rejected from the $51,000-$52,000 resistance zone again. The reason is the weakening spot demand, which is stopping any big rally. Until Bitcoin reclaims $52,000 with…",
+     "timestamp": "2027-01-01T10:06:42+00:00"
+    },
     {
      "account": "killaxbt",
      "tweet_id": "2138770969955017031",
@@ -94,13 +101,6 @@
      "url": "https://x.com/tedpillows/status/2137478216486895636",
      "summary": "$BTC got rejected from the $50,000 level again. Now, Bitcoin needs to hold the $46K zone, or the dump could get worse.",
      "timestamp": "2026-12-28T09:18:13+00:00"
-    },
-    {
-     "account": "xapa03",
-     "tweet_id": "2136880765673832513",
-     "url": "https://x.com/xapa03/status/2136880765673832513",
-     "summary": "#Bitcoin What could we expect next? It’s important to understand how the crowd thinks, they keep expecting lower and lower prices. If everyone is waiting for them, will we…",
-     "timestamp": "2026-12-26T17:44:10+00:00"
     }
    ],
    "kind": "system"
@@ -287,7 +287,7 @@
    "themes": [
     {
      "name": "Nahost",
-     "posts": 85,
+     "posts": 88,
      "impact": [
       "Öl ↑",
       "Gold ↑",
@@ -297,7 +297,7 @@
     },
     {
      "name": "Russland / Ukraine",
-     "posts": 31,
+     "posts": 30,
      "impact": [
       "Energie ↑",
       "Europa-Risiko ↑",
@@ -305,7 +305,7 @@
      ]
     }
    ],
-   "n_posts": 158,
+   "n_posts": 164,
    "sources": [
     {
      "account": "zerohedge",
@@ -336,13 +336,6 @@
      "timestamp": "2026-12-29T18:58:55+00:00"
     },
     {
-     "account": "xapa03",
-     "tweet_id": "2137859377629463014",
-     "url": "https://x.com/xapa03/status/2137859377629463014",
-     "summary": "#Bitcoin Pure coincidence, or is Bitcoin following the previous cycle after the 2018 view got invalidated? What gave me the confidence to say Bitcoin could see a breakout this…",
-     "timestamp": "2026-12-29T10:32:49+00:00"
-    },
-    {
      "account": "zerohedge",
      "tweet_id": "2138262469625676173",
      "url": "https://x.com/zerohedge/status/2138262469625676173",
@@ -362,52 +355,59 @@
      "url": "https://x.com/osint613/status/2138352905719525592",
      "summary": "332 miners stranded underground in Ukraine were brought to the surface after Russian strikes on the grid blacked out mines in Kryvyi Rih and Kirovohrad. Rescuers ran the hoist…",
      "timestamp": "2026-12-30T19:13:56+00:00"
+    },
+    {
+     "account": "zerohedge",
+     "tweet_id": "2138676603924164936",
+     "url": "https://x.com/zerohedge/status/2138676603924164936",
+     "summary": "Xi Rings In New Year With Taiwan Reunification Talk As Chip Bill & \"Donroe Doctrine\" Push World Up Escalation Ladder",
+     "timestamp": "2026-12-31T16:40:11+00:00"
     }
    ],
    "impact_kind": "Typisches Marktmuster (Systemeinschätzung, keine Prognose)"
   }
  },
  "changed": {
-  "since": "2026-12-31T17:09:56.609175+00:00",
+  "since": "2027-01-01T05:24:35.269607+00:00",
   "new": [
    {
-    "account": "killaxbt",
-    "text": "BTC UP $87.000 (next year)",
-    "url": "https://x.com/killaxbt/status/2138726635679457442"
+    "account": "tedpillows",
+    "text": "BTC UP $52.000",
+    "url": "https://x.com/tedpillows/status/2138939968492122398"
    },
    {
-    "account": "killaxbt",
-    "text": "Next year, $BTC should revisit the bear market yearly open, which sits at 87K. Approximately 75-80% higher from here.",
-    "url": "https://x.com/killaxbt/status/2138726635679457442"
-   },
-   {
-    "account": "zerohedge",
-    "text": "Hormuz Havoc, Huang's Hiccup, & The Hawkish Fed's High-Yield Horror: 2026's Markets, Month By Month",
-    "url": "https://x.com/zerohedge/status/2138743040969748990"
-   },
-   {
-    "account": "killaxbt",
-    "text": "$BTC - Weekly We swept the external highs into supply ahead of the monthly open pivot, hunting liquidity into the yearly, quarterly & monthly close. Not a region to get bullish…",
-    "url": "https://x.com/killaxbt/status/2138770969955017031"
+    "account": "tedpillows",
+    "text": "$BTC got rejected from the $51,000-$52,000 resistance zone again. The reason is the weakening spot demand, which is stopping any big rally. Until Bitcoin reclaims $52,000 with…",
+    "url": "https://x.com/tedpillows/status/2138939968492122398"
    }
   ],
   "changed": [
    {
-    "account": "zerohedge",
-    "text": "FED-These: easing → tightening",
-    "url": "https://x.com/zerohedge/status/2138744302155239518"
+    "account": "tedpillows",
+    "text": "vorher BTC UP (soon), jetzt BTC UP $52.000",
+    "url": "https://x.com/tedpillows/status/2138939968492122398"
    }
   ],
-  "new_consensus": [
-   "Makro: neutral / gemischt → leicht Risk-Off",
-   "Liquidität: expandierend → leicht expandierend"
-  ],
+  "new_consensus": [],
   "no_change": [
    "Bitcoin bleibt bullisch",
+   "Makro bleibt leicht Risk-Off",
+   "Liquidität bleibt leicht expandierend",
    "Geopolitisches Risiko bleibt Hoch"
   ]
  },
  "important_posts": [
+  {
+   "account": "tedpillows",
+   "tweet_id": "2138939968492122398",
+   "url": "https://x.com/tedpillows/status/2138939968492122398",
+   "summary": "$BTC got rejected from the $51,000-$52,000 resistance zone again. The reason is the weakening spot demand, which is stopping any big rally. Until Bitcoin reclaims $52,000 with…",
+   "timestamp": "2027-01-01T10:06:42+00:00",
+   "category": "BITCOIN",
+   "relevance": 100,
+   "text": "$BTC got rejected from the $51,000-$52,000 resistance zone again.\n\n\n\nThe reason is the weakening spot demand, which is stopping any big rally.\n\n\n\nUntil Bitcoin reclaims $52,000 with strong spot buying, the consolidation will continue.",
+   "why": "Ändert eine frühere Prognose dieses Accounts"
+  },
   {
    "account": "killaxbt",
    "tweet_id": "2138770969955017031",
@@ -484,17 +484,6 @@
    "relevance": 100,
    "text": "$USDT.D has confirmed its first 3D MACD bearish cross in almost 6 months.\n\n\n\nWhen it happened last time, Bitcoin and alts pumped 50% and more.",
    "why": "Neue Makro- oder Marktdaten"
-  },
-  {
-   "account": "tedpillows",
-   "tweet_id": "2137878648728457268",
-   "url": "https://x.com/tedpillows/status/2137878648728457268",
-   "summary": "Whales holding 1K-10K $BTC have bought $15,200,000,000 in Bitcoin this month. Huge Accumulation.",
-   "timestamp": "2026-12-29T11:49:24+00:00",
-   "category": "BITCOIN",
-   "relevance": 100,
-   "text": "Whales holding 1K-10K $BTC have bought $15,200,000,000 in Bitcoin this month.\n\n\n\nHuge Accumulation.",
-   "why": "Ändert eine frühere Prognose dieses Accounts"
   }
  ],
  "top_predictions": [
@@ -505,20 +494,20 @@
    "deadline": "2026-12-31T23:59:59+00:00",
    "time_horizon": "next year",
    "prediction_date": "2026-12-31T19:59:00+00:00",
-   "distance_pct": 77.2,
+   "distance_pct": 75.5,
    "conditions": null,
    "evidence": "Next year, $BTC should revisit the bear market yearly open, which sits at 87K."
   },
   {
    "account": "tedpillows",
-   "label": "BTC UP (soon)",
-   "url": "https://x.com/tedpillows/status/2138664967511691724",
+   "label": "BTC UP $52.000",
+   "url": "https://x.com/tedpillows/status/2138939968492122398",
    "deadline": null,
-   "time_horizon": "soon",
-   "prediction_date": "2026-12-31T15:53:57+00:00",
-   "distance_pct": null,
-   "conditions": "if a pump doesn't happen soon",
-   "evidence": "Bitcoin has been going sideways, and if a pump doesn't happen soon, these longs will close, pushing the price lower."
+   "time_horizon": null,
+   "prediction_date": "2027-01-01T10:06:42+00:00",
+   "distance_pct": 4.9,
+   "conditions": null,
+   "evidence": "Until Bitcoin reclaims $52,000 with strong spot buying, the consolidation will continue."
   },
   {
    "account": "tedpillows",
@@ -538,7 +527,7 @@
    "deadline": null,
    "time_horizon": null,
    "prediction_date": "2026-12-28T15:08:07+00:00",
-   "distance_pct": 103.7,
+   "distance_pct": 101.8,
    "conditions": null,
    "evidence": "I wanna lump it all on Bitcoin to hit $100k in 2027, need Rainbet to get prediction markets."
   },
@@ -549,7 +538,7 @@
    "deadline": null,
    "time_horizon": null,
    "prediction_date": "2026-12-23T19:26:36+00:00",
-   "distance_pct": 511.1,
+   "distance_pct": 505.3,
    "conditions": null,
    "evidence": "🚨 NEW VIDEO 🚨 The Power Law Says Bitcoin Is Still Destined for $300k @moneyordebt on why the power law still holds after a 67% drawdown, how network growth drives bitcoin’s value, and why a return to trend could put bitcoin at $300,000 in early 2029."
   }
@@ -670,20 +659,26 @@
   }
  },
  "btc_targets": {
-  "count": 5,
+  "count": 6,
   "median": 300000.0,
-  "low": 87000.0,
+  "low": 52000.0,
   "high": 1000000.0
  },
  "daily": {
-  "report_date": "2026-12-31",
-  "generated_at": "2027-01-01T05:01:50.868395+00:00",
+  "report_date": "2027-01-01",
+  "generated_at": "2027-01-01T11:01:53.738423+00:00",
   "written_by": "rules",
   "window": {
-   "from": "2026-12-31T05:01:50.822996+00:00",
-   "to": "2027-01-01T05:01:50.868395+00:00"
+   "from": "2026-12-31T11:01:53.700434+00:00",
+   "to": "2027-01-01T11:01:53.738423+00:00"
   },
   "key_points": [
+   {
+    "text": "@tedpillows ändert Prognose: BTC UP (soon) → BTC UP $52.000",
+    "ids": [
+     "2138939968492122398"
+    ]
+   },
    {
     "text": "@tedpillows ändert Prognose: BTC UP $1.000.000 → BTC UP (soon)",
     "ids": [
@@ -697,9 +692,9 @@
     ]
    },
    {
-    "text": "Neue BTC-Prognose von @killaxbt: BTC UP $87.000 (next year)",
+    "text": "Neue BTC-Prognose von @tedpillows: BTC UP $52.000",
     "ids": [
-     "2138726635679457442"
+     "2138939968492122398"
     ]
    },
    {
@@ -707,27 +702,42 @@
     "ids": [
      "2138770969955017031"
     ]
-   },
-   {
-    "text": "@zerohedge: Hormuz Havoc, Huang's Hiccup, & The Hawkish Fed's High-Yield Horror: 2026's Markets, Month By Month",
-    "ids": [
-     "2138743040969748990"
-    ]
    }
   ],
   "sections": {
-   "TOP_DEVELOPMENTS": "@killaxbt: $BTC - Weekly We swept the external highs into supply ahead of the monthly open pivot, hunting liquidity into the yearly, quarterly & monthly close. Not a region to get bullish… · @zerohedge: Hormuz Havoc, Huang's Hiccup, & The Hawkish Fed's High-Yield Horror: 2026's Markets, Month By Month · @tedpillows: Late $BTC longs are getting wiped out. I warned you guys. $BTC late longs are trapped now. Bitcoin has been going sideways, and if a pump doesn't happen soon, these longs will…",
-   "BTC_OUTLOOK": "Stimmung 67 % bullisch (9/12 Accounts mit Meinung). Median offener Kursziele $300.000. @killaxbt: $BTC - Weekly We swept the external highs into supply ahead of the monthly open pivot, hunting liquidity into the yearly, quarterly & monthly close. Not a region to get bullish… · @zerohedge: Premarket movers Mag 7 stocks are all lower: (Apple (AAPL) -0.4%, Tesla (TSLA) -0.4%, Microsoft (MSFT) -0.5%, Meta Platforms (META) -0.8%, Amazon (AMZN) -0.8%, Nvidia (NVDA)… · @tedpillows: Late $BTC longs are getting wiped out. I warned you guys. $BTC late longs are trapped now. Bitcoin has been going sideways, and if a pump doesn't happen soon, these longs will…",
-   "MACRO_OUTLOOK": "@zerohedge: Premarket movers Mag 7 stocks are all lower: (Apple (AAPL) -0.4%, Tesla (TSLA) -0.4%, Microsoft (MSFT) -0.5%, Meta Platforms (META) -0.8%, Amazon (AMZN) -0.8%, Nvidia (NVDA)… · @osint613: NYT: Three options are on the table for Trump on Iran: large-scale strikes, limited strikes, or holding off. He met senior advisers at Mar-a-Lago on December 30. No decision has…",
+   "TOP_DEVELOPMENTS": "@tedpillows: $BTC got rejected from the $51,000-$52,000 resistance zone again. The reason is the weakening spot demand, which is stopping any big rally. Until Bitcoin reclaims $52,000 with… · @killaxbt: $BTC - Weekly We swept the external highs into supply ahead of the monthly open pivot, hunting liquidity into the yearly, quarterly & monthly close. Not a region to get bullish… · @zerohedge: Hormuz Havoc, Huang's Hiccup, & The Hawkish Fed's High-Yield Horror: 2026's Markets, Month By Month",
+   "BTC_OUTLOOK": "Stimmung 67 % bullisch (9/12 Accounts mit Meinung). Median offener Kursziele $300.000. @tedpillows: $BTC got rejected from the $51,000-$52,000 resistance zone again. The reason is the weakening spot demand, which is stopping any big rally. Until Bitcoin reclaims $52,000 with… · @killaxbt: $BTC - Weekly We swept the external highs into supply ahead of the monthly open pivot, hunting liquidity into the yearly, quarterly & monthly close. Not a region to get bullish… · @zerohedge: Premarket movers Mag 7 stocks are all lower: (Apple (AAPL) -0.4%, Tesla (TSLA) -0.4%, Microsoft (MSFT) -0.5%, Meta Platforms (META) -0.8%, Amazon (AMZN) -0.8%, Nvidia (NVDA)…",
+   "MACRO_OUTLOOK": "@zerohedge: Premarket movers Mag 7 stocks are all lower: (Apple (AAPL) -0.4%, Tesla (TSLA) -0.4%, Microsoft (MSFT) -0.5%, Meta Platforms (META) -0.8%, Amazon (AMZN) -0.8%, Nvidia (NVDA)…",
    "GLOBAL_LIQUIDITY": "@killaxbt: $BTC - Weekly We swept the external highs into supply ahead of the monthly open pivot, hunting liquidity into the yearly, quarterly & monthly close. Not a region to get bullish… · @tedpillows: Fed pumped $20,500,000,000 today via overnight repos. Liquidity Crunch.",
    "FED_RATES": "@zerohedge: Hormuz Havoc, Huang's Hiccup, & The Hawkish Fed's High-Yield Horror: 2026's Markets, Month By Month · @tedpillows: Fed pumped $20,500,000,000 today via overnight repos. Liquidity Crunch.",
-   "DXY_TREASURIES": "@zerohedge: Hormuz Havoc, Huang's Hiccup, & The Hawkish Fed's High-Yield Horror: 2026's Markets, Month By Month · @osint613: NYT: Three options are on the table for Trump on Iran: large-scale strikes, limited strikes, or holding off. He met senior advisers at Mar-a-Lago on December 30. No decision has… · @tedpillows: Dollar Index rises to its highest level since March 2025. Hawkish Fed is sending dollar higher.",
+   "DXY_TREASURIES": "@zerohedge: Hormuz Havoc, Huang's Hiccup, & The Hawkish Fed's High-Yield Horror: 2026's Markets, Month By Month",
    "GOLD": "Keine relevanten Aussagen.",
-   "GEOPOLITICS": "@zerohedge: Hormuz Havoc, Huang's Hiccup, & The Hawkish Fed's High-Yield Horror: 2026's Markets, Month By Month · @osint613: NYT: Three options are on the table for Trump on Iran: large-scale strikes, limited strikes, or holding off. He met senior advisers at Mar-a-Lago on December 30. No decision has… · @tedpillows: Trump is considering a new round of strikes against Iran. Oil is almost at $81 after this news.",
+   "GEOPOLITICS": "@zerohedge: Hormuz Havoc, Huang's Hiccup, & The Hawkish Fed's High-Yield Horror: 2026's Markets, Month By Month · @osint613: Iranian President Masoud Pezeshkian: \"We will stand firmly against the enemies trying to undermine the resilience of the Iranian people. The enemies' main goal is to subjugate…",
    "CONSENSUS": "BTC: 67 % bullisch (6/9) · Liquidität: 60 % expandierend (3/5) · Fed: 78 % straffend (7/9) · Geopolitik-Risiko: 100 % erhöht (8/8)",
    "CONTRARIAN": "@jameslavish (BTC bärisch): The Strategic Bitcoin Reserve has bought zero bitcoin.\n\n\n\nThe CLARITY Act failed 49 to 50.\n\n\n\n20+ treasury companies sol · @nolimitgains (BTC bärisch): If you're short Bitcoin, I'm sorry.\n\n\n\nDevelopers just showed how $BTC can survive quantum computers without freezing an · @tedpillows (Liquidität schrumpfend): Fed pumped $20,500,000,000 today via overnight repos.\n\n\n\nLiquidity Crunch. · @killaxbt (Fed lockernd): $BTC - Weekly\n\n\n\nWe swept the external highs into supply ahead of the monthly open pivot, hunting liquidity into the yea"
   },
   "new_predictions": [
+   {
+    "id": 342,
+    "account": "tedpillows",
+    "tweet_id": "2138939968492122398",
+    "prediction_date": "2027-01-01T10:06:42+00:00",
+    "asset_or_metric": "BTC",
+    "prediction_type": "PRICE_TARGET",
+    "direction": "UP",
+    "target": 52000.0,
+    "target_low": null,
+    "target_high": null,
+    "deadline": null,
+    "time_horizon": null,
+    "conditions": null,
+    "status": "OPEN",
+    "status_note": null,
+    "btc_price_when_prediction_made": 49529.5,
+    "evidence": "Until Bitcoin reclaims $52,000 with strong spot buying, the consolidation will continue.",
+    "label": "BTC UP $52.000",
+    "url": "https://x.com/tedpillows/status/2138939968492122398"
+   },
    {
     "id": 341,
     "account": "killaxbt",
@@ -763,8 +773,8 @@
     "deadline": null,
     "time_horizon": "soon",
     "conditions": "if a pump doesn't happen soon",
-    "status": "OPEN",
-    "status_note": null,
+    "status": "UPDATED",
+    "status_note": "BTC UP (soon) → BTC UP $52.000",
     "btc_price_when_prediction_made": 49099.7,
     "evidence": "Bitcoin has been going sideways, and if a pump doesn't happen soon, these longs will close, pushing the price lower.",
     "label": "BTC UP (soon)",
@@ -795,6 +805,14 @@
   "updated_predictions": [
    {
     "account": "tedpillows",
+    "change": "TARGET_CHANGED",
+    "note": "BTC UP (soon) → BTC UP $52.000",
+    "tweet_id": "2138939968492122398",
+    "url": "https://x.com/tedpillows/status/2138939968492122398",
+    "detected_at": "2027-01-01T11:01:53.605660+00:00"
+   },
+   {
+    "account": "tedpillows",
     "change": "TARGET_CHANGED,CONDITION_CHANGED",
     "note": "BTC UP $1.000.000 → BTC UP (soon)",
     "tweet_id": "2138626058685415920",
@@ -820,340 +838,69 @@
    }
   ],
   "since_morning": {
-   "since": "2026-12-31T06:00:00+00:00",
-   "relevant_posts": 28,
-   "consensus_shifts": [
-    {
-     "topic": "LIQUIDITY",
-     "from": {
-      "majority": "expanding",
-      "score": 75,
-      "n": 4
-     },
-     "to": {
-      "majority": "expanding",
-      "score": 60,
-      "n": 5
-     }
-    }
-   ],
-   "new_predictions": 3,
+   "since": "2027-01-01T06:00:00+00:00",
+   "relevant_posts": 4,
+   "consensus_shifts": [],
+   "new_predictions": 1,
    "posts": [
     {
-     "account": "jameslavish",
-     "tweet_id": "2138781295077703877",
-     "timestamp": "2026-12-31T23:36:12+00:00",
-     "relevance": 62,
-     "summary": "Happy New Year, everyone. May your prime rib be warm, your champagne chilled, and your Bitcoin as cold as ice.",
-     "categories": [
-      "BITCOIN"
-     ],
-     "url": "https://x.com/jameslavish/status/2138781295077703877"
-    },
-    {
-     "account": "killaxbt",
-     "tweet_id": "2138770969955017031",
-     "timestamp": "2026-12-31T22:55:10+00:00",
-     "relevance": 100,
-     "summary": "$BTC - Weekly We swept the external highs into supply ahead of the monthly open pivot, hunting liquidity into the yearly, quarterly & monthly close. Not a region to get bullish…",
-     "categories": [
-      "BITCOIN",
-      "BTC_TECHNICAL",
-      "LIQUIDITY"
-     ],
-     "url": "https://x.com/killaxbt/status/2138770969955017031"
-    },
-    {
-     "account": "zerohedge",
-     "tweet_id": "2138759652833640777",
-     "timestamp": "2026-12-31T22:10:12+00:00",
-     "relevance": 65,
-     "summary": "26 Minutes To Decide: Pentagon Says China Is Getting Closer To \"Launch On Warning\" Nuclear Posture",
-     "categories": [
-      "GEOPOLITICS",
-      "WAR"
-     ],
-     "url": "https://x.com/zerohedge/status/2138759652833640777"
-    },
-    {
-     "account": "zerohedge",
-     "tweet_id": "2138744302155239518",
-     "timestamp": "2026-12-31T21:09:12+00:00",
-     "relevance": 76,
-     "summary": "Surge in yields on last day of 2026 sends March rate hike odds sharply higher to 70%, the highest for the contract",
-     "categories": [
-      "INTEREST_RATES",
-      "US_TREASURIES"
-     ],
-     "url": "https://x.com/zerohedge/status/2138744302155239518"
-    },
-    {
-     "account": "zerohedge",
-     "tweet_id": "2138743040969748990",
-     "timestamp": "2026-12-31T21:04:11+00:00",
-     "relevance": 100,
-     "summary": "Hormuz Havoc, Huang's Hiccup, & The Hawkish Fed's High-Yield Horror: 2026's Markets, Month By Month",
-     "categories": [
-      "FED",
-      "US_TREASURIES",
-      "GEOPOLITICS"
-     ],
-     "url": "https://x.com/zerohedge/status/2138743040969748990"
-    },
-    {
-     "account": "killaxbt",
-     "tweet_id": "2138726635679457442",
-     "timestamp": "2026-12-31T19:59:00+00:00",
-     "relevance": 100,
-     "summary": "Next year, $BTC should revisit the bear market yearly open, which sits at 87K. Approximately 75-80% higher from here.",
-     "categories": [
-      "BITCOIN"
-     ],
-     "url": "https://x.com/killaxbt/status/2138726635679457442"
-    },
-    {
      "account": "tedpillows",
-     "tweet_id": "2138681732413153584",
-     "timestamp": "2026-12-31T17:00:34+00:00",
-     "relevance": 92,
-     "summary": "It was indeed distribution. $BTC dropped below $49,000 and has erased most of its yesterday's rally. $BTC is going sideways. But spot selling is accelerating. Looks like…",
-     "categories": [
-      "BITCOIN",
-      "BTC_PRICE"
-     ],
-     "url": "https://x.com/tedpillows/status/2138681732413153584"
-    },
-    {
-     "account": "killaxbt",
-     "tweet_id": "2138679800017420701",
-     "timestamp": "2026-12-31T16:52:53+00:00",
-     "relevance": 60,
-     "summary": "A new cycle begins $BTC w/ @KillaXBT",
-     "categories": [
-      "BITCOIN"
-     ],
-     "url": "https://x.com/killaxbt/status/2138679800017420701"
-    },
-    {
-     "account": "osint613",
-     "tweet_id": "2138678424470229286",
-     "timestamp": "2026-12-31T16:47:25+00:00",
-     "relevance": 65,
-     "summary": "Iranian President Masoud Pezeshkian: \"We will stand firmly against the enemies trying to undermine the resilience of the Iranian people. The enemies' main goal is to subjugate…",
-     "categories": [
-      "BTC_TECHNICAL",
-      "GEOPOLITICS",
-      "WAR"
-     ],
-     "url": "https://x.com/osint613/status/2138678424470229286"
-    },
-    {
-     "account": "jameslavish",
-     "tweet_id": "2138678015852949671",
-     "timestamp": "2026-12-31T16:45:48+00:00",
-     "relevance": 79,
-     "summary": "If I had 5 sats for every time Bitcoin was declared dead. Bitcoin’s obituary has been written before. Yet the latest doom-mongering feels different",
-     "categories": [
-      "BITCOIN"
-     ],
-     "url": "https://x.com/jameslavish/status/2138678015852949671"
-    },
-    {
-     "account": "zerohedge",
-     "tweet_id": "2138676603924164936",
-     "timestamp": "2026-12-31T16:40:11+00:00",
+     "tweet_id": "2138947088671006895",
+     "timestamp": "2027-01-01T10:35:00+00:00",
      "relevance": 74,
-     "summary": "Xi Rings In New Year With Taiwan Reunification Talk As Chip Bill & \"Donroe Doctrine\" Push World Up Escalation Ladder",
-     "categories": [
-      "GEOPOLITICS",
-      "WAR",
-      "REGULATION"
-     ],
-     "url": "https://x.com/zerohedge/status/2138676603924164936"
-    },
-    {
-     "account": "killaxbt",
-     "tweet_id": "2138672009093722458",
-     "timestamp": "2026-12-31T16:21:56+00:00",
-     "relevance": 76,
-     "summary": "It’s January 2027. Yearly Close. The $BTC bear market has officially ended. Thanks for playing. It’s January 2026. Yearly Close. The $BTC bull run has officially ended. Thanks for…",
-     "categories": [
-      "BITCOIN"
-     ],
-     "url": "https://x.com/killaxbt/status/2138672009093722458"
-    },
-    {
-     "account": "zerohedge",
-     "tweet_id": "2138667945215537453",
-     "timestamp": "2026-12-31T16:05:47+00:00",
-     "relevance": 76,
-     "summary": "*TREASURY 2-YEAR YIELD RISES 10 BASIS POINTS ON DAY TO 4.95%",
-     "categories": [
-      "INTEREST_RATES",
-      "US_TREASURIES"
-     ],
-     "url": "https://x.com/zerohedge/status/2138667945215537453"
-    },
-    {
-     "account": "zerohedge",
-     "tweet_id": "2138665337130246556",
-     "timestamp": "2026-12-31T15:55:25+00:00",
-     "relevance": 68,
-     "summary": "Bitcoin < 50K.",
+     "summary": "$ETH is holding above the $1,600 level. Compared to Bitcoin, Ethereum is showing more strength. If the $1,550-$1,600 support zone holds, ETH could pull a decent rally this Q1.",
      "categories": [
       "BITCOIN",
-      "BTC_PRICE"
+      "BTC_TECHNICAL"
      ],
-     "url": "https://x.com/zerohedge/status/2138665337130246556"
+     "url": "https://x.com/tedpillows/status/2138947088671006895"
     },
     {
      "account": "tedpillows",
-     "tweet_id": "2138664967511691724",
-     "timestamp": "2026-12-31T15:53:57+00:00",
-     "relevance": 93,
-     "summary": "Late $BTC longs are getting wiped out. I warned you guys. $BTC late longs are trapped now. Bitcoin has been going sideways, and if a pump doesn't happen soon, these longs will…",
-     "categories": [
-      "BITCOIN"
-     ],
-     "url": "https://x.com/tedpillows/status/2138664967511691724"
-    },
-    {
-     "account": "zerohedge",
-     "tweet_id": "2138654798325207128",
-     "timestamp": "2026-12-31T15:13:32+00:00",
-     "relevance": 68,
-     "summary": "10Y yield rises as high as 5.18%. 2026 will be the first year since 2001 the 10Y has closed above 5%, and would be the highest annual close close this century",
-     "categories": [
-      "US_TREASURIES"
-     ],
-     "url": "https://x.com/zerohedge/status/2138654798325207128"
-    },
-    {
-     "account": "zerohedge",
-     "tweet_id": "2138644124773326998",
-     "timestamp": "2026-12-31T14:31:08+00:00",
-     "relevance": 68,
-     "summary": "TREASURY 5- AND 7-YEAR YIELDS RISE 10 BASIS POINTS ON DAY",
-     "categories": [
-      "INTEREST_RATES",
-      "US_TREASURIES"
-     ],
-     "url": "https://x.com/zerohedge/status/2138644124773326998"
-    },
-    {
-     "account": "tedpillows",
-     "tweet_id": "2138638455483818273",
-     "timestamp": "2026-12-31T14:08:36+00:00",
-     "relevance": 82,
-     "summary": "Fed pumped $20,500,000,000 today via overnight repos. Liquidity Crunch.",
-     "categories": [
-      "LIQUIDITY",
-      "FED"
-     ],
-     "url": "https://x.com/tedpillows/status/2138638455483818273"
-    },
-    {
-     "account": "zerohedge",
-     "tweet_id": "2138627529506189528",
-     "timestamp": "2026-12-31T13:25:11+00:00",
-     "relevance": 72,
-     "summary": "Futures Slide, Oil And Copper Soar As Trump Rings Out 2026 With Iran Strike Threat, Metal Tariffs",
-     "categories": [
-      "ENERGY",
-      "GEOPOLITICS",
-      "WAR"
-     ],
-     "url": "https://x.com/zerohedge/status/2138627529506189528"
-    },
-    {
-     "account": "zerohedge",
-     "tweet_id": "2138627033198395520",
-     "timestamp": "2026-12-31T13:23:13+00:00",
+     "tweet_id": "2138939968492122398",
+     "timestamp": "2027-01-01T10:06:42+00:00",
      "relevance": 100,
-     "summary": "Premarket movers Mag 7 stocks are all lower: (Apple (AAPL) -0.4%, Tesla (TSLA) -0.4%, Microsoft (MSFT) -0.5%, Meta Platforms (META) -0.8%, Amazon (AMZN) -0.8%, Nvidia (NVDA)…",
-     "categories": [
-      "BITCOIN",
-      "BTC_PRICE",
-      "ENERGY",
-      "EQUITIES",
-      "GEOPOLITICS",
-      "WAR"
-     ],
-     "url": "https://x.com/zerohedge/status/2138627033198395520"
-    },
-    {
-     "account": "tedpillows",
-     "tweet_id": "2138626058685415920",
-     "timestamp": "2026-12-31T13:19:20+00:00",
-     "relevance": 93,
-     "summary": "$BTC late longs are trapped now. Bitcoin has been going sideways, and if a pump doesn't happen soon, these longs will close, pushing the price lower.",
-     "categories": [
-      "BITCOIN"
-     ],
-     "url": "https://x.com/tedpillows/status/2138626058685415920"
-    },
-    {
-     "account": "tedpillows",
-     "tweet_id": "2138591671495573658",
-     "timestamp": "2026-12-31T11:02:42+00:00",
-     "relevance": 84,
-     "summary": "Thursday has been the worst-performing for $BTC this Q4. And Bitcoin is right at the $51K-$52K resistance zone with spot offloading. Doesn't look good.",
+     "summary": "$BTC got rejected from the $51,000-$52,000 resistance zone again. The reason is the weakening spot demand, which is stopping any big rally. Until Bitcoin reclaims $52,000 with…",
      "categories": [
       "BITCOIN",
       "BTC_PRICE",
       "BTC_TECHNICAL"
      ],
-     "url": "https://x.com/tedpillows/status/2138591671495573658"
+     "url": "https://x.com/tedpillows/status/2138939968492122398"
     },
     {
-     "account": "osint613",
-     "tweet_id": "2138582126740029830",
-     "timestamp": "2026-12-31T10:24:46+00:00",
-     "relevance": 68,
-     "summary": "Israel Defense Minister Avigdor Lieberman lists his achievements: \"In the three weeks since I took office as Minister of Defense, I have worked to fulfill the trust and mission…",
+     "account": "killaxbt",
+     "tweet_id": "2138917371775455474",
+     "timestamp": "2027-01-01T08:36:55+00:00",
+     "relevance": 84,
+     "summary": "Unfortunately, it's looking like we're in for a slow and boring Q1. It's likely going to take some time for $BTC to reclaim the 60s. I would anticipate us to be trading above 60s…",
      "categories": [
-      "BTC_TECHNICAL",
-      "BANKING",
-      "GEOPOLITICS",
-      "WAR",
-      "REGULATION"
+      "BITCOIN",
+      "BTC_TECHNICAL"
      ],
-     "url": "https://x.com/osint613/status/2138582126740029830"
+     "url": "https://x.com/killaxbt/status/2138917371775455474"
     },
     {
      "account": "tedpillows",
-     "tweet_id": "2138567362127237272",
-     "timestamp": "2026-12-31T09:26:06+00:00",
-     "relevance": 74,
-     "summary": "Trump is considering a new round of strikes against Iran. Oil is almost at $81 after this news.",
-     "categories": [
-      "ENERGY",
-      "GEOPOLITICS",
-      "WAR"
-     ],
-     "url": "https://x.com/tedpillows/status/2138567362127237272"
-    },
-    {
-     "account": "tedpillows",
-     "tweet_id": "2138563009614118951",
-     "timestamp": "2026-12-31T09:08:48+00:00",
-     "relevance": 62,
-     "summary": "$BTC is going sideways. But spot selling is accelerating. Looks like distribution to me.",
+     "tweet_id": "2138909620328337615",
+     "timestamp": "2027-01-01T08:06:07+00:00",
+     "relevance": 60,
+     "summary": "$BTC has now closed 2 consecutive years in red for the first time ever.",
      "categories": [
       "BITCOIN"
      ],
-     "url": "https://x.com/tedpillows/status/2138563009614118951"
+     "url": "https://x.com/tedpillows/status/2138909620328337615"
     }
    ]
   },
   "stats": {
-   "posts_new": 98,
-   "posts_relevant": 7,
+   "posts_new": 42,
+   "posts_relevant": 4,
    "predictions_new": 1,
-   "predictions_updated": 0,
+   "predictions_updated": 1,
    "invalidated": 0,
-   "posts_analysed": 100,
-   "evaluated": 1
+   "posts_analysed": 44,
+   "evaluated": 0
   }
  }
 }
